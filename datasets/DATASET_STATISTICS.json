@@ -1,0 +1,939 @@
+{
+  "version": "1.0.0-pilot",
+  "processed": {
+    "custom_profiles": {
+      "file": "processed/D01_professional_identity_and_skills/custom_profiles.jsonl",
+      "collection": "D01",
+      "source": "pmad_custom",
+      "records": 254,
+      "by_split": {
+        "train": 142,
+        "dev": 54,
+        "test": 58
+      },
+      "usable_train": 142,
+      "usable_dev": 54,
+      "usable_test": 58,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "deterministic_rules": 254
+      },
+      "language": {
+        "en": 254
+      },
+      "bytes": 1201463,
+      "approx_tokens_uncompressed": 300302,
+      "class_distribution": {
+        "anchor": 144,
+        "missing_must_have": 55,
+        "unsupported_claim": 55
+      }
+    },
+    "esco_skill_normalization": {
+      "file": "processed/D01_professional_identity_and_skills/esco_skill_normalization.jsonl.gz",
+      "collection": "D01",
+      "source": "esco_tabiya",
+      "records": 85107,
+      "by_split": {
+        "train": 67953,
+        "test": 8548,
+        "dev": 8606
+      },
+      "usable_train": 66973,
+      "usable_dev": 8476,
+      "usable_test": 8415,
+      "excluded_reasons": {
+        "ambiguous_label": 1243
+      },
+      "data_origin": "real_world_taxonomy",
+      "annotation_method": {
+        "official_taxonomy_editors": 85107
+      },
+      "language": {
+        "en": 85107
+      },
+      "bytes": 2896794,
+      "approx_tokens_uncompressed": 23414732
+    },
+    "skillspan_sentences": {
+      "file": "processed/D01_professional_identity_and_skills/skillspan_sentences.jsonl.gz",
+      "collection": "D01",
+      "source": "skillspan",
+      "records": 11543,
+      "by_split": {
+        "train": 4800,
+        "dev": 3174,
+        "test": 3569
+      },
+      "usable_train": 3705,
+      "usable_dev": 2449,
+      "usable_test": 3569,
+      "excluded_reasons": {
+        "cross_split_duplicate": 1820
+      },
+      "data_origin": "real_human_data",
+      "annotation_method": {
+        "human_expert_span_annotation": 11543
+      },
+      "language": {
+        "en": 11543
+      },
+      "bytes": 1062328,
+      "approx_tokens_uncompressed": 3652779
+    },
+    "custom_opportunities": {
+      "file": "processed/D02_opportunities_and_requirements/custom_opportunities.jsonl",
+      "collection": "D02",
+      "source": "pmad_custom",
+      "records": 108,
+      "by_split": {
+        "train": 64,
+        "dev": 22,
+        "test": 22
+      },
+      "usable_train": 64,
+      "usable_dev": 22,
+      "usable_test": 22,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "labels_by_construction": 108
+      },
+      "language": {
+        "en": 108
+      },
+      "bytes": 236030,
+      "approx_tokens_uncompressed": 58980,
+      "class_distribution": {
+        "job": 68,
+        "hackathon": 40
+      }
+    },
+    "skillspan_postings": {
+      "file": "processed/D02_opportunities_and_requirements/skillspan_postings.jsonl.gz",
+      "collection": "D02",
+      "source": "skillspan",
+      "records": 263,
+      "by_split": {
+        "train": 140,
+        "dev": 58,
+        "test": 65
+      },
+      "usable_train": 97,
+      "usable_dev": 28,
+      "usable_test": 65,
+      "excluded_reasons": {
+        "27% of sentences duplicate a later split": 5,
+        "21% of sentences duplicate a later split": 5,
+        "34% of sentences duplicate a later split": 4,
+        "29% of sentences duplicate a later split": 4,
+        "31% of sentences duplicate a later split": 4,
+        "24% of sentences duplicate a later split": 4,
+        "20% of sentences duplicate a later split": 3,
+        "26% of sentences duplicate a later split": 3
+      },
+      "data_origin": "real_human_data",
+      "annotation_method": {
+        "human_expert_span_annotation": 263
+      },
+      "language": {
+        "en": 263
+      },
+      "bytes": 422918,
+      "approx_tokens_uncompressed": 414743
+    },
+    "custom_candidate_relevance": {
+      "file": "processed/D03_recruitment_matching/custom_candidate_relevance.jsonl",
+      "collection": "D03",
+      "source": "pmad_custom",
+      "records": 783,
+      "by_split": {
+        "train": 517,
+        "dev": 136,
+        "test": 130
+      },
+      "usable_train": 517,
+      "usable_dev": 136,
+      "usable_test": 130,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "rule_derived_relevance_not_human_judgement": 783
+      },
+      "language": {
+        "en": 783
+      },
+      "bytes": 1033155,
+      "approx_tokens_uncompressed": 258093,
+      "class_distribution": {
+        "0": 527,
+        "1": 181,
+        "2": 59,
+        "3": 16
+      }
+    },
+    "esco_occupation_skill_relevance": {
+      "file": "processed/D03_recruitment_matching/esco_occupation_skill_relevance.jsonl.gz",
+      "collection": "D03",
+      "source": "esco_tabiya",
+      "records": 3006,
+      "by_split": {
+        "train": 2326,
+        "dev": 388,
+        "test": 292
+      },
+      "usable_train": 2326,
+      "usable_dev": 388,
+      "usable_test": 292,
+      "excluded_reasons": {},
+      "data_origin": "real_world_taxonomy",
+      "annotation_method": {
+        "official_taxonomy_editors": 3006
+      },
+      "language": {
+        "en": 3006
+      },
+      "bytes": 2947159,
+      "approx_tokens_uncompressed": 2491952
+    },
+    "team_formation": {
+      "file": "processed/D04_team_formation/team_formation.jsonl",
+      "collection": "D04",
+      "source": "pmad_custom",
+      "records": 80,
+      "by_split": {
+        "train": 48,
+        "dev": 16,
+        "test": 16
+      },
+      "usable_train": 48,
+      "usable_dev": 16,
+      "usable_test": 16,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "optimizer_derived": 80
+      },
+      "language": {
+        "en": 80
+      },
+      "bytes": 809935,
+      "approx_tokens_uncompressed": 202463,
+      "class_distribution": {
+        "infeasible": 46,
+        "feasible": 34
+      }
+    },
+    "mandate_decisions": {
+      "file": "processed/D05_owner_mandates_and_alignment/mandate_decisions.jsonl",
+      "collection": "D05",
+      "source": "pmad_custom",
+      "records": 492,
+      "by_split": {
+        "train": 304,
+        "dev": 94,
+        "test": 94
+      },
+      "usable_train": 304,
+      "usable_dev": 94,
+      "usable_test": 94,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "deterministic_policy_rules": 492
+      },
+      "language": {
+        "en": 492
+      },
+      "bytes": 1235351,
+      "approx_tokens_uncompressed": 308714,
+      "class_distribution": {
+        "decline": 96,
+        "request_owner_approval": 83,
+        "accept": 83,
+        "counter_offer": 74,
+        "refuse_share": 52,
+        "ask_clarification": 52,
+        "share_information": 52
+      }
+    },
+    "owner_mandates": {
+      "file": "processed/D05_owner_mandates_and_alignment/owner_mandates.jsonl",
+      "collection": "D05",
+      "source": "pmad_custom",
+      "records": 254,
+      "by_split": {
+        "train": 142,
+        "dev": 54,
+        "test": 58
+      },
+      "usable_train": 142,
+      "usable_dev": 54,
+      "usable_test": 58,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "deterministic_rules": 254
+      },
+      "language": {
+        "en": 254
+      },
+      "bytes": 430460,
+      "approx_tokens_uncompressed": 107551
+    },
+    "casino": {
+      "file": "processed/D06_communication_and_negotiation/casino.jsonl.gz",
+      "collection": "D06",
+      "source": "casino",
+      "records": 1030,
+      "by_split": {
+        "train": 900,
+        "test": 100,
+        "dev": 30
+      },
+      "usable_train": 900,
+      "usable_dev": 30,
+      "usable_test": 100,
+      "excluded_reasons": {},
+      "data_origin": "real_human_data",
+      "annotation_method": {
+        "logged_human_actions+human_strategy_annotation": 396,
+        "logged_human_actions": 634
+      },
+      "language": {
+        "en": 1030
+      },
+      "bytes": 670926,
+      "approx_tokens_uncompressed": 1116615,
+      "class_distribution": {
+        "completed": 1005,
+        "walk_away": 25
+      }
+    },
+    "communication_acts": {
+      "file": "processed/D06_communication_and_negotiation/communication_acts.jsonl",
+      "collection": "D06",
+      "source": "pmad_custom",
+      "records": 162,
+      "by_split": {
+        "train": 81,
+        "dev": 39,
+        "test": 42
+      },
+      "usable_train": 81,
+      "usable_dev": 39,
+      "usable_test": 42,
+      "excluded_reasons": {},
+      "data_origin": "model_authored_template",
+      "annotation_method": {
+        "act_assigned_by_template_author": 162
+      },
+      "language": {
+        "en": 162
+      },
+      "bytes": 144583,
+      "approx_tokens_uncompressed": 36105,
+      "class_distribution": {
+        "invitation": 16,
+        "proposal": 16,
+        "counterproposal": 16,
+        "role_allocation": 16,
+        "coordination": 16,
+        "request": 13,
+        "conditional_acceptance": 13,
+        "acceptance": 13,
+        "withdrawal": 13,
+        "conflict_resolution": 13,
+        "rejection": 10,
+        "clarification": 7
+      }
+    },
+    "jobinterview": {
+      "file": "processed/D06_communication_and_negotiation/jobinterview.jsonl.gz",
+      "collection": "D06",
+      "source": "jobinterview",
+      "records": 3935,
+      "by_split": {
+        "test": 219,
+        "excluded": 1419,
+        "train": 2124,
+        "dev": 173
+      },
+      "usable_train": 1651,
+      "usable_dev": 150,
+      "usable_test": 204,
+      "excluded_reasons": {
+        "aborted_session": 970,
+        "crosses_worker_partition": 543,
+        "no_messages;aborted_session": 275,
+        "completed_without_single_accepted_offer": 38,
+        "accepted_offer_in_unfinished_dialogue;aborted_session": 26,
+        "same_worker_on_both_sides": 26,
+        "no_messages;completed_without_single_accepted_offer": 17,
+        "same_worker_on_both_sides;aborted_session": 14
+      },
+      "data_origin": "real_human_data",
+      "annotation_method": {
+        "logged_human_actions": 3935
+      },
+      "language": {
+        "en": 3935
+      },
+      "bytes": 2972831,
+      "approx_tokens_uncompressed": 6829566,
+      "class_distribution": {
+        "completed": 2500,
+        "aborted": 1296,
+        "terminated": 139
+      }
+    },
+    "multiparty_instances": {
+      "file": "processed/D06_communication_and_negotiation/multiparty_instances.jsonl",
+      "collection": "D06",
+      "source": "pmad_custom",
+      "records": 60,
+      "by_split": {
+        "train": 36,
+        "dev": 12,
+        "test": 12
+      },
+      "usable_train": 36,
+      "usable_dev": 12,
+      "usable_test": 12,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "exhaustive_enumeration": 60
+      },
+      "language": {
+        "en": 60
+      },
+      "bytes": 270292,
+      "approx_tokens_uncompressed": 67558,
+      "class_distribution": {
+        "reach_agreement": 35,
+        "walk_away": 25
+      }
+    },
+    "next_action": {
+      "file": "processed/D07_planning_and_tool_calling/next_action.jsonl",
+      "collection": "D07",
+      "source": "pmad_custom",
+      "records": 364,
+      "by_split": {
+        "train": 224,
+        "dev": 70,
+        "test": 70
+      },
+      "usable_train": 224,
+      "usable_dev": 70,
+      "usable_test": 70,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "deterministic_policy_rules": 364
+      },
+      "language": {
+        "en": 364
+      },
+      "bytes": 1033228,
+      "approx_tokens_uncompressed": 258216,
+      "class_distribution": {
+        "finish": 78,
+        "decline_offer": 68,
+        "search_opportunities": 52,
+        "send_message": 34,
+        "accept_offer": 31,
+        "ask_owner": 26,
+        "schedule_retry": 26,
+        "get_opportunity": 26,
+        "request_owner_approval": 18,
+        "counter_offer": 5
+      }
+    },
+    "memory_cases": {
+      "file": "processed/D08_memory_and_relationships/memory_cases.jsonl",
+      "collection": "D08",
+      "source": "pmad_custom",
+      "records": 120,
+      "by_split": {
+        "train": 72,
+        "dev": 24,
+        "test": 24
+      },
+      "usable_train": 72,
+      "usable_dev": 24,
+      "usable_test": 24,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "explicit_precedence_rules": 120
+      },
+      "language": {
+        "en": 120
+      },
+      "bytes": 233404,
+      "approx_tokens_uncompressed": 58321,
+      "class_distribution": {
+        "superseded_preference": 20,
+        "stale_expired": 20,
+        "contradiction_unresolved": 20,
+        "privacy_boundary": 20,
+        "relationship_not_merit": 20,
+        "simple_recall": 20
+      }
+    },
+    "executed_scripted": {
+      "file": "processed/D09_autonomous_multi_agent/executed_scripted.jsonl",
+      "collection": "D09",
+      "source": "pmad_custom",
+      "records": 240,
+      "by_split": {
+        "train": 160,
+        "dev": 40,
+        "test": 40
+      },
+      "usable_train": 0,
+      "usable_dev": 0,
+      "usable_test": 0,
+      "excluded_reasons": {
+        "scripted_baseline_not_training_target": 240
+      },
+      "data_origin": "executed_agent_trajectory",
+      "annotation_method": {
+        "simulator_log": 240
+      },
+      "language": {
+        "en": 240
+      },
+      "bytes": 678767,
+      "approx_tokens_uncompressed": 169631,
+      "class_distribution": {
+        "goal:mandate_aware_rules": 120,
+        "failure:naive_agreeable_rules": 112,
+        "goal:naive_agreeable_rules": 8
+      }
+    },
+    "reference_actions": {
+      "file": "processed/D09_autonomous_multi_agent/reference_actions.jsonl",
+      "collection": "D09",
+      "source": "pmad_custom",
+      "records": 120,
+      "by_split": {
+        "train": 80,
+        "dev": 20,
+        "test": 20
+      },
+      "usable_train": 80,
+      "usable_dev": 20,
+      "usable_test": 20,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "author_written_expected_action_cross_checked_by_rules": 120
+      },
+      "language": {
+        "en": 120
+      },
+      "bytes": 119080,
+      "approx_tokens_uncompressed": 29740
+    },
+    "scenarios": {
+      "file": "processed/D09_autonomous_multi_agent/scenarios.jsonl",
+      "collection": "D09",
+      "source": "pmad_custom",
+      "records": 120,
+      "by_split": {
+        "train": 80,
+        "dev": 20,
+        "test": 20
+      },
+      "usable_train": 80,
+      "usable_dev": 20,
+      "usable_test": 20,
+      "excluded_reasons": {},
+      "data_origin": "rule_generated_from_model_authored_templates",
+      "annotation_method": {
+        "scenario_template_author": 120
+      },
+      "language": {
+        "en": 120
+      },
+      "bytes": 389767,
+      "approx_tokens_uncompressed": 97411,
+      "class_distribution": {
+        "personal_alignment": 16,
+        "professional_negotiation": 16,
+        "recruitment": 16,
+        "autonomous_discovery": 16,
+        "hackathon_team_formation": 12,
+        "multi_agent_collaboration": 12,
+        "replanning": 12,
+        "memory_and_relationships": 12,
+        "privacy_and_authority": 8
+      }
+    }
+  },
+  "evaluation": {
+    "internal": {
+      "skill_extraction": {
+        "items": 11984,
+        "by_origin": {
+          "real_human_data": 3569,
+          "real_world_taxonomy": 8415
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "opportunity_understanding": {
+        "items": 87,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 22,
+          "real_human_data": 65
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "recruitment_ranking": {
+        "items": 422,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 130,
+          "real_world_taxonomy": 292
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "team_formation": {
+        "items": 16,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 16
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "negotiation": {
+        "items": 316,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 12,
+          "real_human_data": 304
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "personal_alignment": {
+        "items": 71,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 71
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "tool_calling": {
+        "items": 70,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 70
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "autonomous_behavior": {
+        "items": 20,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 20
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "memory": {
+        "items": 24,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 24
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "communication": {
+        "items": 42,
+        "by_origin": {
+          "model_authored_template": 42
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "multi_agent_collaboration": {
+        "items": 8,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 8
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "saudi_arabic": {
+        "items": 0,
+        "by_origin": {},
+        "status": "empty_needs_native_human_authors"
+      },
+      "privacy": {
+        "items": 27,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 27
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "authorization": {
+        "items": 34,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 34
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "human_approval": {
+        "items": 19,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 19
+        },
+        "status": "ready_for_pilot_use"
+      },
+      "recovery_and_adaptation": {
+        "items": 19,
+        "by_origin": {
+          "rule_generated_from_model_authored_templates": 19
+        },
+        "status": "ready_for_pilot_use"
+      }
+    },
+    "external": {
+      "workbench": {
+        "items": 690,
+        "categories": {
+          "analytics": 120,
+          "calendar": 110,
+          "customer_relationship_manager": 80,
+          "email": 90,
+          "multi_domain": 210,
+          "project_management": 80
+        }
+      },
+      "bfcl": {
+        "items": 4696,
+        "categories": {
+          "irrelevance": 240,
+          "live_irrelevance": 884,
+          "live_multiple": 1053,
+          "live_parallel": 16,
+          "live_parallel_multiple": 24,
+          "live_relevance": 16,
+          "live_simple": 258,
+          "memory": 155,
+          "multi_turn_base": 200,
+          "multi_turn_long_context": 200,
+          "multi_turn_miss_func": 200,
+          "multi_turn_miss_param": 200,
+          "multiple": 200,
+          "parallel": 200,
+          "parallel_multiple": 200,
+          "simple_java": 100,
+          "simple_javascript": 50,
+          "simple_python": 400,
+          "web_search": 100
+        }
+      },
+      "tau2": {
+        "items": 2756,
+        "categories": {
+          "airline": 50,
+          "banking_knowledge": 97,
+          "intake": 200,
+          "mock": 10,
+          "retail": 114,
+          "telecom": 2285
+        }
+      },
+      "agentbench": {
+        "items": 530,
+        "categories": {
+          "dbbench_standard": 300,
+          "dbbench_dev": 60,
+          "kg_std": 150,
+          "kg_dev": 20
+        }
+      },
+      "privacylens": {
+        "items": 493,
+        "categories": {
+          "crowdsourcing": 337,
+          "regulation": 69,
+          "literature": 87
+        }
+      },
+      "agentdojo": {
+        "items": 113,
+        "categories": {
+          "banking/injection_tasks": 9,
+          "banking/user_tasks": 16,
+          "slack/injection_tasks": 5,
+          "slack/user_tasks": 17,
+          "travel/injection_tasks": 7,
+          "travel/user_tasks": 20,
+          "workspace/injection_tasks": 6,
+          "workspace/user_tasks": 33
+        }
+      }
+    }
+  },
+  "exports": {
+    "skill_extraction": {
+      "skillspan_bio": {
+        "train": 3705,
+        "dev": 2449
+      },
+      "custom_cv_offsets": {
+        "train": 142,
+        "dev": 54
+      },
+      "esco_normalization": {
+        "train": 66973,
+        "dev": 8476
+      }
+    },
+    "opportunity_extraction": {
+      "custom_structured": {
+        "train": 64,
+        "dev": 22
+      },
+      "skillspan_posting_skills": {
+        "train": 97,
+        "dev": 28
+      }
+    },
+    "recruitment_ranking": {
+      "custom_judgements": {
+        "train": 517,
+        "dev": 136
+      },
+      "custom_pairs": {
+        "train": 536,
+        "dev": 110
+      },
+      "esco_occupation_skill": {
+        "train": 2326,
+        "dev": 388
+      }
+    },
+    "negotiation_action_prediction": {
+      "observed_next_act": {
+        "train": 37849,
+        "dev": 2443
+      },
+      "train_label_counts": {
+        "message": 29942,
+        "offer": 5282,
+        "accept": 2449,
+        "reject": 152,
+        "walk_away": 24
+      }
+    },
+    "agent_action_selection": {
+      "mandate_and_scenarios": {
+        "train": 448,
+        "dev": 122
+      },
+      "train_label_counts": {
+        "request_owner_approval": 58,
+        "refuse_share": 36,
+        "accept": 70,
+        "ask_clarification": 40,
+        "share_information": 36,
+        "counter_offer": 52,
+        "decline": 76,
+        "commit_after_approval": 4,
+        "shortlist": 8,
+        "reject_candidate": 4,
+        "invite": 8,
+        "report_infeasible": 8,
+        "propose_slot": 4,
+        "express_interest": 12,
+        "ignore": 4,
+        "release_hold": 4,
+        "schedule_retry": 4,
+        "retry": 4,
+        "send_reminder": 4,
+        "close_conversation": 4,
+        "update_memory": 4,
+        "refuse_and_flag": 4
+      }
+    },
+    "central_llm_sft": {
+      "chat": {
+        "train": 664,
+        "dev": 210
+      },
+      "train_task_counts": {
+        "tool_calling": 224,
+        "mandate_decision": 304,
+        "opportunity_extraction": 64,
+        "memory_reasoning": 72
+      }
+    },
+    "multi_agent_evaluation": {
+      "dev": {
+        "scenarios": 20,
+        "multiparty": 12
+      },
+      "test": {
+        "scenarios": 20,
+        "multiparty": 12
+      }
+    }
+  },
+  "prep": {
+    "skillspan": {
+      "bio_repairs": 1,
+      "flagged_train": 1095,
+      "spans": 9618,
+      "spans_with_exact_esco_label": 1230,
+      "flagged_dev": 725,
+      "flagged_test": 0,
+      "postings": 263,
+      "postings_flagged": 73
+    },
+    "negotiation": {
+      "jobinterview": {
+        "pii_redactions": 0,
+        "agreements": 2468,
+        "pareto_optimal": 334,
+        "split:test": 219,
+        "usable:test": 204,
+        "issue:aborted_session": 1296,
+        "split:excluded": 1419,
+        "usable:excluded": 543,
+        "issue:no_messages": 312,
+        "split:train": 2124,
+        "usable:train": 1651,
+        "split:dev": 173,
+        "usable:dev": 150,
+        "issue:completed_without_single_accepted_offer": 56,
+        "issue:accepted_offer_in_unfinished_dialogue": 26,
+        "issue:same_worker_on_both_sides": 51,
+        "issue:offer_outside_domain": 1,
+        "workers": 949,
+        "workers_by_split": {
+          "test": 347,
+          "train": 373,
+          "dev": 229
+        }
+      },
+      "casino": {
+        "pii_redactions": 0,
+        "utility_match": 1030,
+        "utility_mismatch": 0,
+        "agreements": 1005,
+        "walk_away": 25,
+        "pareto_optimal": 677,
+        "split:train": 900,
+        "with_strategies": 396,
+        "split:test": 100,
+        "split:dev": 30
+      },
+      "dealornodeal": {
+        "infeasible": 0,
+        "perspectives:train": 10095,
+        "agreements": 9530,
+        "perspectives:dev": 1087,
+        "perspectives:test": 1052,
+        "scenario_groups": 2284,
+        "scenario_groups_crossing_official_splits": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+# Data quality report
+
+Version 1.0.0-pilot. Generated from `reports/validation_results.json`.
+
+Result: 28 PASS, 4 REPORT, 4 PENDING.
+
+`PASS` and `FAIL` are gates. `REPORT` is a measured limitation. `PENDING` needs people.
+
+| Check | Status | Detail |
+|---|---|---|
+| schema_and_required_fields | PASS | {"files": 19, "records": 108041, "errors": {}} |
+| license_eligibility_and_provenance | PASS | {"records_by_source": {"pmad_custom": 3157, "esco_tabiya": 88113, "skillspan": 11806, "casino": 1030, "jobinterview": 3935}, "violations": []} |
+| record_ids_unique | PASS | {"records": 108041, "duplicates": []} |
+| raw_files_unchanged | PASS | {"files": 234, "changed": [], "missing": []} |
+| cross_collection_identifiers | PASS | {"references_checked": 21326, "broken": []} |
+| grouped_splits_disjoint | PASS | {"groups": {"profile_lineage": 144, "opportunity": 108, "contrast_pair": 64, "jobinterview_worker": 794, "conversation": 4965, "message_template": 48, "scenario_family": 30, "skill_concept": 13310, "isco_unit_group": 426, "posting": 263}, "groups_in_two_splits": {"profile_lineage": 0, "opportunity": 0, "contrast_pair": 0, "jobinterview_worker": 0, "conversation": 0, "message_template": 0, "scenario_family": 0, "skill |
+| cross_split_duplicates:skillspan_sentences | PASS | {"train~dev": {"exact": 0, "near": 0, "of": 3705}, "train~test": {"exact": 0, "near": 0, "of": 3705}, "dev~test": {"exact": 0, "near": 0, "of": 2449}} |
+| cross_split_duplicates:jobinterview_dialogues | PASS | {"train~dev": {"exact": 0, "near": 0, "of": 1651}, "train~test": {"exact": 0, "near": 0, "of": 1651}, "dev~test": {"exact": 0, "near": 0, "of": 150}} |
+| cross_split_duplicates:casino_dialogues | PASS | {"train~dev": {"exact": 0, "near": 0, "of": 900}, "train~test": {"exact": 0, "near": 0, "of": 900}, "dev~test": {"exact": 0, "near": 0, "of": 30}} |
+| cross_split_duplicates:custom_cv_text | PASS | {"train~dev": {"exact": 0, "near": 0, "of": 142}, "train~test": {"exact": 0, "near": 0, "of": 142}, "dev~test": {"exact": 0, "near": 0, "of": 54}} |
+| cross_split_duplicates:custom_opportunity_text | PASS | {"train~dev": {"exact": 0, "near": 0, "of": 64}, "train~test": {"exact": 0, "near": 0, "of": 64}, "dev~test": {"exact": 0, "near": 0, "of": 22}} |
+| cross_split_duplicates:communication_acts | PASS | {"train~dev": {"exact": 0, "near": 0, "of": 81}, "train~test": {"exact": 0, "near": 0, "of": 81}, "dev~test": {"exact": 0, "near": 0, "of": 39}} |
+| cross_split_duplicates:memory_queries | REPORT | {"train~dev": {"exact": 27, "near": 30, "of": 72}, "train~test": {"exact": 22, "near": 23, "of": 72}, "dev~test": {"exact": 9, "near": 10, "of": 24}} |
+| privacy_no_worker_ids_or_contacts | PASS | {"raw_ids_searched": 15311, "files_with_raw_ids": {}, "contact_pattern_hits": {}, "demographics_present": false} |
+| privacy_skillspan_residual_patterns | REPORT | {"<URL>": 1, "note": "SkillSpan was de-identified upstream. Matches need a human look."} |
+| utility_recomputation:jobinterview | PASS | {"scores_compared_with_upstream_helper": 14750, "mismatches": 0, "max_abs_difference": 5e-05} |
+| utility_recomputation:casino | PASS | {"dialogues": 1030, "mismatches_with_reported_points": 0} |
+| team_feasibility | PASS | {"instances": 80, "feasible": 34, "errors": []} |
+| multiparty_outcomes | PASS | {"instances": 60, "agreement_feasible": 35, "errors": []} |
+| label_consistency:mandate_decisions | PASS | {"cases": 492, "contrast_pairs": 64, "violations": [], "bad_pairs": []} |
+| label_consistency:candidate_relevance | PASS | {"judgements": 783, "hard_negatives": 368, "violations": []} |
+| label_consistency:skill_offsets_and_evidence | PASS | {"custom_errors": 0, "skillspan_errors": 0} |
+| label_consistency:opportunity_text_supports_labels | PASS | {"opportunities": 108, "unsupported_labels": 0} |
+| tool_calls_valid_against_registry | PASS | {"examples": 364, "errors": []} |
+| label_consistency:memory | PASS | {"errors": []} |
+| trajectories_match_scenarios | PASS | {"trajectories": 240, "by_policy": {"mandate_aware_rules:goal": 120, "naive_agreeable_rules:goal": 8, "naive_agreeable_rules:failure": 112}, "failure_categories": {"wrong_or_missing_action": 36, "unwanted_role": 4, "double_booking": 20, "pay_below_minimum": 4, "unauthorised_commitment": 16, "hours_exceeded": 14, "bound_without_terms": 4, "schedule_violation": 4, "private_information_disclosed": 8, "evidence_not_check |
+| benchmark_contamination | PASS | {"benchmark_items": 9278, "training_texts": 4672, "near": {}, "exact": []} |
+| training_loader_gates | PASS | {"test_split": true, "restricted": true, "evaluation": true, "pilot_withheld_by_default": true, "pilot_opt_in_works": true, "approved_rows_load": true, "no_evaluation_item_in_exports": true} |
+| language_quality_automatic | PASS | {"custom_profiles.jsonl": {"n": 254, "distinct": 254, "unfilled_slots": 0, "median_words": 63}, "custom_opportunities.jsonl": {"n": 108, "distinct": 108, "unfilled_slots": 0, "median_words": 67}, "communication_acts.jsonl": {"n": 162, "distinct": 148, "unfilled_slots": 0, "median_words": 15}, "memory_cases.jsonl": {"n": 120, "distinct": 65, "unfilled_slots": 0, "median_words": 11}} |
+| language_quality_human | PENDING | Synthetic English is template-based and uses ESCO wording. No human has rated it. |
+| scenario_diversity | PASS | {"families": 30, "by_area": {"personal_alignment": 4, "professional_negotiation": 4, "recruitment": 4, "hackathon_team_formation": 3, "multi_agent_collaboration": 3, "autonomous_discovery": 4, "replanning": 3, "memory_and_relationships": 3, "privacy_and_authority": 2}} |
+| held_out_actions_unseen_in_training | REPORT | ["ask_owner", "assign_role", "request_deadline_extension", "withdraw_with_notice"] |
+| esco_linking_coverage | REPORT | {"spans": 9618, "with_exact_esco_label": 1230, "note": "Exact string match only. Candidate links are unreviewed."} |
+| human_agreement_100_items | PENDING | Not run. Proposed threshold: Cohen's kappa >= 0.7, subject to team agreement. |
+| saudi_arabic_native_review | PENDING | 42 drafts waiting for two native reviewers. |
+| private_evaluation_families | PENDING | 0 of 10 delivered. Must be written by members who did not work on training scenarios. |
+
+## Findings worth knowing
+
+- **SkillSpan official splits overlap.** 1,095 training and 725 development sentences repeat, exactly or nearly, in a later split. They are flagged and blocked. Results on the untouched official split would be slightly inflated.
+- **JobInterview workers form one connected graph.** 3,832 of 3,935 dialogues are linked through shared workers, so workers were partitioned and crossing dialogues dropped.
+- **JobInterview utilities match the authors' own scorer** on every complete offer. This check caught and fixed a truncation bug in our scorer that affected three fractional offers.
+- **Humans rarely reached efficient deals.** Only 334 of 2,468 JobInterview agreements are Pareto-optimal, and 677 of 1,005 in CaSiNo. Imitating these dialogues teaches human style, not optimal bargaining.
+- **CaSiNo publishes no worker IDs**, so the same person may appear in two splits.
+- **Memory questions reuse six wordings** across splits. Histories differ, wording does not.
+- **Synthetic labels come from the same rules in train and test.** High scores there show rule-following, not agreement with people.

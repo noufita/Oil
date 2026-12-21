@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# Re-downloadable, licence-isolated, or regenerated: checksums are tracked in datasets/manifests/
+datasets/raw/*
+datasets/interim/*
+datasets/restricted/*
+!datasets/*/README.md

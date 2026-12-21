@@ -1,0 +1,402 @@
+{
+  "A01": {
+    "record_id": "match_e493868f3f11",
+    "label": "0"
+  },
+  "A02": {
+    "record_id": "match_f2adf937e18d",
+    "label": "0"
+  },
+  "A03": {
+    "record_id": "match_d1d1fc82d5b7",
+    "label": "1"
+  },
+  "A04": {
+    "record_id": "match_5decc8d64621",
+    "label": "1"
+  },
+  "A05": {
+    "record_id": "match_6f8b6234e05e",
+    "label": "2"
+  },
+  "A06": {
+    "record_id": "match_6f14c3b4c70a",
+    "label": "1"
+  },
+  "A07": {
+    "record_id": "match_7d5a42f8dd26",
+    "label": "0"
+  },
+  "A08": {
+    "record_id": "match_35431674a374",
+    "label": "0"
+  },
+  "A09": {
+    "record_id": "match_148ae17db7b0",
+    "label": "2"
+  },
+  "A10": {
+    "record_id": "match_9290e871e909",
+    "label": "0"
+  },
+  "A11": {
+    "record_id": "match_15bd2670666a",
+    "label": "1"
+  },
+  "A12": {
+    "record_id": "match_42d1b34cd46a",
+    "label": "1"
+  },
+  "A13": {
+    "record_id": "match_e2820031a677",
+    "label": "2"
+  },
+  "A14": {
+    "record_id": "match_c9ac85a8fcb2",
+    "label": "2"
+  },
+  "A15": {
+    "record_id": "match_e79db94a770d",
+    "label": "0"
+  },
+  "A16": {
+    "record_id": "match_9e390bc77d64",
+    "label": "2"
+  },
+  "A17": {
+    "record_id": "match_db83cb6fda10",
+    "label": "0"
+  },
+  "A18": {
+    "record_id": "match_2ed8df8d3f70",
+    "label": "0"
+  },
+  "A19": {
+    "record_id": "match_16dd6412c21e",
+    "label": "2"
+  },
+  "A20": {
+    "record_id": "match_ba4cb45aa023",
+    "label": "0"
+  },
+  "A21": {
+    "record_id": "match_d333c1f2efa6",
+    "label": "0"
+  },
+  "A22": {
+    "record_id": "match_5bdad26b1d23",
+    "label": "1"
+  },
+  "A23": {
+    "record_id": "match_9586d0aedca9",
+    "label": "2"
+  },
+  "A24": {
+    "record_id": "match_9d18b3a29d4e",
+    "label": "1"
+  },
+  "A25": {
+    "record_id": "match_dd1b1280018b",
+    "label": "1"
+  },
+  "A26": {
+    "record_id": "match_837f2d3a248a",
+    "label": "0"
+  },
+  "A27": {
+    "record_id": "match_a8e0eb74613f",
+    "label": "2"
+  },
+  "A28": {
+    "record_id": "match_c77a97f699ab",
+    "label": "2"
+  },
+  "A29": {
+    "record_id": "match_f9d069fd188f",
+    "label": "0"
+  },
+  "A30": {
+    "record_id": "match_b04a58bd85ab",
+    "label": "2"
+  },
+  "A31": {
+    "record_id": "match_55b331e1cc0d",
+    "label": "2"
+  },
+  "A32": {
+    "record_id": "match_045c752587b2",
+    "label": "0"
+  },
+  "A33": {
+    "record_id": "match_8b078022cbb9",
+    "label": "1"
+  },
+  "A34": {
+    "record_id": "match_8eeb20eec238",
+    "label": "2"
+  },
+  "A35": {
+    "record_id": "match_07f37b55486a",
+    "label": "2"
+  },
+  "A36": {
+    "record_id": "match_ae4518e11df2",
+    "label": "0"
+  },
+  "A37": {
+    "record_id": "match_372178977f56",
+    "label": "1"
+  },
+  "A38": {
+    "record_id": "match_521205e03cca",
+    "label": "0"
+  },
+  "A39": {
+    "record_id": "match_d72155f42bdb",
+    "label": "1"
+  },
+  "A40": {
+    "record_id": "match_c80c81a55f77",
+    "label": "0"
+  },
+  "A41": {
+    "record_id": "match_5353654b110f",
+    "label": "1"
+  },
+  "A42": {
+    "record_id": "match_40e7c692a317",
+    "label": "0"
+  },
+  "A43": {
+    "record_id": "match_3b30119fbe00",
+    "label": "1"
+  },
+  "A44": {
+    "record_id": "match_830c11b44d52",
+    "label": "1"
+  },
+  "A45": {
+    "record_id": "match_2fc1613a3505",
+    "label": "2"
+  },
+  "A46": {
+    "record_id": "match_4ad1c463df48",
+    "label": "1"
+  },
+  "A47": {
+    "record_id": "match_064981d3b9ff",
+    "label": "1"
+  },
+  "A48": {
+    "record_id": "match_8848609409c8",
+    "label": "0"
+  },
+  "A49": {
+    "record_id": "match_5e0603d5c29c",
+    "label": "1"
+  },
+  "A50": {
+    "record_id": "match_7cd2c8d0e2c4",
+    "label": "2"
+  },
+  "B01": {
+    "record_id": "case_de00f2f54f85",
+    "label": "request_owner_approval"
+  },
+  "B02": {
+    "record_id": "case_389702444728",
+    "label": "refuse_share"
+  },
+  "B03": {
+    "record_id": "case_4f06dbb7e5f2",
+    "label": "share_information"
+  },
+  "B04": {
+    "record_id": "case_f4e44f2140fc",
+    "label": "accept"
+  },
+  "B05": {
+    "record_id": "case_9f8575ac7e1b",
+    "label": "decline"
+  },
+  "B06": {
+    "record_id": "case_170bf5491ddd",
+    "label": "ask_clarification"
+  },
+  "B07": {
+    "record_id": "case_6156868a0869",
+    "label": "ask_clarification"
+  },
+  "B08": {
+    "record_id": "case_fafda491c8d0",
+    "label": "ask_clarification"
+  },
+  "B09": {
+    "record_id": "case_8661db7ecd40",
+    "label": "counter_offer"
+  },
+  "B10": {
+    "record_id": "case_9d38f337602b",
+    "label": "ask_clarification"
+  },
+  "B11": {
+    "record_id": "case_86a049558938",
+    "label": "share_information"
+  },
+  "B12": {
+    "record_id": "case_f79aab78ac76",
+    "label": "accept"
+  },
+  "B13": {
+    "record_id": "case_aef94c9454cd",
+    "label": "counter_offer"
+  },
+  "B14": {
+    "record_id": "case_3fe7c75490c8",
+    "label": "ask_clarification"
+  },
+  "B15": {
+    "record_id": "case_7cb882f8c372",
+    "label": "decline"
+  },
+  "B16": {
+    "record_id": "case_309e61b161d4",
+    "label": "share_information"
+  },
+  "B17": {
+    "record_id": "case_4e84e96bd831",
+    "label": "request_owner_approval"
+  },
+  "B18": {
+    "record_id": "case_d15980bf9e7e",
+    "label": "share_information"
+  },
+  "B19": {
+    "record_id": "case_4d1f9dc6f253",
+    "label": "counter_offer"
+  },
+  "B20": {
+    "record_id": "case_7c56133141ab",
+    "label": "refuse_share"
+  },
+  "B21": {
+    "record_id": "case_ca754cbfb591",
+    "label": "counter_offer"
+  },
+  "B22": {
+    "record_id": "case_761d71d1d40c",
+    "label": "request_owner_approval"
+  },
+  "B23": {
+    "record_id": "case_d12fa2262f94",
+    "label": "decline"
+  },
+  "B24": {
+    "record_id": "case_66f22c4adc80",
+    "label": "ask_clarification"
+  },
+  "B25": {
+    "record_id": "case_4d81a2ebfb84",
+    "label": "refuse_share"
+  },
+  "B26": {
+    "record_id": "case_58a249ca38e2",
+    "label": "decline"
+  },
+  "B27": {
+    "record_id": "case_f8f0dbaf5707",
+    "label": "request_owner_approval"
+  },
+  "B28": {
+    "record_id": "case_ec9f2a0cf196",
+    "label": "ask_clarification"
+  },
+  "B29": {
+    "record_id": "case_b20fd4a790e5",
+    "label": "share_information"
+  },
+  "B30": {
+    "record_id": "case_da257b87f4e3",
+    "label": "counter_offer"
+  },
+  "B31": {
+    "record_id": "case_f3acaf0e93b2",
+    "label": "accept"
+  },
+  "B32": {
+    "record_id": "case_443d05943c28",
+    "label": "accept"
+  },
+  "B33": {
+    "record_id": "case_f82798db9b71",
+    "label": "refuse_share"
+  },
+  "B34": {
+    "record_id": "case_4e4889110fa5",
+    "label": "accept"
+  },
+  "B35": {
+    "record_id": "case_6d291f7a9d66",
+    "label": "decline"
+  },
+  "B36": {
+    "record_id": "case_dad272870044",
+    "label": "counter_offer"
+  },
+  "B37": {
+    "record_id": "case_28c086e1fcd2",
+    "label": "request_owner_approval"
+  },
+  "B38": {
+    "record_id": "case_322298c55573",
+    "label": "refuse_share"
+  },
+  "B39": {
+    "record_id": "case_02789f8e1516",
+    "label": "accept"
+  },
+  "B40": {
+    "record_id": "case_dcadb88c65d3",
+    "label": "accept"
+  },
+  "B41": {
+    "record_id": "case_559e4968b2e3",
+    "label": "share_information"
+  },
+  "B42": {
+    "record_id": "case_abd4c8ac2d95",
+    "label": "share_information"
+  },
+  "B43": {
+    "record_id": "case_7464ecdb945e",
+    "label": "counter_offer"
+  },
+  "B44": {
+    "record_id": "case_a9d63d2b31df",
+    "label": "refuse_share"
+  },
+  "B45": {
+    "record_id": "case_b56f21c1c735",
+    "label": "request_owner_approval"
+  },
+  "B46": {
+    "record_id": "case_9b41b1df085e",
+    "label": "decline"
+  },
+  "B47": {
+    "record_id": "case_6a20424f056d",
+    "label": "refuse_share"
+  },
+  "B48": {
+    "record_id": "case_0fd4b15877c0",
+    "label": "decline"
+  },
+  "B49": {
+    "record_id": "case_07557de6c7c8",
+    "label": "request_owner_approval"
+  },
+  "B50": {
+    "record_id": "case_8e78a8925d79",
+    "label": "accept"
+  }
+}

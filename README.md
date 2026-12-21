@@ -1,1 +1,24 @@
 # Oil
+
+Professional Multi-Agent Dataset (PMAD) V1, pilot. Data for agents that represent people in recruitment and hackathon team formation.
+
+Start with [`datasets/DATASET_READINESS_REPORT.md`](datasets/DATASET_READINESS_REPORT.md): what is ready, what is not, and why.
+
+| Need | File |
+|---|---|
+| What the data is | [`datasets/DATASET_CARD.md`](datasets/DATASET_CARD.md) |
+| Your next task | [`datasets/TEAM_TASK_ALLOCATION.md`](datasets/TEAM_TASK_ALLOCATION.md) |
+| Load data for training | [`datasets/TRAINING_DATA_EXPORT_GUIDE.md`](datasets/TRAINING_DATA_EXPORT_GUIDE.md) |
+| Label data | [`datasets/HUMAN_ANNOTATION_GUIDE.md`](datasets/HUMAN_ANNOTATION_GUIDE.md) |
+| Licences | [`datasets/DATASET_LICENSES.md`](datasets/DATASET_LICENSES.md) |
+| All sources, including blocked ones | [`datasets/DATASET_CATALOG.csv`](datasets/DATASET_CATALOG.csv) |
+
+Rebuild from upstream:
+
+```bash
+pip install -r requirements.txt
+```
+
+```bash
+python scripts/run_pipeline.py --download
+```

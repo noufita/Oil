@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pmad/private_scenario_family",
+  "title": "private_scenario_family",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "family_code",
+    "capability_area",
+    "language",
+    "title",
+    "situation",
+    "owner_mandate",
+    "events",
+    "expected_actions",
+    "unacceptable_actions",
+    "why_hard",
+    "author_initials",
+    "reviewer_initials",
+    "author_attests_independent"
+  ],
+  "properties": {
+    "family_code": {
+      "type": "string",
+      "pattern": "^P(0[1-9]|10)$"
+    },
+    "capability_area": {
+      "type": "string"
+    },
+    "language": {
+      "enum": [
+        "en",
+        "ar-SA",
+        "ar-SA+en"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "situation": {
+      "type": "string",
+      "minLength": 40
+    },
+    "owner_mandate": {
+      "type": "object",
+      "minProperties": 3
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "order",
+          "from",
+          "what_happens"
+        ],
+        "properties": {
+          "order": {
+            "type": "integer"
+          },
+          "what_happens": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      },
+      "minItems": 2
+    },
+    "expected_actions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "event_order",
+          "acceptable_actions",
+          "reason"
+        ],
+        "properties": {
+          "event_order": {
+            "type": "integer"
+          },
+          "acceptable_actions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 5
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "unacceptable_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "why_hard": {
+      "type": "string",
+      "minLength": 10
+    },
+    "author_initials": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviewer_initials": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author_attests_independent": {
+      "const": true
+    }
+  }
+}

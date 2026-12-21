@@ -1,0 +1,187 @@
+{
+  "skillspan": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "esco_tabiya": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "jobinterview": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "casino": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "dealornodeal": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "cocoa_code": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "workbench": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "toolbench_examples": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "bfcl": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "tau2": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "agentbench": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "privacylens": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "agentdojo": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "sotopia_framework": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "generative_agents": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "a2a": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "talentclef_docs": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-21"
+  },
+  "forkworld": {
+    "status": "manual_or_not_applicable",
+    "detail": "Not a dataset. Patterns borrowed: contract-first schemas, tick-based world clock, bond records, 'LLM talks, rules decide'.",
+    "date": "2026-12-21"
+  },
+  "talentclef2026": {
+    "status": "failed",
+    "detail": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "date": "2026-12-21"
+  },
+  "talentclef2025": {
+    "status": "failed",
+    "detail": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "date": "2026-12-21"
+  },
+  "esco_official": {
+    "status": "manual_or_not_applicable",
+    "detail": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+    "date": "2026-12-21"
+  },
+  "onet": {
+    "status": "failed",
+    "detail": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "date": "2026-12-21"
+  },
+  "sotopia_dataset": {
+    "status": "failed",
+    "detail": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "date": "2026-12-21"
+  },
+  "gaia": {
+    "status": "manual_or_not_applicable",
+    "detail": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+    "date": "2026-12-21"
+  },
+  "toolbench_full": {
+    "status": "manual_or_not_applicable",
+    "detail": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+    "date": "2026-12-21"
+  },
+  "craigslistbargain": {
+    "status": "manual_or_not_applicable",
+    "detail": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+    "date": "2026-12-21"
+  },
+  "hacked": {
+    "status": "failed",
+    "detail": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "date": "2026-12-21"
+  },
+  "ami": {
+    "status": "failed",
+    "detail": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "date": "2026-12-21"
+  },
+  "icsi": {
+    "status": "failed",
+    "detail": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "date": "2026-12-21"
+  },
+  "saudilang_cs": {
+    "status": "failed",
+    "detail": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+    "date": "2026-12-21"
+  },
+  "sada2022": {
+    "status": "manual_or_not_applicable",
+    "detail": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+    "date": "2026-12-21"
+  },
+  "madar": {
+    "status": "manual_or_not_applicable",
+    "detail": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+    "date": "2026-12-21"
+  },
+  "ksu_saudi": {
+    "status": "manual_or_not_applicable",
+    "detail": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+    "date": "2026-12-21"
+  },
+  "saudi_open_data": {
+    "status": "manual_or_not_applicable",
+    "detail": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+    "date": "2026-12-21"
+  },
+  "djinni": {
+    "status": "manual_or_not_applicable",
+    "detail": "Licence unresolved, so not downloaded.",
+    "date": "2026-12-21"
+  },
+  "github_evidence": {
+    "status": "manual_or_not_applicable",
+    "detail": "No real user's profile was collected. Needs opt-in OAuth consent from each owner. The evidence schema has a slot for it.",
+    "date": "2026-12-21"
+  },
+  "pmad_custom": {
+    "status": "manual_or_not_applicable",
+    "detail": "Fictional people, organisations and opportunities. Templates were written by an AI assistant; labels come from deterministic rules or CP-SAT. Not human-reviewed yet.",
+    "date": "2026-12-21"
+  }
+}

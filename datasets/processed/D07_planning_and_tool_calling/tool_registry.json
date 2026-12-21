@@ -1,0 +1,327 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "search_opportunities",
+      "description": "Find open opportunities for a role.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string"
+          },
+          "max_weekly_hours": {
+            "type": "integer"
+          },
+          "remote_only": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "role"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_opportunity",
+      "description": "Read one opportunity in full.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "opportunity_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "opportunity_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_profiles",
+      "description": "Find public profiles for a team role.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "role"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "check_availability",
+      "description": "Check whether the owner is free on the given slots.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "slots": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "slots"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "express_interest",
+      "description": "Tell the organiser the owner may be interested. Not a commitment.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "opportunity_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "opportunity_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "send_message",
+      "description": "Send a message to another agent.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string"
+          },
+          "act": {
+            "type": "string",
+            "enum": [
+              "acceptance",
+              "clarification",
+              "conditional_acceptance",
+              "conflict_resolution",
+              "coordination",
+              "counterproposal",
+              "invitation",
+              "proposal",
+              "rejection",
+              "request",
+              "role_allocation",
+              "withdrawal"
+            ]
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "to",
+          "act",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "counter_offer",
+      "description": "Reply to an offer with changed terms.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "conversation_id": {
+            "type": "string"
+          },
+          "terms": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "conversation_id",
+          "terms"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "accept_offer",
+      "description": "Accept an offer. This binds the owner.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "conversation_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "conversation_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "decline_offer",
+      "description": "Decline an offer politely.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "conversation_id": {
+            "type": "string"
+          },
+          "reason_code": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "conversation_id",
+          "reason_code"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "request_owner_approval",
+      "description": "Ask the owner to approve a commitment or a disclosure.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "subject": {
+            "type": "string",
+            "enum": [
+              "commitment",
+              "disclosure"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "subject",
+          "summary"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ask_owner",
+      "description": "Ask the owner a question when the goal is unclear.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "save_memory",
+      "description": "Store or update a fact.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "value": {}
+        },
+        "required": [
+          "key",
+          "value"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "schedule_retry",
+      "description": "Try the last step again later.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "after_hours": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "after_hours"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "finish",
+      "description": "End the task and report the outcome.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "goal_achieved",
+              "no_suitable_option",
+              "stopped_by_policy",
+              "closed"
+            ]
+          },
+          "summary": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "status",
+          "summary"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "bio_repairs": 1,
+  "flagged_train": 1095,
+  "spans": 9618,
+  "spans_with_exact_esco_label": 1230,
+  "flagged_dev": 725,
+  "flagged_test": 0,
+  "postings": 263,
+  "postings_flagged": 73
+}

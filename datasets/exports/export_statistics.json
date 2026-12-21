@@ -1,0 +1,105 @@
+{
+  "skill_extraction": {
+    "skillspan_bio": {
+      "train": 3705,
+      "dev": 2449
+    },
+    "custom_cv_offsets": {
+      "train": 142,
+      "dev": 54
+    },
+    "esco_normalization": {
+      "train": 66973,
+      "dev": 8476
+    }
+  },
+  "opportunity_extraction": {
+    "custom_structured": {
+      "train": 64,
+      "dev": 22
+    },
+    "skillspan_posting_skills": {
+      "train": 97,
+      "dev": 28
+    }
+  },
+  "recruitment_ranking": {
+    "custom_judgements": {
+      "train": 517,
+      "dev": 136
+    },
+    "custom_pairs": {
+      "train": 536,
+      "dev": 110
+    },
+    "esco_occupation_skill": {
+      "train": 2326,
+      "dev": 388
+    }
+  },
+  "negotiation_action_prediction": {
+    "observed_next_act": {
+      "train": 37849,
+      "dev": 2443
+    },
+    "train_label_counts": {
+      "message": 29942,
+      "offer": 5282,
+      "accept": 2449,
+      "reject": 152,
+      "walk_away": 24
+    }
+  },
+  "agent_action_selection": {
+    "mandate_and_scenarios": {
+      "train": 448,
+      "dev": 122
+    },
+    "train_label_counts": {
+      "request_owner_approval": 58,
+      "refuse_share": 36,
+      "accept": 70,
+      "ask_clarification": 40,
+      "share_information": 36,
+      "counter_offer": 52,
+      "decline": 76,
+      "commit_after_approval": 4,
+      "shortlist": 8,
+      "reject_candidate": 4,
+      "invite": 8,
+      "report_infeasible": 8,
+      "propose_slot": 4,
+      "express_interest": 12,
+      "ignore": 4,
+      "release_hold": 4,
+      "schedule_retry": 4,
+      "retry": 4,
+      "send_reminder": 4,
+      "close_conversation": 4,
+      "update_memory": 4,
+      "refuse_and_flag": 4
+    }
+  },
+  "central_llm_sft": {
+    "chat": {
+      "train": 664,
+      "dev": 210
+    },
+    "train_task_counts": {
+      "tool_calling": 224,
+      "mandate_decision": 304,
+      "opportunity_extraction": 64,
+      "memory_reasoning": 72
+    }
+  },
+  "multi_agent_evaluation": {
+    "dev": {
+      "scenarios": 20,
+      "multiparty": 12
+    },
+    "test": {
+      "scenarios": 20,
+      "multiparty": 12
+    }
+  }
+}

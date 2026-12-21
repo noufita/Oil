@@ -1,0 +1,48 @@
+{
+  "jobinterview": {
+    "pii_redactions": 0,
+    "agreements": 2468,
+    "pareto_optimal": 334,
+    "split:test": 219,
+    "usable:test": 204,
+    "issue:aborted_session": 1296,
+    "split:excluded": 1419,
+    "usable:excluded": 543,
+    "issue:no_messages": 312,
+    "split:train": 2124,
+    "usable:train": 1651,
+    "split:dev": 173,
+    "usable:dev": 150,
+    "issue:completed_without_single_accepted_offer": 56,
+    "issue:accepted_offer_in_unfinished_dialogue": 26,
+    "issue:same_worker_on_both_sides": 51,
+    "issue:offer_outside_domain": 1,
+    "workers": 949,
+    "workers_by_split": {
+      "test": 347,
+      "train": 373,
+      "dev": 229
+    }
+  },
+  "casino": {
+    "pii_redactions": 0,
+    "utility_match": 1030,
+    "utility_mismatch": 0,
+    "agreements": 1005,
+    "walk_away": 25,
+    "pareto_optimal": 677,
+    "split:train": 900,
+    "with_strategies": 396,
+    "split:test": 100,
+    "split:dev": 30
+  },
+  "dealornodeal": {
+    "infeasible": 0,
+    "perspectives:train": 10095,
+    "agreements": 9530,
+    "perspectives:dev": 1087,
+    "perspectives:test": 1052,
+    "scenario_groups": 2284,
+    "scenario_groups_crossing_official_splits": 0
+  }
+}

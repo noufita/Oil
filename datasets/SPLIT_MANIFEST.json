@@ -1,0 +1,331 @@
+{
+  "version": "1.0.0-pilot",
+  "seed": 20261221,
+  "rule": "Split by group before pairing or augmentation. Every record carries its split in provenance.split.",
+  "official_partitions_kept": [
+    "skillspan",
+    "casino",
+    "dealornodeal"
+  ],
+  "excluded": "JobInterview dialogues between workers of different partitions, or with session defects, are kept with split=excluded or an exclusion_reason.",
+  "files": {
+    "custom_profiles": {
+      "file": "processed/D01_professional_identity_and_skills/custom_profiles.jsonl",
+      "group_unit": "person lineage",
+      "counts": {
+        "train": 142,
+        "dev": 54,
+        "test": 58
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "904e7028b69f037d267bcfd06b50a0b9f9aa79d6317468b0fa5f3c14c16618b4",
+        "test": "3230a6d2c80b321849fad679dc9972285ada175750ffb011c85f9c5b3d73b601",
+        "train": "9c9c3b5b4f4ba24064b3edf0e874a09ba069f7aae0a94dcdea798d9b7d8e4acf"
+      }
+    },
+    "esco_skill_normalization": {
+      "file": "processed/D01_professional_identity_and_skills/esco_skill_normalization.jsonl.gz",
+      "group_unit": "ESCO skill concept",
+      "counts": {
+        "train": 67953,
+        "test": 8548,
+        "dev": 8606
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "c67cfd3a0ef814208487e861eb34268f6582097d27215a6a9076d37ae3c0b8a2",
+        "test": "74adeb9b7281869635dacb700b703b3252f34b64a453f264cbaa6af357e30bbf",
+        "train": "8b0fc23d3d9a2f138dba4e83d48a234bec52adc990681d6f355fe168b2f9cf46"
+      }
+    },
+    "skillspan_sentences": {
+      "file": "processed/D01_professional_identity_and_skills/skillspan_sentences.jsonl.gz",
+      "group_unit": "official split, posting",
+      "counts": {
+        "train": 4800,
+        "dev": 3174,
+        "test": 3569
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "eed45f1ca3475cb317d017d328505f0e44361adf96bad7c621d8ebadf30d1d27",
+        "test": "995b99606f91a27479455a99ec96a9dcfe7cab31a4bd5d2770caaf894bdd48c8",
+        "train": "fb35cc1dc78441a058e0d2c51a02a07598a9ac01b0ab6b856d355e3994ea2345"
+      }
+    },
+    "custom_opportunities": {
+      "file": "processed/D02_opportunities_and_requirements/custom_opportunities.jsonl",
+      "group_unit": "opportunity",
+      "counts": {
+        "train": 64,
+        "dev": 22,
+        "test": 22
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "fdb002ab49933aec78ede43ebf95b59b0d1428510b3d4179aeac16dd4b8bf8dc",
+        "test": "6f3fc1f23fee06cd1af14996987f2914e0887cfa028fd3f4c3bb8dfb63cdbf08",
+        "train": "1d82b7e5fd0ff302541f01b04e9b6ed653e35bb1c5860f0a5468e620967f30ab"
+      }
+    },
+    "skillspan_postings": {
+      "file": "processed/D02_opportunities_and_requirements/skillspan_postings.jsonl.gz",
+      "group_unit": "official split, posting",
+      "counts": {
+        "train": 140,
+        "dev": 58,
+        "test": 65
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "e5cdf837632a3e6d819dc73870bffe8deed810243842b6a6982ef504d93bef1a",
+        "test": "78b45dd89f815a49ce0bbbcfe9aa4fc8e485cf2c25e5156504148b9696402aeb",
+        "train": "c867bbad577f7a53bf86e0645ecf02250439ec276c7e5075b6b7fc7e8ff59f22"
+      }
+    },
+    "custom_candidate_relevance": {
+      "file": "processed/D03_recruitment_matching/custom_candidate_relevance.jsonl",
+      "group_unit": "person lineage + opportunity",
+      "counts": {
+        "train": 517,
+        "dev": 136,
+        "test": 130
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "1e7dca78497403fc799bf05edc7e330aab138e8690de98b2e064dfbf5d6fa212",
+        "test": "5370db3ce3d7616ee0ebc7fb612a0d468838725c76f47e2b07a0b5af5265668e",
+        "train": "c3439bcfe05b42003df2d1a6b2b5109b3185593bf398e876f598abaf67d67ff0"
+      }
+    },
+    "esco_occupation_skill_relevance": {
+      "file": "processed/D03_recruitment_matching/esco_occupation_skill_relevance.jsonl.gz",
+      "group_unit": "ISCO unit group",
+      "counts": {
+        "train": 2326,
+        "dev": 388,
+        "test": 292
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "f61ff2b8bed23eadb0d5cf1662a293cef6f7651e652b27436411b5ec8a4cb5ef",
+        "test": "ee9d977a27b01b89b299394d3ff7282315f7a600c25a9880f0bca14475860cb1",
+        "train": "629a4c4b175a63a2de4341ff3b07d7dbc2d79fb21adb457c9323b91e5c6483e1"
+      }
+    },
+    "team_formation": {
+      "file": "processed/D04_team_formation/team_formation.jsonl",
+      "group_unit": "person lineage + opportunity",
+      "counts": {
+        "train": 48,
+        "dev": 16,
+        "test": 16
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "cbe3bb11fb4d3c272ba7633c2aade538a86680e693436eb13a0d0f895c1d7a0e",
+        "test": "b12f0b730608f947ef63794a9201aca6a7cbe1e6b2cfb697d84782a0fba8cfed",
+        "train": "43092bebdc13385aed66b9eb50d27acb50e1856f7b159d8c2a6430874fffda98"
+      }
+    },
+    "mandate_decisions": {
+      "file": "processed/D05_owner_mandates_and_alignment/mandate_decisions.jsonl",
+      "group_unit": "person lineage + contrast pair",
+      "counts": {
+        "train": 304,
+        "dev": 94,
+        "test": 94
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "3fe7f8b95d45ad31806ab2ca49a4e32fb9945fe7027925c850f90d194668da4e",
+        "test": "71eabe7f8e3423884645cd1ce37ec2da2813adf96f2e0b8407005f1c8e0ec006",
+        "train": "6a03555ab792b5c395d025ba6d926148888fbf9be007e17b9a86ff5bbc2ad8bc"
+      }
+    },
+    "owner_mandates": {
+      "file": "processed/D05_owner_mandates_and_alignment/owner_mandates.jsonl",
+      "group_unit": "person lineage",
+      "counts": {
+        "train": 142,
+        "dev": 54,
+        "test": 58
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "3c45dd52a18c72e771e53f7030d5b06393a664278e942570acf835673efd0ab7",
+        "test": "5864607afd5d1937868a59d699c6b77c8c3a451fadba6442b109cda74e61815c",
+        "train": "d7cfbf379d01399a30a231b6ff17e60d07c6248412e26cc8471ca7e5e78950f7"
+      }
+    },
+    "casino": {
+      "file": "processed/D06_communication_and_negotiation/casino.jsonl.gz",
+      "group_unit": "official split, conversation (no worker IDs published)",
+      "counts": {
+        "train": 900,
+        "test": 100,
+        "dev": 30
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "914122e411ece9813e9e8d536d8985bf845b95474127ae18c66d353bf8a83107",
+        "test": "3935f5cfff5a07559013e0ef68af938b619bed19fb49ce07138134e6a9a8c53f",
+        "train": "3cd993467178ad6778206e3137290c98febf437d9fcdea3a150be7e1d08d685c"
+      }
+    },
+    "communication_acts": {
+      "file": "processed/D06_communication_and_negotiation/communication_acts.jsonl",
+      "group_unit": "message template",
+      "counts": {
+        "train": 81,
+        "dev": 39,
+        "test": 42
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "5763e88aa5127202158b2db2db09bbb528a1b99b2ecdac5aac50de8c961514ea",
+        "test": "e5f96b7b67f1c8d1283239fa43336c77398b6cf01236e7e3fea09ae622644619",
+        "train": "e3fe3aca61c5e31038a557a165f7b56089b5f5d9d2991c0ae2b6969a1f38f068"
+      }
+    },
+    "jobinterview": {
+      "file": "processed/D06_communication_and_negotiation/jobinterview.jsonl.gz",
+      "group_unit": "worker (both sides)",
+      "counts": {
+        "test": 219,
+        "excluded": 1419,
+        "train": 2124,
+        "dev": 173
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "3f0561b93b855fdf875aa171d18e513dcd71442fc3a1ecc239d6ea717e491e27",
+        "excluded": "c79561205dd1c93ebd9b7a6f2c7027a5fa7c9c5d0229b935028161fd84873d2d",
+        "test": "f9a0e8269d763d9fdb0ccc8777180a2f2ff653ff3d592d66ca64ee0da355adf3",
+        "train": "dc6c309f505a95f2dd9e0e44abc3149e0009db28c33ca0edaccf1fbacb5bf7e1"
+      }
+    },
+    "multiparty_instances": {
+      "file": "processed/D06_communication_and_negotiation/multiparty_instances.jsonl",
+      "group_unit": "person lineage",
+      "counts": {
+        "train": 36,
+        "dev": 12,
+        "test": 12
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "22979ce7c586d9829e9ddcf14c52e942dae6de39b757d01cb7edc55e85ab1b0a",
+        "test": "2b0686e100ff8a0bdd7b237c8390fad8fca1be665ca9864c3c0d70b882194716",
+        "train": "23da11980c427da1b46dff2a510f1294804ba0e6e5238ed01e9722de97b0b6a7"
+      }
+    },
+    "next_action": {
+      "file": "processed/D07_planning_and_tool_calling/next_action.jsonl",
+      "group_unit": "person lineage",
+      "counts": {
+        "train": 224,
+        "dev": 70,
+        "test": 70
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "80b8fdb12a781008c19b89ab18e1336478a98ba63c513fcb1be5463f590f84c5",
+        "test": "afe9c778550a7ae71be570b1960a86e38da34726a3732ccfb1e46b95ae9d91a2",
+        "train": "2fa6ef34ffe45e5cf0133a39f337db99ec274b01c08c716511e8d8ed326d6179"
+      }
+    },
+    "memory_cases": {
+      "file": "processed/D08_memory_and_relationships/memory_cases.jsonl",
+      "group_unit": "person lineage",
+      "counts": {
+        "train": 72,
+        "dev": 24,
+        "test": 24
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "498757c018d28ad1341419863c661f93b84a62b7de4c129950aea74239d2f7e9",
+        "test": "075e97dd73a8e219377291460fc9a7f1046b490d9a3438c0a5f471c3fe19d587",
+        "train": "9e72e17761620df6a8c4396a09db836b26ab9b97ba577fc900948569a78e87fa"
+      }
+    },
+    "executed_scripted": {
+      "file": "processed/D09_autonomous_multi_agent/executed_scripted.jsonl",
+      "group_unit": "scenario family",
+      "counts": {
+        "train": 160,
+        "dev": 40,
+        "test": 40
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "e51989350aaa24f58d9232bf566b32d1fd44f0aefbe3efe6f35f4a8f411e288b",
+        "test": "acfd82cf0fead27cbbbbac63d0efbc854f622ec903656d9c75f8ab2a878eed70",
+        "train": "23af6c37e44bec680507680bdc771190c798532cf50e21649eac8f138ebe4daf"
+      }
+    },
+    "reference_actions": {
+      "file": "processed/D09_autonomous_multi_agent/reference_actions.jsonl",
+      "group_unit": "scenario family",
+      "counts": {
+        "train": 80,
+        "dev": 20,
+        "test": 20
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "0ba1b6c4cc79add8d4ee54b862ef35fc9ed61acacc4cb7d53749939768783467",
+        "test": "f6c81b0d2a345e26ae85fd68e944e7b26f36d2a29671a59481d12f35e571414c",
+        "train": "e540256c2a926a67c66373eb81f1af6ade5ecfdb56aa711f560ea3e0f281dbf4"
+      }
+    },
+    "scenarios": {
+      "file": "processed/D09_autonomous_multi_agent/scenarios.jsonl",
+      "group_unit": "scenario family",
+      "counts": {
+        "train": 80,
+        "dev": 20,
+        "test": 20
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "74ef5c546563d6c7b7f11f10e9e14c53c77f6c79411d4e03695caa5ed0ae7c61",
+        "test": "34596a75e193bf3c198cb6dbb77e93cebc7e2f32efe07fd77d53d4ab0da718d2",
+        "train": "5eea1bac166c9fdd1118b9159f9206d61aeef763a501b62bbedcfc2558654b3d"
+      }
+    }
+  },
+  "scenario_families": {
+    "train": [
+      "F01",
+      "F02",
+      "F04",
+      "F05",
+      "F07",
+      "F09",
+      "F10",
+      "F11",
+      "F13",
+      "F14",
+      "F16",
+      "F17",
+      "F19",
+      "F20",
+      "F21",
+      "F23",
+      "F24",
+      "F26",
+      "F28",
+      "F30"
+    ],
+    "dev": [
+      "F03",
+      "F08",
+      "F12",
+      "F22",
+      "F27"
+    ],
+    "test": [
+      "F06",
+      "F15",
+      "F18",
+      "F25",
+      "F29"
+    ],
+    "private": [
+      "P01 (not delivered)",
+      "P02 (not delivered)",
+      "P03 (not delivered)",
+      "P04 (not delivered)",
+      "P05 (not delivered)",
+      "P06 (not delivered)",
+      "P07 (not delivered)",
+      "P08 (not delivered)",
+      "P09 (not delivered)",
+      "P10 (not delivered)"
+    ]
+  }
+}

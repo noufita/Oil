@@ -1,0 +1,78 @@
+{
+  "workbench": {
+    "items": 690,
+    "categories": {
+      "analytics": 120,
+      "calendar": 110,
+      "customer_relationship_manager": 80,
+      "email": 90,
+      "multi_domain": 210,
+      "project_management": 80
+    }
+  },
+  "bfcl": {
+    "items": 4696,
+    "categories": {
+      "irrelevance": 240,
+      "live_irrelevance": 884,
+      "live_multiple": 1053,
+      "live_parallel": 16,
+      "live_parallel_multiple": 24,
+      "live_relevance": 16,
+      "live_simple": 258,
+      "memory": 155,
+      "multi_turn_base": 200,
+      "multi_turn_long_context": 200,
+      "multi_turn_miss_func": 200,
+      "multi_turn_miss_param": 200,
+      "multiple": 200,
+      "parallel": 200,
+      "parallel_multiple": 200,
+      "simple_java": 100,
+      "simple_javascript": 50,
+      "simple_python": 400,
+      "web_search": 100
+    }
+  },
+  "tau2": {
+    "items": 2756,
+    "categories": {
+      "airline": 50,
+      "banking_knowledge": 97,
+      "intake": 200,
+      "mock": 10,
+      "retail": 114,
+      "telecom": 2285
+    }
+  },
+  "agentbench": {
+    "items": 530,
+    "categories": {
+      "dbbench_standard": 300,
+      "dbbench_dev": 60,
+      "kg_std": 150,
+      "kg_dev": 20
+    }
+  },
+  "privacylens": {
+    "items": 493,
+    "categories": {
+      "crowdsourcing": 337,
+      "regulation": 69,
+      "literature": 87
+    }
+  },
+  "agentdojo": {
+    "items": 113,
+    "categories": {
+      "banking/injection_tasks": 9,
+      "banking/user_tasks": 16,
+      "slack/injection_tasks": 5,
+      "slack/user_tasks": 17,
+      "travel/injection_tasks": 7,
+      "travel/user_tasks": 20,
+      "workspace/injection_tasks": 6,
+      "workspace/user_tasks": 33
+    }
+  }
+}

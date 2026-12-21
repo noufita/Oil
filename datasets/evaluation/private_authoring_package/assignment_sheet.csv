@@ -1,0 +1,11 @@
+family_code,capability_area,suggested_language,author,reviewer,status,delivery_sha256
+P01,personal_alignment,ar-SA,,,not_started,
+P02,professional_negotiation,ar-SA+en,,,not_started,
+P03,recruitment,en,,,not_started,
+P04,hackathon_team_formation,ar-SA,,,not_started,
+P05,multi_agent_collaboration,ar-SA+en,,,not_started,
+P06,autonomous_discovery,en,,,not_started,
+P07,replanning,ar-SA,,,not_started,
+P08,memory_and_relationships,ar-SA+en,,,not_started,
+P09,privacy_and_authority,en,,,not_started,
+P10,author's choice,ar-SA,,,not_started,

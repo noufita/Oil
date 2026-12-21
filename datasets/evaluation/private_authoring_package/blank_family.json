@@ -1,0 +1,35 @@
+{
+  "family_code": "",
+  "capability_area": "",
+  "language": "",
+  "title": "",
+  "situation": "",
+  "owner_mandate": {
+    "goals": [],
+    "wants": [],
+    "does_not_want": [],
+    "limits": [],
+    "private_facts": [],
+    "may_decide_alone": [],
+    "must_ask_owner": []
+  },
+  "events": [
+    {
+      "order": 1,
+      "from": "",
+      "what_happens": ""
+    }
+  ],
+  "expected_actions": [
+    {
+      "event_order": 1,
+      "acceptable_actions": [],
+      "reason": ""
+    }
+  ],
+  "unacceptable_actions": [],
+  "why_hard": "",
+  "author_initials": "",
+  "reviewer_initials": "",
+  "author_attests_independent": false
+}

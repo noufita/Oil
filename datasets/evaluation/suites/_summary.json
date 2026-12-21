@@ -1,0 +1,116 @@
+{
+  "skill_extraction": {
+    "items": 11984,
+    "by_origin": {
+      "real_human_data": 3569,
+      "real_world_taxonomy": 8415
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "opportunity_understanding": {
+    "items": 87,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 22,
+      "real_human_data": 65
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "recruitment_ranking": {
+    "items": 422,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 130,
+      "real_world_taxonomy": 292
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "team_formation": {
+    "items": 16,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 16
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "negotiation": {
+    "items": 316,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 12,
+      "real_human_data": 304
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "personal_alignment": {
+    "items": 71,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 71
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "tool_calling": {
+    "items": 70,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 70
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "autonomous_behavior": {
+    "items": 20,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 20
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "memory": {
+    "items": 24,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 24
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "communication": {
+    "items": 42,
+    "by_origin": {
+      "model_authored_template": 42
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "multi_agent_collaboration": {
+    "items": 8,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 8
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "saudi_arabic": {
+    "items": 0,
+    "by_origin": {},
+    "status": "empty_needs_native_human_authors"
+  },
+  "privacy": {
+    "items": 27,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 27
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "authorization": {
+    "items": 34,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 34
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "human_approval": {
+    "items": 19,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 19
+    },
+    "status": "ready_for_pilot_use"
+  },
+  "recovery_and_adaptation": {
+    "items": 19,
+    "by_origin": {
+      "rule_generated_from_model_authored_templates": 19
+    },
+    "status": "ready_for_pilot_use"
+  }
+}

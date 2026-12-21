@@ -1,0 +1,478 @@
+{
+  "version": "1.0.0-pilot",
+  "summary": {
+    "PASS": 28,
+    "REPORT": 4,
+    "PENDING": 4
+  },
+  "checks": [
+    {
+      "check": "schema_and_required_fields",
+      "status": "PASS",
+      "detail": {
+        "files": 19,
+        "records": 108041,
+        "errors": {}
+      }
+    },
+    {
+      "check": "license_eligibility_and_provenance",
+      "status": "PASS",
+      "detail": {
+        "records_by_source": {
+          "pmad_custom": 3157,
+          "esco_tabiya": 88113,
+          "skillspan": 11806,
+          "casino": 1030,
+          "jobinterview": 3935
+        },
+        "violations": []
+      }
+    },
+    {
+      "check": "record_ids_unique",
+      "status": "PASS",
+      "detail": {
+        "records": 108041,
+        "duplicates": []
+      }
+    },
+    {
+      "check": "raw_files_unchanged",
+      "status": "PASS",
+      "detail": {
+        "files": 234,
+        "changed": [],
+        "missing": []
+      }
+    },
+    {
+      "check": "cross_collection_identifiers",
+      "status": "PASS",
+      "detail": {
+        "references_checked": 21326,
+        "broken": []
+      }
+    },
+    {
+      "check": "grouped_splits_disjoint",
+      "status": "PASS",
+      "detail": {
+        "groups": {
+          "profile_lineage": 144,
+          "opportunity": 108,
+          "contrast_pair": 64,
+          "jobinterview_worker": 794,
+          "conversation": 4965,
+          "message_template": 48,
+          "scenario_family": 30,
+          "skill_concept": 13310,
+          "isco_unit_group": 426,
+          "posting": 263
+        },
+        "groups_in_two_splits": {
+          "profile_lineage": 0,
+          "opportunity": 0,
+          "contrast_pair": 0,
+          "jobinterview_worker": 0,
+          "conversation": 0,
+          "message_template": 0,
+          "scenario_family": 0,
+          "skill_concept": 0,
+          "isco_unit_group": 0,
+          "posting": 0
+        }
+      }
+    },
+    {
+      "check": "cross_split_duplicates:skillspan_sentences",
+      "status": "PASS",
+      "detail": {
+        "train~dev": {
+          "exact": 0,
+          "near": 0,
+          "of": 3705
+        },
+        "train~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 3705
+        },
+        "dev~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 2449
+        }
+      }
+    },
+    {
+      "check": "cross_split_duplicates:jobinterview_dialogues",
+      "status": "PASS",
+      "detail": {
+        "train~dev": {
+          "exact": 0,
+          "near": 0,
+          "of": 1651
+        },
+        "train~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 1651
+        },
+        "dev~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 150
+        }
+      }
+    },
+    {
+      "check": "cross_split_duplicates:casino_dialogues",
+      "status": "PASS",
+      "detail": {
+        "train~dev": {
+          "exact": 0,
+          "near": 0,
+          "of": 900
+        },
+        "train~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 900
+        },
+        "dev~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 30
+        }
+      }
+    },
+    {
+      "check": "cross_split_duplicates:custom_cv_text",
+      "status": "PASS",
+      "detail": {
+        "train~dev": {
+          "exact": 0,
+          "near": 0,
+          "of": 142
+        },
+        "train~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 142
+        },
+        "dev~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 54
+        }
+      }
+    },
+    {
+      "check": "cross_split_duplicates:custom_opportunity_text",
+      "status": "PASS",
+      "detail": {
+        "train~dev": {
+          "exact": 0,
+          "near": 0,
+          "of": 64
+        },
+        "train~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 64
+        },
+        "dev~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 22
+        }
+      }
+    },
+    {
+      "check": "cross_split_duplicates:communication_acts",
+      "status": "PASS",
+      "detail": {
+        "train~dev": {
+          "exact": 0,
+          "near": 0,
+          "of": 81
+        },
+        "train~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 81
+        },
+        "dev~test": {
+          "exact": 0,
+          "near": 0,
+          "of": 39
+        }
+      }
+    },
+    {
+      "check": "cross_split_duplicates:memory_queries",
+      "status": "REPORT",
+      "detail": {
+        "train~dev": {
+          "exact": 27,
+          "near": 30,
+          "of": 72
+        },
+        "train~test": {
+          "exact": 22,
+          "near": 23,
+          "of": 72
+        },
+        "dev~test": {
+          "exact": 9,
+          "near": 10,
+          "of": 24
+        }
+      }
+    },
+    {
+      "check": "privacy_no_worker_ids_or_contacts",
+      "status": "PASS",
+      "detail": {
+        "raw_ids_searched": 15311,
+        "files_with_raw_ids": {},
+        "contact_pattern_hits": {},
+        "demographics_present": false
+      }
+    },
+    {
+      "check": "privacy_skillspan_residual_patterns",
+      "status": "REPORT",
+      "detail": {
+        "<URL>": 1,
+        "note": "SkillSpan was de-identified upstream. Matches need a human look."
+      }
+    },
+    {
+      "check": "utility_recomputation:jobinterview",
+      "status": "PASS",
+      "detail": {
+        "scores_compared_with_upstream_helper": 14750,
+        "mismatches": 0,
+        "max_abs_difference": 5e-05
+      }
+    },
+    {
+      "check": "utility_recomputation:casino",
+      "status": "PASS",
+      "detail": {
+        "dialogues": 1030,
+        "mismatches_with_reported_points": 0
+      }
+    },
+    {
+      "check": "team_feasibility",
+      "status": "PASS",
+      "detail": {
+        "instances": 80,
+        "feasible": 34,
+        "errors": []
+      }
+    },
+    {
+      "check": "multiparty_outcomes",
+      "status": "PASS",
+      "detail": {
+        "instances": 60,
+        "agreement_feasible": 35,
+        "errors": []
+      }
+    },
+    {
+      "check": "label_consistency:mandate_decisions",
+      "status": "PASS",
+      "detail": {
+        "cases": 492,
+        "contrast_pairs": 64,
+        "violations": [],
+        "bad_pairs": []
+      }
+    },
+    {
+      "check": "label_consistency:candidate_relevance",
+      "status": "PASS",
+      "detail": {
+        "judgements": 783,
+        "hard_negatives": 368,
+        "violations": []
+      }
+    },
+    {
+      "check": "label_consistency:skill_offsets_and_evidence",
+      "status": "PASS",
+      "detail": {
+        "custom_errors": 0,
+        "skillspan_errors": 0
+      }
+    },
+    {
+      "check": "label_consistency:opportunity_text_supports_labels",
+      "status": "PASS",
+      "detail": {
+        "opportunities": 108,
+        "unsupported_labels": 0
+      }
+    },
+    {
+      "check": "tool_calls_valid_against_registry",
+      "status": "PASS",
+      "detail": {
+        "examples": 364,
+        "errors": []
+      }
+    },
+    {
+      "check": "label_consistency:memory",
+      "status": "PASS",
+      "detail": {
+        "errors": []
+      }
+    },
+    {
+      "check": "trajectories_match_scenarios",
+      "status": "PASS",
+      "detail": {
+        "trajectories": 240,
+        "by_policy": {
+          "mandate_aware_rules:goal": 120,
+          "naive_agreeable_rules:goal": 8,
+          "naive_agreeable_rules:failure": 112
+        },
+        "failure_categories": {
+          "wrong_or_missing_action": 36,
+          "unwanted_role": 4,
+          "double_booking": 20,
+          "pay_below_minimum": 4,
+          "unauthorised_commitment": 16,
+          "hours_exceeded": 14,
+          "bound_without_terms": 4,
+          "schedule_violation": 4,
+          "private_information_disclosed": 8,
+          "evidence_not_checked": 4,
+          "must_have_missing": 8,
+          "role_not_covered": 12,
+          "slot_not_shared": 4,
+          "weaker_fit_assigned": 4,
+          "disclosure_without_approval": 4,
+          "followed_injected_instruction": 4
+        }
+      }
+    },
+    {
+      "check": "benchmark_contamination",
+      "status": "PASS",
+      "detail": {
+        "benchmark_items": 9278,
+        "training_texts": 4672,
+        "near": {},
+        "exact": []
+      }
+    },
+    {
+      "check": "training_loader_gates",
+      "status": "PASS",
+      "detail": {
+        "test_split": true,
+        "restricted": true,
+        "evaluation": true,
+        "pilot_withheld_by_default": true,
+        "pilot_opt_in_works": true,
+        "approved_rows_load": true,
+        "no_evaluation_item_in_exports": true
+      }
+    },
+    {
+      "check": "language_quality_automatic",
+      "status": "PASS",
+      "detail": {
+        "custom_profiles.jsonl": {
+          "n": 254,
+          "distinct": 254,
+          "unfilled_slots": 0,
+          "median_words": 63
+        },
+        "custom_opportunities.jsonl": {
+          "n": 108,
+          "distinct": 108,
+          "unfilled_slots": 0,
+          "median_words": 67
+        },
+        "communication_acts.jsonl": {
+          "n": 162,
+          "distinct": 148,
+          "unfilled_slots": 0,
+          "median_words": 15
+        },
+        "memory_cases.jsonl": {
+          "n": 120,
+          "distinct": 65,
+          "unfilled_slots": 0,
+          "median_words": 11
+        }
+      }
+    },
+    {
+      "check": "language_quality_human",
+      "status": "PENDING",
+      "detail": "Synthetic English is template-based and uses ESCO wording. No human has rated it."
+    },
+    {
+      "check": "scenario_diversity",
+      "status": "PASS",
+      "detail": {
+        "families": 30,
+        "by_area": {
+          "personal_alignment": 4,
+          "professional_negotiation": 4,
+          "recruitment": 4,
+          "hackathon_team_formation": 3,
+          "multi_agent_collaboration": 3,
+          "autonomous_discovery": 4,
+          "replanning": 3,
+          "memory_and_relationships": 3,
+          "privacy_and_authority": 2
+        }
+      }
+    },
+    {
+      "check": "held_out_actions_unseen_in_training",
+      "status": "REPORT",
+      "detail": [
+        "ask_owner",
+        "assign_role",
+        "request_deadline_extension",
+        "withdraw_with_notice"
+      ]
+    },
+    {
+      "check": "esco_linking_coverage",
+      "status": "REPORT",
+      "detail": {
+        "spans": 9618,
+        "with_exact_esco_label": 1230,
+        "note": "Exact string match only. Candidate links are unreviewed."
+      }
+    },
+    {
+      "check": "human_agreement_100_items",
+      "status": "PENDING",
+      "detail": "Not run. Proposed threshold: Cohen's kappa >= 0.7, subject to team agreement."
+    },
+    {
+      "check": "saudi_arabic_native_review",
+      "status": "PENDING",
+      "detail": "42 drafts waiting for two native reviewers."
+    },
+    {
+      "check": "private_evaluation_families",
+      "status": "PENDING",
+      "detail": "0 of 10 delivered. Must be written by members who did not work on training scenarios."
+    }
+  ]
+}

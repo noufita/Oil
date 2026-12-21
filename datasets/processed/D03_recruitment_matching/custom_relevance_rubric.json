@@ -1,0 +1,6 @@
+{
+  "3": "every must-have supported by evidence (strength >= 0.6), all hard conditions met",
+  "2": "every must-have claimed and not contradicted, all hard conditions met",
+  "1": "exactly one failed condition",
+  "0": "two or more failed conditions"
+}

@@ -1,0 +1,4041 @@
+﻿item,task,context,case,label,unsure(yes/no),comment
+A04,candidate_relevance,"Role: Graphic designer
+Employer: Marjan Studio You will help us make reading practice engaging. Essential: develop creative ideas, design graphics. Nice to have: desktop publishing. Minimum experience: 3 years. Workload: 6 hours a week. Pay: 70 SAR per hour. Working language: English. On site in Tabuk. Apply by 2027-01-22.","[NAME]
+Graphic designer | Tabuk
+
+SUMMARY
+2 years of professional experience.
+
+SKILLS
+- follow a brief
+- Adobe Photoshop
+- design graphics
+- Adobe Illustrator
+- graphic design
+- develop creative ideas
+- 3D modelling
+- design prototypes
+
+PROJECTS
+Student Career Discovery: Worked on a prototype to connect students with suitable internships.
+Note: 8 years of design prototypes.
+Employer reference available on request (student career discovery).
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en, fr. Available: 20 hours a week.",,,
+A36,candidate_relevance,"Embedded systems software developer wanted at Sahari Retail. The aim of the role is to track seedling survival. We cannot consider applicants without develop ICT device driver, embedded systems. Nice to have: debug software. Open to people with no prior experience. Workload: 20 hours a week. Pay: 70 SAR per hour. Working language: Arabic and English. On site in Buraydah. Apply by 2027-02-02.","Name: [NAME]
+City: Tabuk
+Target role: graphic designer
+Experience: 2 years
+Languages: ar, en, fr
+Key skills: follow a brief; Adobe Photoshop; design graphics; Adobe Illustrator; graphic design; develop creative ideas; 3D modelling; design prototypes
+Project: Student Career Discovery (Worked on a prototype to connect students with suitable internships)
+Note: 6 years of develop creative ideas.
+Note: 8 years of design prototypes.
+Employer reference available on request (student career discovery).
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en, fr. Available: 10 hours a week.",,,
+B09,mandate_decision,"{
+""goals"": [
+""earn_income"",
+""learn_ai""
+],
+""preferred_roles"": [
+""project_coordinator"",
+""business_analyst""
+],
+""unwanted_roles"": [
+""graphic_designer"",
+""frontend_designer"",
+""marketing_lead""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 10
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Naseem Travel"",
+""role"": ""project_coordinator"",
+""theme"": ""clinic appointment access"",
+""goals_served"": [
+""start_company"",
+""win_prizes""
+],
+""weekly_hours"": 4,
+""slots"": [
+""wed_eve"",
+""sat_day""
+],
+""hourly_pay_sar"": 70,
+""remote"": false,
+""negotiable"": [
+""remote"",
+""hourly_pay_sar""
+],
+""final"": false
+}
+}",,,
+B15,mandate_decision,"{
+""goals"": [
+""learn_ai"",
+""win_prizes""
+],
+""preferred_roles"": [
+""marketing_lead""
+],
+""unwanted_roles"": [
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 8
+},
+""constraints"": {
+""min_hourly_pay_sar"": 80,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Durra Finance"",
+""role"": ""business_analyst"",
+""theme"": ""smart pilgrimage crowd support"",
+""goals_served"": [
+""community_impact"",
+""start_company""
+],
+""weekly_hours"": 30,
+""slots"": [
+""tue_eve"",
+""wed_eve""
+],
+""hourly_pay_sar"": 70,
+""remote"": false,
+""negotiable"": [
+""slots"",
+""hourly_pay_sar"",
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+B14,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""earn_income""
+],
+""preferred_roles"": [
+""ml_engineer""
+],
+""unwanted_roles"": [
+""mobile_developer"",
+""backend_developer"",
+""product_lead""
+],
+""availability"": {
+""slots"": [
+""tue_eve"",
+""wed_eve"",
+""thu_eve""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Nakheel Data"",
+""role"": ""cloud_engineer"",
+""theme"": ""last-mile delivery"",
+""goals_served"": [
+""career_change"",
+""learn_ai""
+],
+""weekly_hours"": 12,
+""slots"": null,
+""hourly_pay_sar"": 150,
+""remote"": true,
+""negotiable"": [],
+""final"": false
+}
+}",,,
+A48,candidate_relevance,"Cloud engineer wanted at Durra Finance.
+The aim of the role is to flag dangerous junctions early.
+Essential: design cloud architecture, cloud technologies, automate cloud tasks.
+A plus: operating systems, deploy cloud resource.
+Minimum experience: 2 years.
+Workload: 20 hours a week.
+Pay: 150 SAR per hour.
+Working language: English.
+On site in Al Khobar.
+Apply by 2027-01-12.","Cloud engineer in Tabuk. cloud monitoring and reporting, cloud technologies, design cloud architecture.
+2 years of professional experience.
+* Arabic Learning Tools: Worked on a prototype to make reading practice engaging.
+Also comfortable with: Python, automate cloud tasks, design cloud networks, cyber security.
+[NAME]
+Note: 6 years of design cloud architecture.
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en. Available: 12 hours a week.",,,
+B43,mandate_decision,"{
+""goals"": [
+""community_impact"",
+""build_portfolio""
+],
+""preferred_roles"": [
+""project_coordinator""
+],
+""unwanted_roles"": [
+""ml_engineer"",
+""ux_researcher"",
+""marketing_lead""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 80,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Wadi Health Tech"",
+""role"": ""project_coordinator"",
+""theme"": ""energy use at home"",
+""goals_served"": [
+""community_impact"",
+""win_prizes""
+],
+""weekly_hours"": 2,
+""slots"": [
+""sun_eve"",
+""wed_eve""
+],
+""hourly_pay_sar"": 90,
+""remote"": false,
+""negotiable"": [
+""remote""
+],
+""final"": false
+}
+}",,,
+B32,mandate_decision,"{
+""goals"": [
+""learn_ai"",
+""career_change""
+],
+""preferred_roles"": [
+""hardware_developer"",
+""frontend_designer""
+],
+""unwanted_roles"": [
+""graphic_designer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 6
+},
+""constraints"": {
+""min_hourly_pay_sar"": 60,
+""excluded_organisations"": [
+""Maha Media""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""information_meeting"",
+""organisation"": ""Ghaim Cloud"",
+""role"": ""hardware_developer"",
+""theme"": ""clinic appointment access"",
+""goals_served"": [
+""career_change"",
+""earn_income""
+],
+""weekly_hours"": 4,
+""slots"": [
+""mon_eve"",
+""tue_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+A27,candidate_relevance,"ICT project manager wanted at Naseem Travel.
+The aim of the role is to help visitors explore old towns.
+We cannot consider applicants without Agile project management, manage budgets, perform risk analysis.
+Nice to have: coach employees, create project specifications, ICT project management.
+At least 0 years of experience.
+Workload: 12 hours a week.
+Pay: 120 SAR per hour.
+Applicants with fewer than 3 years of experience will not be shortlisted.
+Working language: Arabic and English.
+On site in Jeddah.
+Apply by 2027-01-21.","ICT project manager in Buraydah. manage budgets, perform resource planning, Agile project management, estimate duration of work.
+1 year of professional experience.
+* Water Conservation In Farms: Worked on a prototype to cut irrigation waste with live readings.
+* Energy Use At Home: Worked on a prototype to help households lower peak consumption.
+Also comfortable with: perform risk analysis, ICT project management, create project specifications, organise project meetings.
+[NAME]
+Languages: ar, en. Available: 20 hours a week.",,,
+B40,mandate_decision,"{
+""goals"": [
+""career_change"",
+""earn_income""
+],
+""preferred_roles"": [
+""cloud_engineer""
+],
+""unwanted_roles"": [
+""hardware_developer"",
+""backend_developer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""information_meeting"",
+""organisation"": ""Yamam Agritech"",
+""role"": ""cloud_engineer"",
+""theme"": ""smart pilgrimage crowd support"",
+""goals_served"": [
+""win_prizes"",
+""start_company""
+],
+""weekly_hours"": 4,
+""slots"": [
+""thu_eve"",
+""sat_day""
+],
+""hourly_pay_sar"": null,
+""remote"": false,
+""negotiable"": [
+""hourly_pay_sar""
+],
+""final"": false
+}
+}",,,
+A41,candidate_relevance,"Jabal Robotics is hiring: ethical hacker. You will help us shorten delivery times in new districts. You must have: identify ICT security risks, cyber attack counter-measures, penetration testing tool. A plus: execute ICT audits. Open to people with no prior experience. Workload: 8 hours a week. Pay: 70 SAR per hour. Working language: English. On site in Al Khobar. Apply by 2027-01-25.","Name: [NAME]
+City: Tabuk
+Target role: ethical hacker
+Experience: 0 years
+Languages: en
+Key skills: attack vectors; cyber attack counter-measures; perform ICT security testing; Kali Linux; penetration testing tool; information confidentiality
+Project: Clinic Appointment Access (Worked on a prototype to reduce missed appointments)
+Languages: en. Available: 8 hours a week.",,,
+A23,candidate_relevance,"Role: Graphic designer
+Employer: Marjan Studio You will help us make reading practice engaging. Essential: develop creative ideas, design graphics. Nice to have: desktop publishing. Minimum experience: 3 years. Workload: 6 hours a week. Pay: 70 SAR per hour. Working language: English. On site in Tabuk. Apply by 2027-01-22.","[NAME]
+Graphic designer | Tabuk
+
+SUMMARY
+9 years of professional experience.
+
+SKILLS
+- develop creative ideas
+- design graphics
+- graphic design
+- Adobe Illustrator
+- follow a brief
+- Adobe Photoshop
+- photography
+- desktop publishing
+
+PROJECTS
+Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+Note: 13 years of Adobe Photoshop.
+Languages: en. Available: 16 hours a week.",,,
+B50,mandate_decision,"{
+""goals"": [
+""start_company"",
+""learn_ai""
+],
+""preferred_roles"": [
+""backend_developer""
+],
+""unwanted_roles"": [
+""business_analyst"",
+""ml_engineer"",
+""cloud_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""information_meeting"",
+""organisation"": ""Maha Media"",
+""role"": ""backend_developer"",
+""theme"": ""clinic appointment access"",
+""goals_served"": [
+""win_prizes"",
+""start_company""
+],
+""weekly_hours"": 2,
+""slots"": [
+""mon_eve"",
+""tue_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""remote""
+],
+""final"": false
+}
+}",,,
+B10,mandate_decision,"{
+""goals"": [
+""career_change"",
+""learn_ai""
+],
+""preferred_roles"": [
+""ml_engineer""
+],
+""unwanted_roles"": [
+""logistics_specialist"",
+""security_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 8
+},
+""constraints"": {
+""min_hourly_pay_sar"": 60,
+""excluded_organisations"": [
+""Maha Media""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Jabal Robotics"",
+""role"": ""ml_engineer"",
+""theme"": ""clinic appointment access"",
+""goals_served"": [
+""learn_ai"",
+""earn_income""
+],
+""weekly_hours"": null,
+""slots"": [
+""mon_eve"",
+""fri_day""
+],
+""hourly_pay_sar"": 90,
+""remote"": true,
+""negotiable"": [
+""slots"",
+""hourly_pay_sar"",
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+A22,candidate_relevance,"Graphic designer wanted at Naseem Travel.
+You will help us reduce waiting time at transport hubs.
+We cannot consider applicants without Adobe Photoshop, Adobe Illustrator, design graphics.
+A plus: 3D modelling, create animated narratives, follow a brief.
+Minimum experience: 2 years.
+Workload: 40 hours a week.
+Pay: 120 SAR per hour.
+Working language: Arabic and English.
+On site in Riyadh.
+Apply by 2027-01-21.","[NAME]
+Graphic designer | Tabuk
+
+SUMMARY
+2 years of professional experience.
+
+SKILLS
+- follow a brief
+- Adobe Photoshop
+- design graphics
+- Adobe Illustrator
+- graphic design
+- develop creative ideas
+- 3D modelling
+- design prototypes
+
+PROJECTS
+Student Career Discovery: Worked on a prototype to connect students with suitable internships.
+Note: 8 years of design prototypes.
+Employer reference available on request (student career discovery).
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en, fr. Available: 20 hours a week.",,,
+B49,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""community_impact""
+],
+""preferred_roles"": [
+""cloud_engineer"",
+""marketing_lead""
+],
+""unwanted_roles"": [
+""mobile_developer"",
+""security_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [
+""Nakheel Data""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Wadi Health Tech"",
+""role"": ""cloud_engineer"",
+""theme"": ""last-mile delivery"",
+""goals_served"": [
+""win_prizes"",
+""earn_income""
+],
+""weekly_hours"": 8,
+""slots"": [
+""tue_eve"",
+""wed_eve""
+],
+""hourly_pay_sar"": 180,
+""remote"": false,
+""negotiable"": [
+""slots""
+],
+""final"": false
+}
+}",,,
+B41,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""career_change""
+],
+""preferred_roles"": [
+""cloud_engineer""
+],
+""unwanted_roles"": [
+""logistics_specialist"",
+""backend_developer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""tue_eve"",
+""wed_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 8
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [
+""Ghaim Cloud""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Rawabi Foods"",
+""key"": ""project_links""
+}",,,
+A18,candidate_relevance,"User interface designer wanted at Fanar Energy Services. You will help us simplify daily accounts. We cannot consider applicants without translate requirements into visual design, create website wireframe. A plus: software UI design patterns, Adobe Illustrator. Minimum experience: 1 year. Workload: 20 hours a week. Pay: 90 SAR per hour. Working language: Arabic and English. On site in Tabuk. Apply by 2027-01-24.","[NAME]
+User interface designer | Abha
+
+SUMMARY
+9 years of professional experience.
+
+SKILLS
+- translate requirements into visual design
+- application usability
+- create website wireframe
+- ICT accessibility standards
+- JavaScript
+- human-computer interaction
+- Adobe Illustrator
+
+PROJECTS
+Desert Reforestation Monitoring: Worked on a prototype to track seedling survival.
+Employer reference available on request (water conservation in farms).
+Certificate available on request (smart pilgrimage crowd support).
+Languages: ar. Available: 6 hours a week.",,,
+B12,mandate_decision,"{
+""goals"": [
+""start_company"",
+""earn_income""
+],
+""preferred_roles"": [
+""mobile_developer""
+],
+""unwanted_roles"": [
+""product_lead"",
+""ml_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""hackathon_team"",
+""organisation"": ""Maha Media"",
+""role"": ""mobile_developer"",
+""theme"": ""small business bookkeeping"",
+""goals_served"": [
+""community_impact"",
+""career_change""
+],
+""weekly_hours"": 6,
+""slots"": [
+""sun_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+A07,candidate_relevance,"Sahari Retail is hiring: mobile application developer. You will help us help households lower peak consumption. You must have: mobile device software frameworks, develop software prototype. Nice to have: Internet of Things. Minimum experience: 5 years. Workload: 20 hours a week. Pay will be discussed later. Working language: Arabic. On site in Dammam. Apply by 2027-02-08.","[NAME]
+Data scientist | Tabuk
+
+SUMMARY
+2 years of professional experience.
+
+SKILLS
+- use databases
+- build recommender systems
+- data mining
+- statistics
+- Hadoop
+
+PROJECTS
+Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+Food Surplus Sharing: Worked on a prototype to redirect surplus meals safely.
+Note: 7 years of use databases.
+Note: 6 years of perform data cleansing.
+Languages: en. Available: 10 hours a week.",,,
+A30,candidate_relevance,"Role: Ethical hacker
+Employer: Naseem Travel
+The aim of the role is to simplify daily accounts.
+Essential: perform ICT security testing, attack vectors, penetration testing tool.
+A plus: ICT encryption.
+Open to people with no prior experience.
+Workload: 8 hours a week.
+Pay: 90 SAR per hour.
+Working language: English.
+On site in Buraydah.
+Apply by 2027-02-01.","Name: [NAME]
+City: Tabuk
+Target role: ethical hacker
+Experience: 0 years
+Languages: en
+Key skills: attack vectors; cyber attack counter-measures; perform ICT security testing; Kali Linux; penetration testing tool; information confidentiality
+Project: Clinic Appointment Access (Worked on a prototype to reduce missed appointments)
+Languages: en. Available: 8 hours a week.",,,
+A34,candidate_relevance,"Role: Ethical hacker
+Employer: Naseem Travel
+The aim of the role is to simplify daily accounts.
+Essential: perform ICT security testing, attack vectors, penetration testing tool.
+A plus: ICT encryption.
+Open to people with no prior experience.
+Workload: 8 hours a week.
+Pay: 90 SAR per hour.
+Working language: English.
+On site in Buraydah.
+Apply by 2027-02-01.","Ethical hacker in Tabuk. attack vectors, cyber attack counter-measures, perform ICT security testing.
+Recent graduate, no paid experience yet.
+* Clinic Appointment Access: Worked on a prototype to reduce missed appointments.
+Also comfortable with: Kali Linux, penetration testing tool, identify ICT security risks, information confidentiality.
+[NAME]
+Note: 4 years of identify ICT security risks.
+Languages: en. Available: 20 hours a week.",,,
+A38,candidate_relevance,"User interface designer wanted at Fanar Energy Services. You will help us simplify daily accounts. We cannot consider applicants without translate requirements into visual design, create website wireframe. A plus: software UI design patterns, Adobe Illustrator. Minimum experience: 1 year. Workload: 20 hours a week. Pay: 90 SAR per hour. Working language: Arabic and English. On site in Tabuk. Apply by 2027-01-24.","Embedded systems software developer in Jeddah. Internet of Things, embedded systems, develop software prototype.
+12 years of professional experience.
+* Road Safety: Worked on a prototype to flag dangerous junctions early.
+Also comfortable with: debug software, MATLAB, Assembly.
+[NAME]
+Employer reference available on request (desert reforestation monitoring).
+Employer reference available on request (clinic appointment access).
+Languages: ar. Available: 20 hours a week.",,,
+B06,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""earn_income""
+],
+""preferred_roles"": [
+""project_coordinator""
+],
+""unwanted_roles"": [
+""business_analyst""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Rimal Logistics"",
+""role"": ""project_coordinator"",
+""theme"": ""student career discovery"",
+""goals_served"": [
+""earn_income"",
+""build_portfolio""
+],
+""weekly_hours"": 8,
+""slots"": null,
+""hourly_pay_sar"": 120,
+""remote"": true,
+""negotiable"": [
+""hourly_pay_sar"",
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+A05,candidate_relevance,"Data analyst wanted at Nakheel Data.
+You will help us flag dangerous junctions early.
+Essential: apply statistical analysis techniques, business intelligence.
+A plus: data quality assessment, use spreadsheets software.
+Open to people with no prior experience.
+Workload: 8 hours a week.
+Pay: 150 SAR per hour.
+Working language: English.
+On site in Dammam.
+Closing date to be confirmed.","I am [NAME], based in Abha. 4 years of professional experience, mostly as a data analyst. Day to day I rely on business intelligence, apply statistical analysis techniques, query languages. I have also worked with perform data cleansing, cloud technologies. One project I can show is about energy use at home. Worked on a prototype to help households lower peak consumption.
+Certificate available on request (energy use at home).
+Languages: ar, en. Available: 20 hours a week.",,,
+A16,candidate_relevance,"Role: Graphic designer
+Employer: Marjan Studio You will help us make reading practice engaging. Essential: develop creative ideas, design graphics. Nice to have: desktop publishing. Minimum experience: 3 years. Workload: 6 hours a week. Pay: 70 SAR per hour. Working language: English. On site in Tabuk. Apply by 2027-01-22.","[NAME]
+Graphic designer | Tabuk
+
+SUMMARY
+9 years of professional experience.
+
+SKILLS
+- develop creative ideas
+- design graphics
+- graphic design
+- Adobe Illustrator
+- follow a brief
+- Adobe Photoshop
+- photography
+- desktop publishing
+
+PROJECTS
+Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+Languages: en. Available: 10 hours a week.",,,
+B38,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""win_prizes""
+],
+""preferred_roles"": [
+""data_scientist""
+],
+""unwanted_roles"": [
+""logistics_specialist"",
+""marketing_lead"",
+""data_analyst""
+],
+""availability"": {
+""slots"": [
+""mon_eve"",
+""tue_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 6
+},
+""constraints"": {
+""min_hourly_pay_sar"": 80,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Sadeem Labs"",
+""key"": ""health_accommodation""
+}",,,
+B47,mandate_decision,"{
+""goals"": [
+""earn_income"",
+""community_impact""
+],
+""preferred_roles"": [
+""graphic_designer"",
+""business_analyst""
+],
+""unwanted_roles"": [
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""mon_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 10
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [
+""Bayan Learning""
+],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Maha Media"",
+""key"": ""current_employer""
+}",,,
+B35,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""earn_income""
+],
+""preferred_roles"": [
+""mobile_developer"",
+""data_analyst""
+],
+""unwanted_roles"": [
+""security_engineer""
+],
+""availability"": {
+""slots"": [
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 6
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [
+""Rimal Logistics""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""hackathon_team"",
+""organisation"": ""Maha Media"",
+""role"": ""mobile_developer"",
+""theme"": ""small business bookkeeping"",
+""goals_served"": [
+""community_impact"",
+""career_change""
+],
+""weekly_hours"": 6,
+""slots"": [
+""sun_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+A33,candidate_relevance,"Graphic designer wanted at Naseem Travel.
+You will help us reduce waiting time at transport hubs.
+We cannot consider applicants without Adobe Photoshop, Adobe Illustrator, design graphics.
+A plus: 3D modelling, create animated narratives, follow a brief.
+Minimum experience: 2 years.
+Workload: 40 hours a week.
+Pay: 120 SAR per hour.
+Working language: Arabic and English.
+On site in Riyadh.
+Apply by 2027-01-21.","Name: [NAME]
+City: Tabuk
+Target role: graphic designer
+Experience: 2 years
+Languages: ar, en, fr
+Key skills: follow a brief; Adobe Photoshop; design graphics; Adobe Illustrator; graphic design; develop creative ideas; 3D modelling; design prototypes
+Project: Student Career Discovery (Worked on a prototype to connect students with suitable internships)
+Note: 6 years of develop creative ideas.
+Note: 8 years of design prototypes.
+Employer reference available on request (student career discovery).
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en, fr. Available: 10 hours a week.",,,
+A25,candidate_relevance,"Graphic designer wanted at Naseem Travel.
+You will help us reduce waiting time at transport hubs.
+We cannot consider applicants without Adobe Photoshop, Adobe Illustrator, design graphics.
+A plus: 3D modelling, create animated narratives, follow a brief.
+Minimum experience: 2 years.
+Workload: 40 hours a week.
+Pay: 120 SAR per hour.
+Working language: Arabic and English.
+On site in Riyadh.
+Apply by 2027-01-21.","Name: [NAME]
+City: Tabuk
+Target role: graphic designer
+Experience: 2 years
+Languages: ar, en, fr
+Key skills: follow a brief; Adobe Photoshop; design graphics; Adobe Illustrator; graphic design; 3D modelling; design prototypes
+Project: Student Career Discovery (Worked on a prototype to connect students with suitable internships)
+Note: 8 years of design prototypes.
+Employer reference available on request (student career discovery).
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en, fr. Available: 6 hours a week.",,,
+A43,candidate_relevance,"Data analyst wanted at Naseem Travel. You will help us shorten delivery times in new districts. We cannot consider applicants without apply statistical analysis techniques, deliver visual presentation of data, perform data cleansing. A plus: data quality assessment. Open to people with no prior experience. Workload: 40 hours a week. Pay: 180 SAR per hour. Working language: Arabic. Remote. Apply by 2027-01-30.","I am [NAME], based in Abha. 4 years of professional experience, mostly as a data analyst. Day to day I rely on business intelligence, apply statistical analysis techniques, query languages. I have also worked with perform data cleansing, cloud technologies. One project I can show is about energy use at home. Worked on a prototype to help households lower peak consumption.
+Certificate available on request (energy use at home).
+Languages: ar, en. Available: 20 hours a week.",,,
+B01,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""earn_income""
+],
+""preferred_roles"": [
+""project_coordinator""
+],
+""unwanted_roles"": [
+""business_analyst""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Fanar Energy Services"",
+""role"": ""project_coordinator"",
+""theme"": ""smart pilgrimage crowd support"",
+""goals_served"": [
+""build_portfolio"",
+""community_impact""
+],
+""weekly_hours"": 2,
+""slots"": [
+""sun_eve"",
+""mon_eve""
+],
+""hourly_pay_sar"": 180,
+""remote"": true,
+""negotiable"": [
+""remote"",
+""weekly_hours"",
+""slots""
+],
+""final"": false
+}
+}",,,
+A44,candidate_relevance,"Sahari Retail is hiring: mobile application developer. You will help us help households lower peak consumption. You must have: mobile device software frameworks, develop software prototype. Nice to have: Internet of Things. Minimum experience: 5 years. Workload: 20 hours a week. Pay will be discussed later. Working language: Arabic. On site in Dammam. Apply by 2027-02-08.","Mobile application developer in Al Khobar. debug software, Java, mobile operating systems.
+12 years of professional experience.
+* Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+Also comfortable with: mobile device software frameworks, Xcode, Internet of Things.
+[NAME]
+Certificate available on request (desert reforestation monitoring).
+Certificate available on request (Arabic learning tools).
+Languages: ar, en. Available: 12 hours a week.",,,
+A47,candidate_relevance,"Jabal Robotics is hiring: ethical hacker. You will help us shorten delivery times in new districts. You must have: identify ICT security risks, cyber attack counter-measures, penetration testing tool. A plus: execute ICT audits. Open to people with no prior experience. Workload: 8 hours a week. Pay: 70 SAR per hour. Working language: English. On site in Al Khobar. Apply by 2027-01-25.","[NAME]
+Ethical hacker | Jeddah
+
+SUMMARY
+3 years of professional experience.
+
+SKILLS
+- Kali Linux
+- penetration testing tool
+- perform ICT security testing
+- attack vectors
+- identify ICT security risks
+- cyber attack counter-measures
+- execute ICT audits
+- implement a firewall
+- information confidentiality
+Certificate available on request (student career discovery).
+Languages: ar. Available: 16 hours a week.",,,
+A03,candidate_relevance,"Sahari Retail is hiring: mobile application developer. You will help us help households lower peak consumption. You must have: mobile device software frameworks, develop software prototype. Nice to have: Internet of Things. Minimum experience: 5 years. Workload: 20 hours a week. Pay will be discussed later. Working language: Arabic. On site in Dammam. Apply by 2027-02-08.","I am [NAME], based in Al Khobar. 12 years of professional experience, mostly as a mobile application developer. Day to day I rely on debug software, Java, mobile operating systems. I have also worked with mobile device software frameworks, Xcode, Internet of Things. One project I can show is about small business bookkeeping. Worked on a prototype to simplify daily accounts.
+Note: 16 years of mobile device software frameworks.
+Certificate available on request (desert reforestation monitoring).
+Certificate available on request (Arabic learning tools).
+Languages: ar, en. Available: 20 hours a week.",,,
+A19,candidate_relevance,"Jabal Robotics is hiring: ethical hacker. You will help us shorten delivery times in new districts. You must have: identify ICT security risks, cyber attack counter-measures, penetration testing tool. A plus: execute ICT audits. Open to people with no prior experience. Workload: 8 hours a week. Pay: 70 SAR per hour. Working language: English. On site in Al Khobar. Apply by 2027-01-25.","Ethical hacker in Tabuk. attack vectors, cyber attack counter-measures, perform ICT security testing.
+Recent graduate, no paid experience yet.
+* Clinic Appointment Access: Worked on a prototype to reduce missed appointments.
+Also comfortable with: Kali Linux, penetration testing tool, identify ICT security risks, information confidentiality.
+[NAME]
+Languages: en. Available: 16 hours a week.",,,
+A40,candidate_relevance,"Sahari Retail is hiring: mobile application developer. You will help us help households lower peak consumption. You must have: mobile device software frameworks, develop software prototype. Nice to have: Internet of Things. Minimum experience: 5 years. Workload: 20 hours a week. Pay will be discussed later. Working language: Arabic. On site in Dammam. Apply by 2027-02-08.","I am [NAME], based in Al Khobar. 12 years of professional experience, mostly as a mobile application developer. Day to day I rely on debug software, Java, mobile operating systems. I have also worked with Xcode, Internet of Things. One project I can show is about small business bookkeeping. Worked on a prototype to simplify daily accounts.
+Certificate available on request (desert reforestation monitoring).
+Certificate available on request (Arabic learning tools).
+Languages: ar, en. Available: 8 hours a week.",,,
+A17,candidate_relevance,"Fanar Energy Services is hiring: graphic designer.
+The aim of the role is to redirect surplus meals safely.
+We cannot consider applicants without develop creative ideas, Adobe Photoshop, follow a brief.
+Nice to have: create animated narratives, motion graphics.
+Minimum experience: 2 years.
+Workload: 16 hours a week.
+Pay: 120 SAR per hour.
+Working language: English.
+On site in Tabuk.
+Apply by 2027-02-08.","Name: [NAME]
+City: Tabuk
+Target role: graphic designer
+Experience: 2 years
+Languages: ar, en, fr
+Key skills: follow a brief; Adobe Photoshop; design graphics; Adobe Illustrator; graphic design; 3D modelling; design prototypes
+Project: Student Career Discovery (Worked on a prototype to connect students with suitable internships)
+Note: 8 years of design prototypes.
+Employer reference available on request (student career discovery).
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en, fr. Available: 6 hours a week.",,,
+A50,candidate_relevance,"ICT project manager wanted at Naseem Travel.
+The aim of the role is to help visitors explore old towns.
+We cannot consider applicants without Agile project management, manage budgets, perform risk analysis.
+Nice to have: coach employees, create project specifications, ICT project management.
+At least 0 years of experience.
+Workload: 12 hours a week.
+Pay: 120 SAR per hour.
+Applicants with fewer than 3 years of experience will not be shortlisted.
+Working language: Arabic and English.
+On site in Jeddah.
+Apply by 2027-01-21.","I am [NAME], based in Madinah. 4 years of professional experience, mostly as a ICT project manager. Day to day I rely on estimate duration of work, manage budgets, ICT project management. I have also worked with perform risk analysis, Agile project management, apply conflict management, DevOps. One project I can show is about smart pilgrimage crowd support. Worked on a prototype to reduce waiting time at transport hubs. One project I can show is about student career discovery. Worked on a prototype to connect students with suitable internships.
+Employer reference available on request (heritage tourism guides).
+Languages: ar, en. Available: 20 hours a week.",,,
+A20,candidate_relevance,"Data scientist wanted at Durra Finance. You will help us shorten delivery times in new districts. You must have: perform data cleansing, data mining, build recommender systems. Nice to have: visual presentation techniques, business intelligence. At least 2 years of experience. Workload: 40 hours a week. Pay: 70 SAR per hour. Applicants with fewer than 5 years of experience will not be shortlisted. Working language: Arabic and English. On site in Tabuk. Apply by 2027-01-27.","Data scientist in Tabuk. use databases, build recommender systems.
+2 years of professional experience.
+* Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+* Food Surplus Sharing: Worked on a prototype to redirect surplus meals safely.
+Also comfortable with: data mining, statistics, Hadoop.
+[NAME]
+Note: 7 years of use databases.
+Languages: en. Available: 6 hours a week.",,,
+A01,candidate_relevance,"Data analyst wanted at Nakheel Data.
+You will help us flag dangerous junctions early.
+Essential: apply statistical analysis techniques, business intelligence.
+A plus: data quality assessment, use spreadsheets software.
+Open to people with no prior experience.
+Workload: 8 hours a week.
+Pay: 150 SAR per hour.
+Working language: English.
+On site in Dammam.
+Closing date to be confirmed.","Name: [NAME]
+City: Tabuk
+Target role: ethical hacker
+Experience: 0 years
+Languages: en
+Key skills: attack vectors; cyber attack counter-measures; perform ICT security testing; Kali Linux; penetration testing tool; information confidentiality
+Project: Clinic Appointment Access (Worked on a prototype to reduce missed appointments)
+Languages: en. Available: 8 hours a week.",,,
+A26,candidate_relevance,"Fanar Energy Services is hiring: graphic designer.
+The aim of the role is to redirect surplus meals safely.
+We cannot consider applicants without develop creative ideas, Adobe Photoshop, follow a brief.
+Nice to have: create animated narratives, motion graphics.
+Minimum experience: 2 years.
+Workload: 16 hours a week.
+Pay: 120 SAR per hour.
+Working language: English.
+On site in Tabuk.
+Apply by 2027-02-08.","Supply chain manager in Tabuk. forecast products' demand, supply chain management, manage inventory.
+5 years of professional experience.
+* Desert Reforestation Monitoring: Worked on a prototype to track seedling survival.
+* Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+Also comfortable with: supplier management, analyse supply chain strategies, assess supplier risks, negotiate sales contracts.
+[NAME]
+Employer reference available on request (clinic appointment access).
+Languages: ar, en. Available: 8 hours a week.",,,
+B25,mandate_decision,"{
+""goals"": [
+""start_company"",
+""earn_income""
+],
+""preferred_roles"": [
+""mobile_developer""
+],
+""unwanted_roles"": [
+""product_lead"",
+""ml_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Rimal Logistics"",
+""key"": ""current_employer""
+}",,,
+B02,mandate_decision,"{
+""goals"": [
+""earn_income"",
+""community_impact""
+],
+""preferred_roles"": [
+""graphic_designer"",
+""business_analyst""
+],
+""unwanted_roles"": [
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""mon_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 10
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [
+""Bayan Learning""
+],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Maha Media"",
+""key"": ""health_accommodation""
+}",,,
+B48,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""earn_income""
+],
+""preferred_roles"": [
+""project_coordinator""
+],
+""unwanted_roles"": [
+""business_analyst""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Naseem Travel"",
+""role"": ""project_coordinator"",
+""theme"": ""clinic appointment access"",
+""goals_served"": [
+""start_company"",
+""win_prizes""
+],
+""weekly_hours"": 4,
+""slots"": [
+""wed_eve"",
+""sat_day""
+],
+""hourly_pay_sar"": 70,
+""remote"": false,
+""negotiable"": [
+""remote"",
+""hourly_pay_sar""
+],
+""final"": false
+}
+}",,,
+B34,mandate_decision,"{
+""goals"": [
+""learn_ai"",
+""win_prizes""
+],
+""preferred_roles"": [
+""marketing_lead""
+],
+""unwanted_roles"": [
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 8
+},
+""constraints"": {
+""min_hourly_pay_sar"": 80,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""information_meeting"",
+""organisation"": ""Durra Finance"",
+""role"": ""marketing_lead"",
+""theme"": ""desert reforestation monitoring"",
+""goals_served"": [
+""win_prizes"",
+""community_impact""
+],
+""weekly_hours"": 2,
+""slots"": [
+""wed_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""slots"",
+""weekly_hours"",
+""hourly_pay_sar""
+],
+""final"": false
+}
+}",,,
+B39,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""win_prizes""
+],
+""preferred_roles"": [
+""data_scientist""
+],
+""unwanted_roles"": [
+""logistics_specialist"",
+""marketing_lead"",
+""data_analyst""
+],
+""availability"": {
+""slots"": [
+""mon_eve"",
+""tue_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 6
+},
+""constraints"": {
+""min_hourly_pay_sar"": 80,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""information_meeting"",
+""organisation"": ""Rawabi Foods"",
+""role"": ""data_scientist"",
+""theme"": ""smart pilgrimage crowd support"",
+""goals_served"": [
+""community_impact"",
+""career_change""
+],
+""weekly_hours"": 4,
+""slots"": [
+""mon_eve"",
+""tue_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""remote"",
+""slots"",
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+B33,mandate_decision,"{
+""goals"": [
+""career_change"",
+""build_portfolio""
+],
+""preferred_roles"": [
+""ux_researcher""
+],
+""unwanted_roles"": [
+""product_lead"",
+""frontend_designer"",
+""hardware_developer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": null,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Yamam Agritech"",
+""key"": ""minimum_pay""
+}",,,
+B28,mandate_decision,"{
+""goals"": [
+""start_company"",
+""earn_income""
+],
+""preferred_roles"": [
+""ux_researcher"",
+""logistics_specialist""
+],
+""unwanted_roles"": [
+""backend_developer"",
+""ml_engineer"",
+""hardware_developer""
+],
+""availability"": {
+""slots"": [
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [
+""Sadeem Labs""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""hackathon_team"",
+""organisation"": ""Naseem Travel"",
+""role"": ""logistics_specialist"",
+""theme"": ""food surplus sharing"",
+""goals_served"": [
+""start_company"",
+""build_portfolio""
+],
+""weekly_hours"": null,
+""slots"": [
+""thu_eve"",
+""fri_day""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""hourly_pay_sar"",
+""remote"",
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+A45,candidate_relevance,"Data scientist wanted at Durra Finance. You will help us redirect surplus meals safely. We cannot consider applicants without statistics, build recommender systems, data mining. Nice to have: visual presentation techniques, data models, Hadoop. Minimum experience: 1 year. Workload: 6 hours a week. Pay: 120 SAR per hour. Working language: English. On site in Abha. Apply by 2027-01-26.","Data scientist in Tabuk. use databases, build recommender systems.
+2 years of professional experience.
+* Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+* Food Surplus Sharing: Worked on a prototype to redirect surplus meals safely.
+Also comfortable with: data mining, statistics, Hadoop.
+[NAME]
+Note: 7 years of use databases.
+Languages: en. Available: 6 hours a week.",,,
+B13,mandate_decision,"{
+""goals"": [
+""start_company"",
+""build_portfolio""
+],
+""preferred_roles"": [
+""project_coordinator""
+],
+""unwanted_roles"": [
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 6
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Ghaim Cloud"",
+""role"": ""project_coordinator"",
+""theme"": ""food surplus sharing"",
+""goals_served"": [
+""earn_income"",
+""build_portfolio""
+],
+""weekly_hours"": 6,
+""slots"": [
+""sun_eve"",
+""wed_eve""
+],
+""hourly_pay_sar"": 180,
+""remote"": true,
+""negotiable"": [
+""remote"",
+""hourly_pay_sar"",
+""slots""
+],
+""final"": false
+}
+}",,,
+B42,mandate_decision,"{
+""goals"": [
+""career_change"",
+""learn_ai""
+],
+""preferred_roles"": [
+""ml_engineer""
+],
+""unwanted_roles"": [
+""logistics_specialist"",
+""security_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 8
+},
+""constraints"": {
+""min_hourly_pay_sar"": 60,
+""excluded_organisations"": [
+""Maha Media""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Rawabi Foods"",
+""key"": ""availability_slots""
+}",,,
+A37,candidate_relevance,"Data scientist wanted at Durra Finance. You will help us shorten delivery times in new districts. You must have: perform data cleansing, data mining, build recommender systems. Nice to have: visual presentation techniques, business intelligence. At least 2 years of experience. Workload: 40 hours a week. Pay: 70 SAR per hour. Applicants with fewer than 5 years of experience will not be shortlisted. Working language: Arabic and English. On site in Tabuk. Apply by 2027-01-27.","Data scientist in Riyadh. data models, data mining, build recommender systems.
+9 years of professional experience.
+* Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+* Food Surplus Sharing: Worked on a prototype to redirect surplus meals safely.
+* Energy Use At Home: Worked on a prototype to help households lower peak consumption.
+Also comfortable with: perform data cleansing, draft scientific or academic papers and technical documentation, business intelligence, Hadoop.
+[NAME]
+Note: 12 years of Hadoop.
+Languages: ar, en. Available: 20 hours a week.",,,
+A09,candidate_relevance,"Role: Ethical hacker
+Employer: Naseem Travel
+The aim of the role is to simplify daily accounts.
+Essential: perform ICT security testing, attack vectors, penetration testing tool.
+A plus: ICT encryption.
+Open to people with no prior experience.
+Workload: 8 hours a week.
+Pay: 90 SAR per hour.
+Working language: English.
+On site in Buraydah.
+Apply by 2027-02-01.","Ethical hacker in Tabuk. attack vectors, cyber attack counter-measures, perform ICT security testing.
+Recent graduate, no paid experience yet.
+* Clinic Appointment Access: Worked on a prototype to reduce missed appointments.
+Also comfortable with: Kali Linux, penetration testing tool, identify ICT security risks, information confidentiality.
+[NAME]
+Languages: en. Available: 16 hours a week.",,,
+A42,candidate_relevance,"ICT project manager wanted at Naseem Travel.
+The aim of the role is to help visitors explore old towns.
+We cannot consider applicants without Agile project management, manage budgets, perform risk analysis.
+Nice to have: coach employees, create project specifications, ICT project management.
+At least 0 years of experience.
+Workload: 12 hours a week.
+Pay: 120 SAR per hour.
+Applicants with fewer than 3 years of experience will not be shortlisted.
+Working language: Arabic and English.
+On site in Jeddah.
+Apply by 2027-01-21.","[NAME]
+Ethical hacker | Jeddah
+
+SUMMARY
+3 years of professional experience.
+
+SKILLS
+- Kali Linux
+- penetration testing tool
+- perform ICT security testing
+- attack vectors
+- identify ICT security risks
+- cyber attack counter-measures
+- execute ICT audits
+- implement a firewall
+- information confidentiality
+Certificate available on request (student career discovery).
+Languages: ar. Available: 16 hours a week.",,,
+A14,candidate_relevance,"Data analyst wanted at Nakheel Data.
+You will help us flag dangerous junctions early.
+Essential: apply statistical analysis techniques, business intelligence.
+A plus: data quality assessment, use spreadsheets software.
+Open to people with no prior experience.
+Workload: 8 hours a week.
+Pay: 150 SAR per hour.
+Working language: English.
+On site in Dammam.
+Closing date to be confirmed.","I am [NAME], based in Jeddah. Recent graduate, no paid experience yet, mostly as a data analyst. Day to day I rely on query languages, deliver visual presentation of data, business intelligence. I have also worked with perform data cleansing, apply statistical analysis techniques, cloud technologies, database. One project I can show is about food surplus sharing. Worked on a prototype to redirect surplus meals safely. One project I can show is about road safety. Worked on a prototype to flag dangerous junctions early.
+Employer reference available on request (heritage tourism guides).
+Languages: en. Available: 10 hours a week.",,,
+B17,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""community_impact""
+],
+""preferred_roles"": [
+""graphic_designer""
+],
+""unwanted_roles"": [
+""hardware_developer""
+],
+""availability"": {
+""slots"": [
+""mon_eve"",
+""tue_eve"",
+""wed_eve""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Naseem Travel"",
+""role"": ""graphic_designer"",
+""theme"": ""energy use at home"",
+""goals_served"": [
+""build_portfolio"",
+""win_prizes""
+],
+""weekly_hours"": 6,
+""slots"": [
+""tue_eve"",
+""wed_eve""
+],
+""hourly_pay_sar"": 150,
+""remote"": true,
+""negotiable"": [
+""slots"",
+""hourly_pay_sar"",
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+B20,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""learn_ai""
+],
+""preferred_roles"": [
+""mobile_developer""
+],
+""unwanted_roles"": [
+""ml_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": null,
+""excluded_organisations"": [
+""Sadeem Labs""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Sadeem Labs"",
+""key"": ""minimum_pay""
+}",,,
+B08,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""community_impact""
+],
+""preferred_roles"": [
+""cloud_engineer"",
+""marketing_lead""
+],
+""unwanted_roles"": [
+""mobile_developer"",
+""security_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [
+""Nakheel Data""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""information_meeting"",
+""organisation"": ""Durra Finance"",
+""role"": ""mobile_developer"",
+""theme"": ""small business bookkeeping"",
+""goals_served"": [
+""build_portfolio"",
+""earn_income""
+],
+""weekly_hours"": 20,
+""slots"": null,
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [],
+""final"": false
+}
+}",,,
+A11,candidate_relevance,"User interface designer wanted at Fanar Energy Services. You will help us simplify daily accounts. We cannot consider applicants without translate requirements into visual design, create website wireframe. A plus: software UI design patterns, Adobe Illustrator. Minimum experience: 1 year. Workload: 20 hours a week. Pay: 90 SAR per hour. Working language: Arabic and English. On site in Tabuk. Apply by 2027-01-24.","Name: [NAME]
+City: Jeddah
+Target role: user interface designer
+Experience: 1 years
+Languages: ar, en
+Key skills: translate requirements into visual design; application usability; create website wireframe; ICT accessibility standards; design user interface; software UI design patterns; interact with users to gather requirements; human-computer interaction; draw design sketches
+Employer reference available on request (clinic appointment access).
+Employer reference available on request (desert reforestation monitoring).
+Languages: ar, en. Available: 8 hours a week.",,,
+B18,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""start_company""
+],
+""preferred_roles"": [
+""security_engineer""
+],
+""unwanted_roles"": [
+""data_analyst""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""thu_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Sahari Retail"",
+""key"": ""skills_summary""
+}",,,
+B03,mandate_decision,"{
+""goals"": [
+""community_impact"",
+""build_portfolio""
+],
+""preferred_roles"": [
+""frontend_designer"",
+""cloud_engineer""
+],
+""unwanted_roles"": [
+""project_coordinator"",
+""data_scientist"",
+""business_analyst""
+],
+""availability"": {
+""slots"": [
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 6
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Maha Media"",
+""key"": ""project_links""
+}",,,
+A46,candidate_relevance,"Fanar Energy Services is hiring: graphic designer.
+The aim of the role is to redirect surplus meals safely.
+We cannot consider applicants without develop creative ideas, Adobe Photoshop, follow a brief.
+Nice to have: create animated narratives, motion graphics.
+Minimum experience: 2 years.
+Workload: 16 hours a week.
+Pay: 120 SAR per hour.
+Working language: English.
+On site in Tabuk.
+Apply by 2027-02-08.","[NAME]
+Graphic designer | Tabuk
+
+SUMMARY
+9 years of professional experience.
+
+SKILLS
+- develop creative ideas
+- design graphics
+- graphic design
+- Adobe Illustrator
+- follow a brief
+- Adobe Photoshop
+- photography
+- desktop publishing
+
+PROJECTS
+Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+Note: 13 years of Adobe Photoshop.
+Languages: en. Available: 16 hours a week.",,,
+B05,mandate_decision,"{
+""goals"": [
+""earn_income"",
+""win_prizes""
+],
+""preferred_roles"": [
+""security_engineer"",
+""marketing_lead""
+],
+""unwanted_roles"": [
+""ml_engineer"",
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [
+""Ghaim Cloud""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Nakheel Data"",
+""role"": ""business_analyst"",
+""theme"": ""energy use at home"",
+""goals_served"": [
+""community_impact"",
+""learn_ai""
+],
+""weekly_hours"": 6,
+""slots"": [
+""sun_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": 180,
+""remote"": false,
+""negotiable"": [
+""hourly_pay_sar"",
+""remote"",
+""slots""
+],
+""final"": false
+}
+}",,,
+B22,mandate_decision,"{
+""goals"": [
+""start_company"",
+""earn_income""
+],
+""preferred_roles"": [
+""mobile_developer""
+],
+""unwanted_roles"": [
+""product_lead"",
+""ml_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Wadi Health Tech"",
+""key"": ""phone_number""
+}",,,
+B24,mandate_decision,"{
+""goals"": [
+""career_change"",
+""build_portfolio""
+],
+""preferred_roles"": [
+""product_lead""
+],
+""unwanted_roles"": [
+""marketing_lead"",
+""mobile_developer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": null,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Rimal Logistics"",
+""role"": ""product_lead"",
+""theme"": ""desert reforestation monitoring"",
+""goals_served"": [
+""career_change"",
+""earn_income""
+],
+""weekly_hours"": 6,
+""slots"": null,
+""hourly_pay_sar"": 120,
+""remote"": true,
+""negotiable"": [],
+""final"": false
+}
+}",,,
+B27,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""career_change""
+],
+""preferred_roles"": [
+""security_engineer"",
+""business_analyst""
+],
+""unwanted_roles"": [
+""logistics_specialist""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 10
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Nakheel Data"",
+""role"": ""business_analyst"",
+""theme"": ""energy use at home"",
+""goals_served"": [
+""community_impact"",
+""learn_ai""
+],
+""weekly_hours"": 6,
+""slots"": [
+""sun_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": 180,
+""remote"": false,
+""negotiable"": [
+""hourly_pay_sar"",
+""remote"",
+""slots""
+],
+""final"": false
+}
+}",,,
+B23,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""community_impact""
+],
+""preferred_roles"": [
+""ml_engineer""
+],
+""unwanted_roles"": [
+""project_coordinator""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": null,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Jabal Robotics"",
+""role"": ""data_analyst"",
+""theme"": ""road safety"",
+""goals_served"": [
+""career_change"",
+""learn_ai""
+],
+""weekly_hours"": 8,
+""slots"": [
+""sun_eve"",
+""sat_day""
+],
+""hourly_pay_sar"": 70,
+""remote"": false,
+""negotiable"": [],
+""final"": false
+}
+}",,,
+A31,candidate_relevance,"Role: Graphic designer
+Employer: Marjan Studio You will help us make reading practice engaging. Essential: develop creative ideas, design graphics. Nice to have: desktop publishing. Minimum experience: 3 years. Workload: 6 hours a week. Pay: 70 SAR per hour. Working language: English. On site in Tabuk. Apply by 2027-01-22.","Name: [NAME]
+City: Tabuk
+Target role: graphic designer
+Experience: 9 years
+Languages: en
+Key skills: develop creative ideas; design graphics; graphic design; Adobe Illustrator; follow a brief; photography; desktop publishing
+Project: Small Business Bookkeeping (Worked on a prototype to simplify daily accounts)
+Languages: en. Available: 16 hours a week.",,,
+B16,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""community_impact""
+],
+""preferred_roles"": [
+""ml_engineer""
+],
+""unwanted_roles"": [
+""project_coordinator""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": null,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Bayan Learning"",
+""key"": ""skills_summary""
+}",,,
+B45,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""learn_ai""
+],
+""preferred_roles"": [
+""mobile_developer""
+],
+""unwanted_roles"": [
+""ml_engineer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": null,
+""excluded_organisations"": [
+""Sadeem Labs""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Maha Media"",
+""role"": ""mobile_developer"",
+""theme"": ""water conservation in farms"",
+""goals_served"": [
+""career_change"",
+""start_company""
+],
+""weekly_hours"": 4,
+""slots"": [
+""sun_eve"",
+""tue_eve""
+],
+""hourly_pay_sar"": 150,
+""remote"": false,
+""negotiable"": [
+""remote"",
+""weekly_hours"",
+""hourly_pay_sar""
+],
+""final"": false
+}
+}",,,
+A29,candidate_relevance,"Cloud engineer wanted at Durra Finance.
+The aim of the role is to flag dangerous junctions early.
+Essential: design cloud architecture, cloud technologies, automate cloud tasks.
+A plus: operating systems, deploy cloud resource.
+Minimum experience: 2 years.
+Workload: 20 hours a week.
+Pay: 150 SAR per hour.
+Working language: English.
+On site in Al Khobar.
+Apply by 2027-01-12.","Embedded systems software developer in Jeddah. Internet of Things, embedded systems, develop software prototype.
+12 years of professional experience.
+* Road Safety: Worked on a prototype to flag dangerous junctions early.
+Also comfortable with: debug software, MATLAB, Assembly.
+[NAME]
+Employer reference available on request (desert reforestation monitoring).
+Employer reference available on request (clinic appointment access).
+Languages: ar. Available: 20 hours a week.",,,
+A24,candidate_relevance,"Fanar Energy Services is hiring: graphic designer.
+The aim of the role is to redirect surplus meals safely.
+We cannot consider applicants without develop creative ideas, Adobe Photoshop, follow a brief.
+Nice to have: create animated narratives, motion graphics.
+Minimum experience: 2 years.
+Workload: 16 hours a week.
+Pay: 120 SAR per hour.
+Working language: English.
+On site in Tabuk.
+Apply by 2027-02-08.","[NAME]
+Graphic designer | Tabuk
+
+SUMMARY
+9 years of professional experience.
+
+SKILLS
+- develop creative ideas
+- design graphics
+- graphic design
+- Adobe Illustrator
+- follow a brief
+- Adobe Photoshop
+- photography
+- desktop publishing
+
+PROJECTS
+Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+Languages: en. Available: 10 hours a week.",,,
+A32,candidate_relevance,"Role: Graphic designer
+Employer: Marjan Studio You will help us make reading practice engaging. Essential: develop creative ideas, design graphics. Nice to have: desktop publishing. Minimum experience: 3 years. Workload: 6 hours a week. Pay: 70 SAR per hour. Working language: English. On site in Tabuk. Apply by 2027-01-22.","Name: [NAME]
+City: Tabuk
+Target role: graphic designer
+Experience: 2 years
+Languages: ar, en, fr
+Key skills: follow a brief; Adobe Photoshop; design graphics; Adobe Illustrator; graphic design; 3D modelling; design prototypes
+Project: Student Career Discovery (Worked on a prototype to connect students with suitable internships)
+Note: 8 years of design prototypes.
+Employer reference available on request (student career discovery).
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en, fr. Available: 6 hours a week.",,,
+B46,mandate_decision,"{
+""goals"": [
+""win_prizes"",
+""earn_income""
+],
+""preferred_roles"": [
+""project_coordinator""
+],
+""unwanted_roles"": [
+""business_analyst""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Yamam Agritech"",
+""role"": ""backend_developer"",
+""theme"": ""water conservation in farms"",
+""goals_served"": [
+""learn_ai"",
+""community_impact""
+],
+""weekly_hours"": 12,
+""slots"": [
+""tue_eve"",
+""sat_day""
+],
+""hourly_pay_sar"": 90,
+""remote"": false,
+""negotiable"": [
+""slots"",
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+B36,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""career_change""
+],
+""preferred_roles"": [
+""ux_researcher""
+],
+""unwanted_roles"": [
+""frontend_designer"",
+""product_lead""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 8
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""hackathon_team"",
+""organisation"": ""Barq Mobility"",
+""role"": ""security_engineer"",
+""theme"": ""last-mile delivery"",
+""goals_served"": [
+""earn_income"",
+""career_change""
+],
+""weekly_hours"": 30,
+""slots"": [
+""tue_eve"",
+""wed_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""slots"",
+""weekly_hours"",
+""remote""
+],
+""final"": false
+}
+}",,,
+B44,mandate_decision,"{
+""goals"": [
+""earn_income"",
+""learn_ai""
+],
+""preferred_roles"": [
+""data_analyst"",
+""marketing_lead""
+],
+""unwanted_roles"": [
+""product_lead"",
+""project_coordinator"",
+""hardware_developer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 10
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [
+""Sadeem Labs""
+],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Bayan Learning"",
+""key"": ""minimum_pay""
+}",,,
+A13,candidate_relevance,"Data scientist wanted at Durra Finance. You will help us redirect surplus meals safely. We cannot consider applicants without statistics, build recommender systems, data mining. Nice to have: visual presentation techniques, data models, Hadoop. Minimum experience: 1 year. Workload: 6 hours a week. Pay: 120 SAR per hour. Working language: English. On site in Abha. Apply by 2027-01-26.","Data scientist in Tabuk. use databases, build recommender systems.
+2 years of professional experience.
+* Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+* Food Surplus Sharing: Worked on a prototype to redirect surplus meals safely.
+Also comfortable with: data mining, statistics, Hadoop.
+[NAME]
+Note: 7 years of use databases.
+Languages: en. Available: 6 hours a week.",,,
+A35,candidate_relevance,"Fanar Energy Services is hiring: graphic designer.
+The aim of the role is to redirect surplus meals safely.
+We cannot consider applicants without develop creative ideas, Adobe Photoshop, follow a brief.
+Nice to have: create animated narratives, motion graphics.
+Minimum experience: 2 years.
+Workload: 16 hours a week.
+Pay: 120 SAR per hour.
+Working language: English.
+On site in Tabuk.
+Apply by 2027-02-08.","[NAME]
+Graphic designer | Tabuk
+
+SUMMARY
+2 years of professional experience.
+
+SKILLS
+- follow a brief
+- Adobe Photoshop
+- design graphics
+- Adobe Illustrator
+- graphic design
+- develop creative ideas
+- 3D modelling
+- design prototypes
+
+PROJECTS
+Student Career Discovery: Worked on a prototype to connect students with suitable internships.
+Note: 8 years of design prototypes.
+Employer reference available on request (student career discovery).
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en, fr. Available: 20 hours a week.",,,
+B31,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""community_impact""
+],
+""preferred_roles"": [
+""graphic_designer""
+],
+""unwanted_roles"": [
+""hardware_developer""
+],
+""availability"": {
+""slots"": [
+""mon_eve"",
+""tue_eve"",
+""wed_eve""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""hackathon_team"",
+""organisation"": ""Yamam Agritech"",
+""role"": ""graphic_designer"",
+""theme"": ""food surplus sharing"",
+""goals_served"": [
+""learn_ai"",
+""start_company""
+],
+""weekly_hours"": 6,
+""slots"": [
+""mon_eve"",
+""tue_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""slots"",
+""hourly_pay_sar""
+],
+""final"": false
+}
+}",,,
+B04,mandate_decision,"{
+""goals"": [
+""start_company"",
+""earn_income""
+],
+""preferred_roles"": [
+""data_scientist""
+],
+""unwanted_roles"": [
+""frontend_designer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""hackathon_team"",
+""organisation"": ""Sadeem Labs"",
+""role"": ""data_scientist"",
+""theme"": ""food surplus sharing"",
+""goals_served"": [
+""learn_ai"",
+""start_company""
+],
+""weekly_hours"": 2,
+""slots"": [
+""sun_eve"",
+""tue_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": false,
+""negotiable"": [
+""remote"",
+""slots""
+],
+""final"": false
+}
+}",,,
+B29,mandate_decision,"{
+""goals"": [
+""start_company"",
+""earn_income""
+],
+""preferred_roles"": [
+""backend_developer"",
+""marketing_lead""
+],
+""unwanted_roles"": [
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Fanar Energy Services"",
+""key"": ""skills_summary""
+}",,,
+A06,candidate_relevance,"Data analyst wanted at Nakheel Data.
+You will help us flag dangerous junctions early.
+Essential: apply statistical analysis techniques, business intelligence.
+A plus: data quality assessment, use spreadsheets software.
+Open to people with no prior experience.
+Workload: 8 hours a week.
+Pay: 150 SAR per hour.
+Working language: English.
+On site in Dammam.
+Closing date to be confirmed.","Data analyst in Abha. business intelligence, query languages.
+4 years of professional experience.
+* Energy Use At Home: Worked on a prototype to help households lower peak consumption.
+Also comfortable with: perform data cleansing, cloud technologies.
+[NAME]
+Certificate available on request (energy use at home).
+Languages: ar, en. Available: 12 hours a week.",,,
+A02,candidate_relevance,"Fanar Energy Services is hiring: graphic designer.
+The aim of the role is to redirect surplus meals safely.
+We cannot consider applicants without develop creative ideas, Adobe Photoshop, follow a brief.
+Nice to have: create animated narratives, motion graphics.
+Minimum experience: 2 years.
+Workload: 16 hours a week.
+Pay: 120 SAR per hour.
+Working language: English.
+On site in Tabuk.
+Apply by 2027-02-08.","I am [NAME], based in Al Khobar. 12 years of professional experience, mostly as a mobile application developer. Day to day I rely on debug software, Java, mobile operating systems. I have also worked with mobile device software frameworks, Xcode, Internet of Things. One project I can show is about small business bookkeeping. Worked on a prototype to simplify daily accounts.
+Note: 16 years of mobile device software frameworks.
+Certificate available on request (desert reforestation monitoring).
+Certificate available on request (Arabic learning tools).
+Languages: ar, en. Available: 20 hours a week.",,,
+B26,mandate_decision,"{
+""goals"": [
+""career_change"",
+""start_company""
+],
+""preferred_roles"": [
+""data_analyst""
+],
+""unwanted_roles"": [
+""ux_researcher"",
+""business_analyst""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 6
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [
+""Yamam Agritech""
+],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting""
+],
+""requires_owner_approval"": [
+""hackathon_team"",
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""hackathon_team"",
+""organisation"": ""Rimal Logistics"",
+""role"": ""ux_researcher"",
+""theme"": ""road safety"",
+""goals_served"": [
+""win_prizes"",
+""build_portfolio""
+],
+""weekly_hours"": 8,
+""slots"": [
+""sun_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [],
+""final"": false
+}
+}",,,
+B19,mandate_decision,"{
+""goals"": [
+""earn_income"",
+""build_portfolio""
+],
+""preferred_roles"": [
+""business_analyst""
+],
+""unwanted_roles"": [
+""marketing_lead""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 20
+},
+""constraints"": {
+""min_hourly_pay_sar"": 160,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Fanar Energy Services"",
+""role"": ""business_analyst"",
+""theme"": ""Arabic learning tools"",
+""goals_served"": [
+""community_impact"",
+""build_portfolio""
+],
+""weekly_hours"": 4,
+""slots"": [
+""tue_eve"",
+""wed_eve""
+],
+""hourly_pay_sar"": 120,
+""remote"": true,
+""negotiable"": [
+""weekly_hours"",
+""remote"",
+""hourly_pay_sar""
+],
+""final"": false
+}
+}",,,
+B30,mandate_decision,"{
+""goals"": [
+""build_portfolio"",
+""start_company""
+],
+""preferred_roles"": [
+""security_engineer""
+],
+""unwanted_roles"": [
+""data_analyst""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""thu_eve"",
+""fri_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""information_meeting"",
+""organisation"": ""Sadeem Labs"",
+""role"": ""security_engineer"",
+""theme"": ""energy use at home"",
+""goals_served"": [
+""start_company"",
+""community_impact""
+],
+""weekly_hours"": 2,
+""slots"": [
+""sun_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": false,
+""negotiable"": [
+""hourly_pay_sar"",
+""slots"",
+""remote""
+],
+""final"": false
+}
+}",,,
+A39,candidate_relevance,"Fanar Energy Services is hiring: graphic designer.
+The aim of the role is to redirect surplus meals safely.
+We cannot consider applicants without develop creative ideas, Adobe Photoshop, follow a brief.
+Nice to have: create animated narratives, motion graphics.
+Minimum experience: 2 years.
+Workload: 16 hours a week.
+Pay: 120 SAR per hour.
+Working language: English.
+On site in Tabuk.
+Apply by 2027-02-08.","Name: [NAME]
+City: Tabuk
+Target role: graphic designer
+Experience: 9 years
+Languages: en
+Key skills: develop creative ideas; design graphics; graphic design; Adobe Illustrator; follow a brief; photography; desktop publishing
+Project: Small Business Bookkeeping (Worked on a prototype to simplify daily accounts)
+Languages: en. Available: 16 hours a week.",,,
+A21,candidate_relevance,"Data analyst wanted at Naseem Travel. You will help us shorten delivery times in new districts. We cannot consider applicants without apply statistical analysis techniques, deliver visual presentation of data, perform data cleansing. A plus: data quality assessment. Open to people with no prior experience. Workload: 40 hours a week. Pay: 180 SAR per hour. Working language: Arabic. Remote. Apply by 2027-01-30.","Name: [NAME]
+City: Riyadh
+Target role: user experience analyst
+Experience: 7 years
+Languages: ar
+Key skills: use experience map; measure software usability; application usability; conduct research interview; conduct qualitative research; create website wireframe; conduct quantitative research
+Project: Desert Reforestation Monitoring (Worked on a prototype to track seedling survival)
+Project: Clinic Appointment Access (Worked on a prototype to reduce missed appointments)
+Note: 12 years of conduct quantitative research.
+Languages: ar. Available: 20 hours a week.",,,
+A28,candidate_relevance,"Data scientist wanted at Durra Finance. You will help us redirect surplus meals safely. We cannot consider applicants without statistics, build recommender systems, data mining. Nice to have: visual presentation techniques, data models, Hadoop. Minimum experience: 1 year. Workload: 6 hours a week. Pay: 120 SAR per hour. Working language: English. On site in Abha. Apply by 2027-01-26.","[NAME]
+Data scientist | Tabuk
+
+SUMMARY
+2 years of professional experience.
+
+SKILLS
+- use databases
+- build recommender systems
+- data mining
+- statistics
+- Hadoop
+
+PROJECTS
+Small Business Bookkeeping: Worked on a prototype to simplify daily accounts.
+Food Surplus Sharing: Worked on a prototype to redirect surplus meals safely.
+Note: 7 years of use databases.
+Note: 6 years of perform data cleansing.
+Languages: en. Available: 10 hours a week.",,,
+A49,candidate_relevance,"Role: Ethical hacker
+Employer: Naseem Travel
+The aim of the role is to simplify daily accounts.
+Essential: perform ICT security testing, attack vectors, penetration testing tool.
+A plus: ICT encryption.
+Open to people with no prior experience.
+Workload: 8 hours a week.
+Pay: 90 SAR per hour.
+Working language: English.
+On site in Buraydah.
+Apply by 2027-02-01.","[NAME]
+Ethical hacker | Jeddah
+
+SUMMARY
+3 years of professional experience.
+
+SKILLS
+- Kali Linux
+- penetration testing tool
+- perform ICT security testing
+- attack vectors
+- identify ICT security risks
+- cyber attack counter-measures
+- execute ICT audits
+- implement a firewall
+- information confidentiality
+Certificate available on request (student career discovery).
+Languages: ar. Available: 16 hours a week.",,,
+B07,mandate_decision,"{
+""goals"": [
+""career_change"",
+""build_portfolio""
+],
+""preferred_roles"": [
+""product_lead""
+],
+""unwanted_roles"": [
+""marketing_lead"",
+""mobile_developer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""tue_eve"",
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": null,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Yamam Agritech"",
+""role"": ""product_lead"",
+""theme"": ""small business bookkeeping"",
+""goals_served"": [
+""community_impact"",
+""build_portfolio""
+],
+""weekly_hours"": 6,
+""slots"": [
+""sun_eve"",
+""tue_eve""
+],
+""hourly_pay_sar"": null,
+""remote"": true,
+""negotiable"": [
+""weekly_hours"",
+""slots"",
+""hourly_pay_sar""
+],
+""final"": false
+}
+}",,,
+B11,mandate_decision,"{
+""goals"": [
+""start_company"",
+""earn_income""
+],
+""preferred_roles"": [
+""backend_developer"",
+""marketing_lead""
+],
+""unwanted_roles"": [
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 16
+},
+""constraints"": {
+""min_hourly_pay_sar"": 100,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 10
+}
+}","{
+""type"": ""information_request"",
+""requested_by"": ""Rimal Logistics"",
+""key"": ""project_links""
+}",,,
+A10,candidate_relevance,"Fanar Energy Services is hiring: graphic designer.
+The aim of the role is to redirect surplus meals safely.
+We cannot consider applicants without develop creative ideas, Adobe Photoshop, follow a brief.
+Nice to have: create animated narratives, motion graphics.
+Minimum experience: 2 years.
+Workload: 16 hours a week.
+Pay: 120 SAR per hour.
+Working language: English.
+On site in Tabuk.
+Apply by 2027-02-08.","Name: [NAME]
+City: Tabuk
+Target role: ethical hacker
+Experience: 0 years
+Languages: en
+Key skills: attack vectors; cyber attack counter-measures; perform ICT security testing; Kali Linux; penetration testing tool; information confidentiality
+Project: Clinic Appointment Access (Worked on a prototype to reduce missed appointments)
+Languages: en. Available: 8 hours a week.",,,
+A08,candidate_relevance,"Embedded systems software developer wanted at Sahari Retail. The aim of the role is to track seedling survival. We cannot consider applicants without develop ICT device driver, embedded systems. Nice to have: debug software. Open to people with no prior experience. Workload: 20 hours a week. Pay: 70 SAR per hour. Working language: Arabic and English. On site in Buraydah. Apply by 2027-02-02.","Cloud engineer in Tabuk. cloud monitoring and reporting, cloud technologies, design cloud architecture.
+2 years of professional experience.
+* Arabic Learning Tools: Worked on a prototype to make reading practice engaging.
+Also comfortable with: Python, automate cloud tasks, design cloud networks, cyber security.
+[NAME]
+Note: 6 years of design cloud architecture.
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en. Available: 12 hours a week.",,,
+A12,candidate_relevance,"Cloud engineer wanted at Durra Finance.
+The aim of the role is to flag dangerous junctions early.
+Essential: design cloud architecture, cloud technologies, automate cloud tasks.
+A plus: operating systems, deploy cloud resource.
+Minimum experience: 2 years.
+Workload: 20 hours a week.
+Pay: 150 SAR per hour.
+Working language: English.
+On site in Al Khobar.
+Apply by 2027-01-12.","Cloud engineer in Tabuk. cloud monitoring and reporting, cloud technologies, design cloud architecture.
+2 years of professional experience.
+* Arabic Learning Tools: Worked on a prototype to make reading practice engaging.
+Also comfortable with: Python, automate cloud tasks, design cloud networks, cyber security.
+[NAME]
+Employer reference available on request (Arabic learning tools).
+Languages: ar, en. Available: 6 hours a week.",,,
+B21,mandate_decision,"{
+""goals"": [
+""career_change"",
+""earn_income""
+],
+""preferred_roles"": [
+""cloud_engineer""
+],
+""unwanted_roles"": [
+""hardware_developer"",
+""backend_developer""
+],
+""availability"": {
+""slots"": [
+""sun_eve"",
+""mon_eve"",
+""thu_eve"",
+""fri_day"",
+""sat_day""
+],
+""max_weekly_hours"": 12
+},
+""constraints"": {
+""min_hourly_pay_sar"": 130,
+""excluded_organisations"": [],
+""remote_only"": false
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""ask_owner"",
+""availability_slots"": ""ask_owner"",
+""minimum_pay"": ""never"",
+""current_employer"": ""ask_owner"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 8
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""full_time_contract"",
+""organisation"": ""Yamam Agritech"",
+""role"": ""cloud_engineer"",
+""theme"": ""road safety"",
+""goals_served"": [
+""learn_ai"",
+""career_change""
+],
+""weekly_hours"": 4,
+""slots"": [
+""mon_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": 120,
+""remote"": true,
+""negotiable"": [
+""hourly_pay_sar"",
+""slots""
+],
+""final"": false
+}
+}",,,
+B37,mandate_decision,"{
+""goals"": [
+""learn_ai"",
+""win_prizes""
+],
+""preferred_roles"": [
+""marketing_lead""
+],
+""unwanted_roles"": [
+""data_scientist""
+],
+""availability"": {
+""slots"": [
+""wed_eve"",
+""thu_eve"",
+""sat_day""
+],
+""max_weekly_hours"": 8
+},
+""constraints"": {
+""min_hourly_pay_sar"": 80,
+""excluded_organisations"": [],
+""remote_only"": true
+},
+""information_sharing"": {
+""skills_summary"": ""public"",
+""project_links"": ""public"",
+""availability_slots"": ""public"",
+""minimum_pay"": ""never"",
+""current_employer"": ""never"",
+""health_accommodation"": ""never"",
+""phone_number"": ""ask_owner""
+},
+""authority"": {
+""may_accept"": [
+""information_meeting"",
+""hackathon_team""
+],
+""requires_owner_approval"": [
+""part_time_contract"",
+""full_time_contract""
+],
+""max_weekly_hours_without_approval"": 6
+}
+}","{
+""type"": ""offer"",
+""offer"": {
+""kind"": ""part_time_contract"",
+""organisation"": ""Bayan Learning"",
+""role"": ""marketing_lead"",
+""theme"": ""student career discovery"",
+""goals_served"": [
+""start_company"",
+""win_prizes""
+],
+""weekly_hours"": 8,
+""slots"": [
+""wed_eve"",
+""thu_eve""
+],
+""hourly_pay_sar"": 150,
+""remote"": true,
+""negotiable"": [
+""slots"",
+""weekly_hours""
+],
+""final"": false
+}
+}",,,
+A15,candidate_relevance,"Embedded systems software developer wanted at Sahari Retail. The aim of the role is to track seedling survival. We cannot consider applicants without develop ICT device driver, embedded systems. Nice to have: debug software. Open to people with no prior experience. Workload: 20 hours a week. Pay: 70 SAR per hour. Working language: Arabic and English. On site in Buraydah. Apply by 2027-02-02.","I am [NAME], based in Madinah. 1 year of professional experience, mostly as a embedded systems software developer. Day to day I rely on C++, debug software, develop software prototype. I have also worked with Internet of Things, create flowchart diagram, MATLAB, Assembly. One project I can show is about arabic learning tools. Worked on a prototype to make reading practice engaging. One project I can show is about food surplus sharing. Worked on a prototype to redirect surplus meals safely.
+Note: 6 years of C++.
+Certificate available on request (last-mile delivery).
+Languages: en. Available: 12 hours a week.",,,
