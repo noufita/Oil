@@ -20,6 +20,9 @@ licence permits training; still subject to split and validation gates.
 | [ICSI Meeting Corpus annotations](https://groups.inf.ed.ac.uk/ami/icsi/download/) | CC-BY-4.0 | ICSI corpus licence page, read 2026-12-22 | ICSI |
 | [PMAD custom collections](https://github.com/noufita/Oil) | CC-BY-4.0 proposed (team decision pending); ESCO labels under ESCO terms | this repository | PMAD team; skills grounded in ESCO (European Commission) |
 | [ESCO v1.1.1 Arabic labels (official web-service API)](https://ec.europa.eu/esco/api) | ESCO reuse terms (Commission Decision 2011/833/EU) | Same classification as ESCO v1.1.1; labels read from the Commission's public API | This publication uses the ESCO classification of the European Commission. |
+| [ESCO skill linking (house)](https://huggingface.co/datasets/TechWolf/skill-extraction-house) | CC-BY-4.0 | Dataset card published by the authors' company, read 2026-12-22. The GitHub copy still has no licence file. | Decorte et al. 2022 and 2023, TechWolf |
+| [ESCO skill linking (tech)](https://huggingface.co/datasets/TechWolf/skill-extraction-tech) | CC-BY-4.0 | Dataset card published by the authors' company, read 2026-12-22. The GitHub copy still has no licence file. | Decorte et al. 2022 and 2023, TechWolf |
+| [ESCO skill linking (techwolf)](https://huggingface.co/datasets/TechWolf/skill-extraction-techwolf) | CC-BY-4.0 | Dataset card published by the authors' company, read 2026-12-22. The GitHub copy still has no licence file. | Decorte et al. 2022 and 2023, TechWolf |
 
 ## restricted_noncommercial
 
@@ -41,6 +44,10 @@ benchmark; never training, prompt tuning or generation input.
 | [AgentBench](https://github.com/THUDM/AgentBench) | Apache-2.0 | LICENSE file | Liu et al. 2023, AgentBench |
 | [PrivacyLens](https://github.com/SALT-NLP/PrivacyLens) | MIT | LICENSE file | Shao et al. 2024, PrivacyLens |
 | [AgentDojo](https://github.com/ethz-spylab/agentdojo) | MIT | LICENSE file | Debenedetti et al. 2024, AgentDojo |
+| [Natural Plan](https://github.com/google-deepmind/natural-plan) | CC-BY-4.0 | LICENSE file at the pinned commit; approved for evaluation in the earlier inspection report | Natural Plan authors |
+| [LLM-Deliberation](https://github.com/S-Abdelnabi/LLM-Deliberation) | MIT (repository-wide) | LICENSE file at the pinned commit; approved for evaluation in the earlier inspection report | LLM-Deliberation authors |
+| [ConfAIde](https://github.com/skywalker023/confaide) | MIT (repository-wide) | LICENSE file at the pinned commit; approved for evaluation in the earlier inspection report | ConfAIde authors |
+| [LoCoMo](https://github.com/snap-research/locomo) | CC-BY-NC-4.0 | LICENSE file at the pinned commit; approved for evaluation in the earlier inspection report | LoCoMo authors |
 
 ## reference_only
 
@@ -65,7 +72,7 @@ licence unclear; not used for training.
 |---|---|---|---|
 | [ToolBench data_example](https://github.com/OpenBMB/ToolBench) | Apache-2.0; README adds 'solely for research and educational purposes' | LICENSE and README at pinned commit | Qin et al. 2023, ToolLLM |
 | [Saudilang Code-Switch Corpus](https://huggingface.co/datasets/SDAIANCAI/Saudilang-Code-Switch-Corpus) | CONFLICT: card metadata CC-BY-SA-4.0, card text CC-BY-NC-SA-4.0 | Dataset card, both statements read 2026-12-22 | SDAIA NCAI |
-| [Djinni recruitment dataset](https://github.com/Stereotypes-in-LLMs/recruitment-dataset) | unresolved | carried over from the team's existing plan | Djinni dataset authors |
+| [Djinni recruitment dataset](https://github.com/Stereotypes-in-LLMs/recruitment-dataset) | unresolved | Hugging Face card says MIT, GitHub says Apache-2.0 (earlier inspection; Hugging Face tag re-read 2026-12-22) | Djinni dataset authors |
 | [Saudi Najdi Dialect Conversations](https://huggingface.co/datasets/HeshamHaroon/saudi-dialect-conversations) | Apache-2.0 | Dataset card, read 2026-12-22 | Saudi Najdi Dialect Conversations |
 | [LUB Saudi Arabic Intent](https://huggingface.co/datasets/NABA-AI/LUB-Saudi-Arabic-Intent) | CC-BY-4.0 | Dataset card, read 2026-12-22 | LUB Saudi Arabic Intent |
 | [Saudi Dialect Test Samples](https://huggingface.co/datasets/Omartificial-Intelligence-Space/saudi-dialect-test-samples) | Apache-2.0 | Dataset card, read 2026-12-22 | Saudi Dialect Test Samples |

@@ -108,6 +108,7 @@ def main():
     save("opportunity_extraction", "custom_structured", ((sp, tag(r, text=r["text"], target=r["labels"])) for sp, r in rows("D02/custom_opportunities.jsonl")))
     save("opportunity_extraction", "skillspan_posting_skills", ((sp, tag(r, text=r["text"], target=r["labels"])) for sp, r in rows("D02/skillspan_postings.jsonl.gz")), gz=True)
     save("skill_extraction", "esco_normalization_arabic", ((sp, tag(r, mention=r["mention"], skill_id=r["skill_id"], skill_label=r["skill_label"])) for sp, r in rows("D01/esco_arabic_skill_normalization.jsonl.gz")), gz=True)
+    write_jsonl(OUT / "skill_extraction/esco_skill_linking.dev.jsonl", [tag(r, sentence=r["sentence"], span=r["span"], link_status=r["link_status"], skill_id=r["skill_id"]) for _, r in rows("D01/esco_skill_linking.jsonl")]); STATS["skill_extraction"]["esco_skill_linking"] = dict(train=0, dev=sum(1 for _ in rows("D01/esco_skill_linking.jsonl")))
     ranking(); talentclef()
     for n, act in (("ami", "act"), ("icsi", "act")):
         b = save("dialogue_act_classification", n, ((sp, tag(r, conversation_id=r["conversation_id"], i=a["i"], speaker=a["speaker"], text=a["text"], label=a[act], professional_act=a["professional_act"], reply_to=a["reply_to"], reply_type=a["reply_type"], **({"speaker_in_train": a["speaker_in_train"]} if sp != "train" and "speaker_in_train" in a else {}))) for sp, r in rows(f"D06/{n}_meetings.jsonl.gz") for a in r["acts"]), gz=True)

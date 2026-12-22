@@ -110,6 +110,21 @@
       "Clarification": 8
     }
   },
+  "linking": {
+    "house:dev:no_esco_skill": 87,
+    "house:dev:linked": 136,
+    "house:dev:underspecified": 8,
+    "house:test:linked": 568,
+    "house:test:underspecified": 45,
+    "house:test:no_esco_skill": 278,
+    "tech:dev:linked": 153,
+    "tech:dev:no_esco_skill": 127,
+    "tech:dev:underspecified": 13,
+    "tech:test:no_esco_skill": 390,
+    "tech:test:linked": 674,
+    "tech:test:underspecified": 100,
+    "techwolf:test:linked": 588
+  },
   "sotopia": {
     "scenarios": 90,
     "episodes": 7200

@@ -22,6 +22,7 @@ mandate = dict(type="object", required=["owner_mandate_id", "goals", "preferred_
 act = dict(type="object", required=["i", "speaker", "start", "act", "professional_act", "text", "reply_to", "reply_type"], properties=dict(i=i, speaker=s, start=n, act=nul(s), text=s, reply_to=nul(i), reply_type=enum(None, "support", "objection", "uncertain", "partial_support", "elaboration"),
     professional_act=enum(None, "proposal", "offer", "request_for_proposal", "question", "request_for_opinion", "clarification_request", "acceptance", "partial_acceptance", "rejection", "partial_rejection", "commitment", "command", "understanding_check", "repetition_request", "non_committal")))
 T = {
+ "skill_linking": ("D01", dict(subset=enum("house", "tech", "techwolf"), sentence=s, span=nul(s), link_status=enum("linked", "no_esco_skill", "underspecified"), skill_id=nul(SKID), skill_label=nul(s))),
  "ranking_document": ("D03", dict(document_type=enum("job", "cv"), official_id=s, translation_group=s, text=dict(type="string", minLength=50))),
  "cv_ranking_query": ("D03", dict(official_query_id=s, translation_group=s, relevant_document_ids=nul(arr(s, minItems=1, uniqueItems=True)), candidate_pool=s, unjudged_policy=s)),
  "job_skill_ranking": ("D03", dict(official_query_id=s, query=s, graded_skill_ids=dict(type="object", required=["1", "2"], additionalProperties=arr(SKID)), skill_ids_outside_esco_v1_1_1=arr(SKID), title_in_our_esco_train=b)),

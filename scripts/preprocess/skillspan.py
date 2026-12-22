@@ -25,6 +25,10 @@ def spans(tags, label):
     return out, repaired
 
 
+def prev_split_ids():
+    m = json.loads((PREV / "split_manifests/skillspan_dedup_line_numbers.json").read_text()); return {f"{s}-{i}" for s, v in m.items() for i in v}
+
+
 def main():
     skills = read_jsonl(REFERENCE / "esco_v1.1.1/skills.jsonl.gz")
     lab = defaultdict(set)
@@ -49,6 +53,7 @@ def main():
                 dup[k] = (exact[norm(t)][0], 1.0)
         for k, v in cross_matches(ref, of(low), 0.8, min_tokens=6).items():
             dup.setdefault(k, v)
+    manifest = prev_split_ids()
     rows, posts, stats = [], defaultdict(list), Counter()
     for k, r in data.items():
         a, ra = spans(r["tags_skill"], "skill"); b, rb = spans(r["tags_knowledge"], "knowledge")
@@ -60,13 +65,13 @@ def main():
             out.append(dict(start=s, end=e, label=l, text=t, esco_candidates=c, esco_method="exact_label_match" if c else None,
                             esco_status="rule_derived_unreviewed" if c else "no_candidate"))
         oid = hid("opp", "skillspan", r["split"], r["source"], r["idx"])
-        d = k in dup
+        d = k in dup; keep = k in manifest
         row = dict(record_id=hid("skspan", k), collection="D01", task="skill_span_extraction", language="en", opportunity_id=oid,
             source_subset=r["source"], tokens=r["tokens"], tags_skill=r["tags_skill"], tags_knowledge=r["tags_knowledge"], spans=out,
             duplicate_of=hid("skspan", dup[k][0]) if d else None,
             provenance=provenance("skillspan", k, r["split"], origin="real_human_data", annotation="human_expert_span_annotation",
-                transformations=["bio_to_spans", "esco_exact_label_lookup"], training_eligible=not d,
-                exclusion_reason="cross_split_duplicate" if d else None))
+                transformations=["bio_to_spans", "esco_exact_label_lookup"], training_eligible=keep and not d,
+                exclusion_reason="cross_split_duplicate" if d else None if keep else "removed_by_team_dedup_manifest"))
         rows.append(row); posts[(r["split"], r["source"], r["idx"], oid)].append(row)
         stats[f"flagged_{r['split']}"] += d
     n1 = write_jsonl(cdir("D01") / "skillspan_sentences.jsonl.gz", rows)

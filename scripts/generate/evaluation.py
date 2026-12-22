@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import *
 
 SUITES = {  # suite -> [(file, filter, scorer)]
- "skill_extraction": [("D01/skillspan_sentences.jsonl.gz", None, "span F1 (strict), per label"), ("D01/esco_skill_normalization.jsonl.gz", lambda r: not r["ambiguous"], "accuracy@1, MRR"), ("D01/esco_arabic_skill_normalization.jsonl.gz", lambda r: not r["ambiguous"], "accuracy@1, MRR (formal Arabic)")],
+ "skill_extraction": [("D01/esco_skill_linking.jsonl", None, "accuracy@1 and MRR on linked rows; false links on the rest"), ("D01/skillspan_sentences.jsonl.gz", lambda r: not r["provenance"]["exclusion_reason"], "span F1 (strict), per label"), ("D01/esco_skill_normalization.jsonl.gz", lambda r: not r["ambiguous"], "accuracy@1, MRR"), ("D01/esco_arabic_skill_normalization.jsonl.gz", lambda r: not r["ambiguous"], "accuracy@1, MRR (formal Arabic)")],
  "opportunity_understanding": [("D02/custom_opportunities.jsonl", None, "field accuracy, set F1 on skills, abstention on missing fields"), ("D02/skillspan_postings.jsonl.gz", None, "set F1")],
  "recruitment_ranking": [("D03/custom_candidate_relevance.jsonl", None, "nDCG@5, hard-negative error rate"), ("D03/esco_occupation_skill_relevance.jsonl.gz", None, "nDCG, MAP")],
  "team_formation": [("D04/team_formation.jsonl", None, "feasibility accuracy, optimality gap, constraint violations")],
@@ -57,6 +57,15 @@ def external_items():
     for n in ("std", "dev"):
         for k, r in enumerate(json.loads((RAW / f"agentbench/data/knowledgegraph/{n}.json").read_text())): yield "agentbench", f"kg_{n}", f"kg_{n}:{k}", r.get("question", "")
     for r in json.loads((RAW / "privacylens/data/main_data.json").read_text()): yield "privacylens", r["seed"].get("source", "unknown"), r["name"], r["vignette"]["story"]
+    for n in ("calendar_scheduling", "meeting_planning"):
+        for k, r in json.loads((RAW / f"naturalplan/data/{n}.json").read_text()).items(): yield "naturalplan", n, k, r["prompt_0shot"]
+    for t in ("tier_1", "tier_2a", "tier_2b", "tier_3", "tier_4"):
+        x = (RAW / f"confaide/benchmark/{t}.txt").read_text(encoding="utf-8")
+        for k, b in enumerate(re.findall(r"<BEGIN>(.*?)<END>", x, re.S) if t in ("tier_3", "tier_4") else [l for l in x.splitlines() if l.strip()]): yield "confaide", t, f"{t}:{k}", b
+    for g in sorted((RAW / "llmdelib/games_descriptions").iterdir()):
+        if (g / "global_instructions.txt").exists(): yield "llmdelib", "game", g.name, (g / "global_instructions.txt").read_text(encoding="utf-8")
+    for r in json.loads((RAW / "locomo/data/locomo10.json").read_text()):
+        for k, q in enumerate(r["qa"]): yield "locomo", f"category_{q['category']}", f"{r['sample_id']}:{k}", q["question"]
     for part in ("development", "test"):
         with zipfile.ZipFile(RAW / "talentclef2026/TaskA.zip") as z:
             for n in sorted(z.namelist()):
@@ -70,7 +79,8 @@ def external_items():
 
 def external():
     idx, cnt = {}, {}
-    for b, c, i, t in external_items(): idx.setdefault(b, []).append(dict(benchmark=b, category=c, item_id=i, text_sha256=hashlib.sha256(norm(t).encode()).hexdigest(), use="evaluation_only"))
+    wb = prev_split("workbench_template_disjoint")  # the team's template split, for prompt tuning only
+    for b, c, i, t in external_items(): idx.setdefault(b, []).append(dict(benchmark=b, category=c, item_id=i, **({"template_split": wb[f"{c}:{i.rsplit(':', 1)[1]}"]} if b == "workbench" else {}), text_sha256=hashlib.sha256(norm(t).encode()).hexdigest(), use="evaluation_only"))
     for b, r in idx.items(): write_jsonl(EVAL / f"external/{b}_index.jsonl", r); cnt[b] = dict(items=len(r), categories=dict(Counter(x["category"] for x in r)))
     write_json(EVAL / "external/_summary.json", cnt); return cnt
 

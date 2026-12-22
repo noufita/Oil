@@ -1,0 +1,73 @@
+{
+ "jobinterview": {
+  "usable": 2540,
+  "kept": {
+   "train": 973,
+   "test": 154,
+   "dev": 75
+  },
+  "dropped_cross_cut": 1338,
+  "worker_overlap": {
+   "train-test": 0,
+   "train-dev": 0,
+   "test-dev": 0
+  },
+  "status_by_split": {
+   "train": {
+    "completed": 922,
+    "terminated": 51
+   },
+   "test": {
+    "completed": 153,
+    "terminated": 1
+   },
+   "dev": {
+    "terminated": 1,
+    "completed": 74
+   }
+  }
+ },
+ "casino": {
+  "kept": {
+   "test": 165,
+   "dev": 128,
+   "train": 737
+  },
+  "priority_pairs": {
+   "test": 4,
+   "dev": 3,
+   "train": 14
+  },
+  "overlap": 0
+ },
+ "skillspan": {
+  "before": {
+   "test": 3569,
+   "dev": 3174,
+   "train": 4800
+  },
+  "after": {
+   "test": 2612,
+   "dev": 2398,
+   "train": 3635
+  },
+  "overlap": {
+   "test-dev": 0,
+   "test-train": 0,
+   "dev-train": 0
+  },
+  "train_overlap_with_esco_linking_test": 0
+ },
+ "workbench": {
+  "tasks": {
+   "dev": 140,
+   "train": 200,
+   "test": 350
+  },
+  "templates": {
+   "test": 35,
+   "dev": 14,
+   "train": 20
+  }
+ }
+}

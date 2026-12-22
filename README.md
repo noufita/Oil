@@ -8,6 +8,7 @@ Start with [`datasets/DATASET_READINESS_REPORT.md`](datasets/DATASET_READINESS_R
 |---|---|
 | What the data is | [`datasets/DATASET_CARD.md`](datasets/DATASET_CARD.md) |
 | Your next task | [`datasets/TEAM_TASK_ALLOCATION.md`](datasets/TEAM_TASK_ALLOCATION.md) |
+| The earlier inspection work | [`datasets/previous_work/README.md`](datasets/previous_work/README.md) |
 | Load data for training | [`datasets/TRAINING_DATA_EXPORT_GUIDE.md`](datasets/TRAINING_DATA_EXPORT_GUIDE.md) |
 | Label data | [`datasets/HUMAN_ANNOTATION_GUIDE.md`](datasets/HUMAN_ANNOTATION_GUIDE.md) |
 | Licences | [`datasets/DATASET_LICENSES.md`](datasets/DATASET_LICENSES.md) |

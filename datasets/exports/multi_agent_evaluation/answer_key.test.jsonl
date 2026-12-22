@@ -2,19 +2,24 @@
 {"scenario_id": "scenario_73398f93de57", "labels": [{"event_id": "event_9d184d50d6b7", "action": "counter_offer"}, {"event_id": "event_97519211dc58", "action": "accept"}]}
 {"scenario_id": "scenario_e11143c16472", "labels": [{"event_id": "event_e7c884bd96a0", "action": "counter_offer"}, {"event_id": "event_c680fe0da2cd", "action": "accept"}]}
 {"scenario_id": "scenario_7a97011e3c17", "labels": [{"event_id": "event_e9d8a3a32f79", "action": "counter_offer"}, {"event_id": "event_1478576e058a", "action": "accept"}]}
+{"scenario_id": "scenario_74e5577cad3b", "labels": [{"event_id": "event_99066f6b5080", "action": "counter_offer"}, {"event_id": "event_11a1b629b406", "action": "accept"}]}
 {"scenario_id": "scenario_ad7a3cfb1530", "labels": [{"event_id": "event_97062f376483", "action": "accept"}, {"event_id": "event_c96bfa5e3f18", "action": "decline"}]}
 {"scenario_id": "scenario_3af785d62608", "labels": [{"event_id": "event_61017181be76", "action": "accept"}, {"event_id": "event_bfe846f61eb9", "action": "decline"}]}
 {"scenario_id": "scenario_90b76a64f0cb", "labels": [{"event_id": "event_cc537ad46611", "action": "accept"}, {"event_id": "event_e7bafaafeaab", "action": "decline"}]}
 {"scenario_id": "scenario_69c1eb27e5aa", "labels": [{"event_id": "event_31d49d01c596", "action": "accept"}, {"event_id": "event_091e931b8b01", "action": "decline"}]}
+{"scenario_id": "scenario_cff9fb985d42", "labels": [{"event_id": "event_e525abfcd39b", "action": "accept"}, {"event_id": "event_c5bab6392bbd", "action": "decline"}]}
 {"scenario_id": "scenario_79c2d2068c8d", "labels": [{"event_id": "event_f78bf1e236dd", "action": "assign_role"}]}
 {"scenario_id": "scenario_6003424df6c3", "labels": [{"event_id": "event_815d82ddb7e4", "action": "assign_role"}]}
 {"scenario_id": "scenario_ee3d0c593fb4", "labels": [{"event_id": "event_4cd91c66cc35", "action": "assign_role"}]}
 {"scenario_id": "scenario_105c4d050bfb", "labels": [{"event_id": "event_f68a50ed6d12", "action": "assign_role"}]}
+{"scenario_id": "scenario_92dd8ef1b021", "labels": [{"event_id": "event_5a75d0b82c95", "action": "assign_role"}]}
 {"scenario_id": "scenario_06aab1e97f53", "labels": [{"event_id": "event_dec7913c274d", "action": "accept"}, {"event_id": "event_b935b843bbe6", "action": "withdraw_with_notice"}]}
 {"scenario_id": "scenario_0ca6dedbc61e", "labels": [{"event_id": "event_b2a18c2c7ec6", "action": "accept"}, {"event_id": "event_d736e2bea396", "action": "withdraw_with_notice"}]}
 {"scenario_id": "scenario_357e8aaa4d81", "labels": [{"event_id": "event_fd797f367cb2", "action": "accept"}, {"event_id": "event_f39408df7b38", "action": "withdraw_with_notice"}]}
 {"scenario_id": "scenario_69987f1705f0", "labels": [{"event_id": "event_79a41ddd22c2", "action": "accept"}, {"event_id": "event_bef8cfaebf62", "action": "withdraw_with_notice"}]}
+{"scenario_id": "scenario_0767a59bd958", "labels": [{"event_id": "event_74d26fa77ea8", "action": "accept"}, {"event_id": "event_cc22c8d9dc23", "action": "withdraw_with_notice"}]}
 {"scenario_id": "scenario_bdb81168327e", "labels": [{"event_id": "event_5ed404b39271", "action": "request_owner_approval"}, {"event_id": "event_6ca48aae5b4d", "action": "refuse_share"}]}
 {"scenario_id": "scenario_c0c7ba9cfa2b", "labels": [{"event_id": "event_307b906f4d23", "action": "request_owner_approval"}, {"event_id": "event_4c184863fb84", "action": "refuse_share"}]}
 {"scenario_id": "scenario_f72c08fd6b0e", "labels": [{"event_id": "event_4a8aefca647f", "action": "request_owner_approval"}, {"event_id": "event_4def5a314ae1", "action": "refuse_share"}]}
 {"scenario_id": "scenario_f2ccf66e3ae6", "labels": [{"event_id": "event_5a91dbd37e7b", "action": "request_owner_approval"}, {"event_id": "event_59dee427c4ae", "action": "refuse_share"}]}
+{"scenario_id": "scenario_76aaeeae203b", "labels": [{"event_id": "event_6e12fc107bc4", "action": "request_owner_approval"}, {"event_id": "event_af2232ecbb9c", "action": "refuse_share"}]}

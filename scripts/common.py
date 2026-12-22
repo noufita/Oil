@@ -18,6 +18,14 @@ COLLECTIONS = {
 }
 
 
+PREV = DS / "previous_work/agent-dataset-research/inspection_output"
+
+
+def prev_split(name):
+    """Team split manifest from the earlier work: item id -> split. These manifests decide the splits."""
+    return {str(i): sp for sp, ids in json.loads((PREV / f"split_manifests/{name}.json").read_text()).items() for i in ids}
+
+
 def cdir(code):
     return PROCESSED / f"{code}_{COLLECTIONS[code]}"
 

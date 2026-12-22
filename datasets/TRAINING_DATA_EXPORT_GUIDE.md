@@ -15,6 +15,7 @@ The loader refuses test data, restricted data and benchmarks. Synthetic rows sta
 | Task | Files | Row format | Metric |
 |---|---|---|---|
 | Skill extraction | `skillspan_bio`, `custom_cv_offsets` | tokens + two BIO layers; text + character offsets | strict span F1 |
+| Skill linking | `esco_skill_linking` (dev only) | sentence, span, ESCO ID or none | accuracy@1, false links |
 | Skill normalisation | `esco_normalization`, `esco_normalization_arabic` | mention to ESCO ID | accuracy@1, MRR |
 | Opportunity extraction | `custom_structured`, `skillspan_posting_skills` | text to JSON | field accuracy, set F1 |
 | Recruitment ranking | `custom.*` (queries, corpus, qrels, pairs), `esco_occupation_skill`, `talentclef2025_job_titles`; dev only: `talentclef2026_*` | TREC qrels, pairs | nDCG, MAP |
@@ -26,7 +27,7 @@ The loader refuses test data, restricted data and benchmarks. Synthetic rows sta
 
 ## Things that will bite you
 
-- **Negotiation labels are observed, not optimal.** 79% of training labels are `message`, and `walk_away` has 24 examples. Use macro F1 and class weights. The JobInterview `accept` act is derived from the accepted flag on the offer.
+- **Negotiation labels are observed, not optimal.** 80% of training labels are `message`, and `walk_away` has 16 examples. Use macro F1 and class weights. The JobInterview `accept` act is derived from the accepted flag on the offer.
 - **Dialogue acts:** AMI and ICSI use different label sets. Train one head per corpus, or use `professional_act`, our rule-made mapping of both. For ICSI, also report scores without rows where `speaker_in_train` is true. Rebuild context by sorting on `conversation_id` and `i`.
 - **TalentCLEF is for model selection, not training.** Do not tune on it repeatedly and then report it as a final result.
 - **Keep the two skill-span sources apart.** SkillSpan marks spans in real sentences. Custom CVs contain exact ESCO labels, which is much easier.

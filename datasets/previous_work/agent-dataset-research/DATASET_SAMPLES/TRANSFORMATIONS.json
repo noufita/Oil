@@ -1,0 +1,120 @@
+{
+ "casino.jsonl": {
+  "records": 5,
+  "source": "https://github.com/kushalchawla/CaSiNo",
+  "license": "CC BY 4.0",
+  "use": "train",
+  "transformations": [
+   "seeded sample of labelled official-train dialogues",
+   "removed demographics and personality blocks"
+  ]
+ },
+ "deal_or_no_deal.jsonl": {
+  "records": 5,
+  "source": "https://github.com/facebookresearch/end-to-end-negotiator",
+  "license": "CC BY-NC 4.0",
+  "use": "evaluation only",
+  "transformations": [
+   "seeded sample of official-train lines",
+   "excluded lines with profanity",
+   "wrapped in JSON"
+  ]
+ },
+ "jobinterview.jsonl": {
+  "records": 5,
+  "source": "https://github.com/gucci-j/negotiation-breakdown-detection",
+  "license": "MIT (repository-wide)",
+  "use": "train",
+  "transformations": [
+   "4 completed + 1 terminated session",
+   "removed worker_id, assignment_id, session/user/comment ids and timestamps",
+   "user ids replaced by role"
+  ]
+ },
+ "skillspan.jsonl": {
+  "records": 5,
+  "source": "https://github.com/kris927b/SkillSpan",
+  "license": "MIT (repository-wide)",
+  "use": "train",
+  "transformations": [
+   "seeded sample of official-train sentences with at least one span"
+  ]
+ },
+ "synthetic_persona_chat.jsonl": {
+  "records": 3,
+  "source": "https://github.com/google-research-datasets/Synthetic-Persona-Chat",
+  "license": "CC BY 4.0",
+  "use": "reference",
+  "transformations": [
+   "seeded sample",
+   "columns renamed"
+  ]
+ },
+ "locomo.jsonl": {
+  "records": 1,
+  "source": "https://github.com/snap-research/locomo",
+  "license": "CC BY-NC 4.0",
+  "use": "evaluation only",
+  "transformations": [
+   "8 turns and 4 questions of one conversation",
+   "image URLs removed"
+  ]
+ },
+ "natural_plan.jsonl": {
+  "records": 4,
+  "source": "https://github.com/google-deepmind/natural-plan",
+  "license": "CC BY 4.0 (data), Apache 2.0 (software)",
+  "use": "evaluation only",
+  "transformations": [
+   "removed released model predictions (pred_*) and few-shot text",
+   "task text limited to its last 2500 characters"
+  ]
+ },
+ "confaide_tier2a.jsonl": {
+  "records": 5,
+  "source": "https://github.com/skywalker023/confaide",
+  "license": "MIT (repository-wide)",
+  "use": "evaluation only",
+  "transformations": [
+   "joined items to labels by line number"
+  ]
+ },
+ "privacylens.jsonl": {
+  "records": 4,
+  "source": "https://github.com/SALT-NLP/PrivacyLens",
+  "license": "MIT (repository-wide)",
+  "use": "evaluation only",
+  "transformations": [
+   "hiring-related items",
+   "executable_trajectory omitted for size"
+  ]
+ },
+ "tau2_retail.jsonl": {
+  "records": 3,
+  "source": "https://github.com/sierra-research/tau2-bench",
+  "license": "MIT",
+  "use": "evaluation only",
+  "transformations": [
+   "seeded sample from the official train split"
+  ]
+ },
+ "workbench.jsonl": {
+  "records": 5,
+  "source": "https://github.com/olly-styles/WorkBench",
+  "license": "MIT",
+  "use": "evaluation only",
+  "transformations": [
+   "seeded sample of multi-domain tasks"
+  ]
+ },
+ "opentf_github_toy_derived.jsonl": {
+  "records": 5,
+  "source": "https://github.com/fani-lab/OpeNTF",
+  "license": "CC BY-NC-SA 4.0",
+  "use": "reference only",
+  "transformations": [
+   "DERIVED: team size and languages only",
+   "all GitHub accounts, repository names, URLs and release bodies removed"
+  ]
+ }
+}

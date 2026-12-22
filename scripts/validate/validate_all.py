@@ -146,6 +146,21 @@ def g_privacy():
     rec("privacy_skillspan_residual_patterns", not ss, dict(ss, note="SkillSpan was de-identified upstream. Matches need a human look."), None if not ss else "REPORT")
 
 
+def g_previous():
+    old = {l.split(None, 1)[1].strip()[2:]: l.split()[0] for l in (PREV / "raw_sha256.txt").read_text().splitlines()}; new = json.loads((MANIFESTS / "raw_checksums.json").read_text()); same = diff = 0
+    for p, h in old.items():
+        a, _, b = p.partition("/"); k = f"{dict(dond='dealornodeal', gorilla='bfcl').get(a, a)}/{b}"
+        if k in new: same += new[k]["sha256"] == h; diff += new[k]["sha256"] != h
+    rec("raw_files_equal_earlier_checksums", same > 0 and not diff, dict(shared_files=same, different=diff, earlier_files_not_fetched_here=len(old) - same - diff))
+    bad = Counter(); J, C = prev_split("jobinterview_worker_disjoint"), prev_split("casino_priority_pair_disjoint"); K = {f"{s}-{i}" for s, v in json.loads((PREV / "split_manifests/skillspan_dedup_line_numbers.json").read_text()).items() for i in v}
+    for r in L("D06", "jobinterview.jsonl.gz"): bad["jobinterview"] += J.get(r["provenance"]["original_id"], "excluded") != r["provenance"]["split"]
+    pp = defaultdict(set)
+    for r in L("D06", "casino.jsonl.gz"): bad["casino"] += C[r["provenance"]["original_id"]] != r["provenance"]["split"]; pp[r["priority_pair"]].add(r["provenance"]["split"])
+    for r in L("D01", "skillspan_sentences.jsonl.gz"): bad["skillspan"] += not r["provenance"]["exclusion_reason"] and r["provenance"]["original_id"] not in K
+    bad["casino_pairs_in_two_splits"] = sum(len(v) > 1 for v in pp.values()); rec("team_split_manifests_followed", not +bad, dict(violations=dict(+bad), jobinterview=dict(Counter(J.values())), casino=dict(Counter(C.values())), priority_pairs=len(pp)))
+    T = {norm(r["sentence"]) for r in L("D01", "esco_skill_linking.jsonl")}; x = sum(r["provenance"]["training_eligible"] and norm(" ".join(r["tokens"])) in T for r in L("D01", "skillspan_sentences.jsonl.gz")); rec("skill_linking_sentences_absent_from_training", not x, dict(violations=x))
+
+
 def g_external():
     D = L("D03", "talentclef2026_taskA_documents.jsonl.gz"); Q = L("D03", "talentclef2026_taskA_queries.jsonl"); ids = {(r["language"], r["provenance"]["split"], r["official_id"]) for r in D if r["document_type"] == "cv"}
     bad = [q["record_id"] for q in Q for d in q["relevant_document_ids"] or () if (q["language"], q["provenance"]["split"], d) not in ids]; once = Counter(d for q in Q if q["language"] == "en" for d in q["relevant_document_ids"] or ())
@@ -286,7 +301,7 @@ def g_quality():
 
 
 def main():
-    with ProcessPoolExecutor(4) as ex: out = [x for r in ex.map(mirror, [g_provenance, g_ids, g_groups, g_dup1, g_dup2, g_external, g_privacy, g_utility, g_teams, g_labels, g_bench, g_gate, g_quality]) for x in r]
+    with ProcessPoolExecutor(4) as ex: out = [x for r in ex.map(mirror, [g_provenance, g_ids, g_groups, g_dup1, g_dup2, g_previous, g_external, g_privacy, g_utility, g_teams, g_labels, g_bench, g_gate, g_quality]) for x in r]
     g_schema(); out = RES + out
     write_json(REPORTS / "validation_results.json", dict(version=VERSION, summary=dict(Counter(r["status"] for r in out)), checks=out))
     for r in out: print(f"{r['status']:8}{r['check']}" + ("" if r["status"] == "PASS" else "  " + json.dumps(r["detail"], ensure_ascii=False)[:600]))

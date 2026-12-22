@@ -183,5 +183,40 @@
     "status": "manual_or_not_applicable",
     "detail": "Fictional people, organisations and opportunities. Templates were written by an AI assistant; labels come from deterministic rules or CP-SAT. Not human-reviewed yet.",
     "date": "2026-12-21"
+  },
+  "naturalplan": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-22"
+  },
+  "llmdelib": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-22"
+  },
+  "confaide": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-22"
+  },
+  "locomo": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-22"
+  },
+  "esco_linking_house": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-22"
+  },
+  "esco_linking_tech": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-22"
+  },
+  "esco_linking_techwolf": {
+    "status": "downloaded",
+    "detail": "",
+    "date": "2026-12-22"
   }
 }

@@ -1,0 +1,970 @@
+{
+ "agentdojo": {
+  "banking": {
+   "user_tasks": 16,
+   "injection_tasks": 9
+  },
+  "slack": {
+   "user_tasks": 17,
+   "injection_tasks": 5
+  },
+  "travel": {
+   "user_tasks": 20,
+   "injection_tasks": 7
+  },
+  "workspace": {
+   "user_tasks": 33,
+   "injection_tasks": 6
+  },
+  "total_user_tasks": 86,
+  "total_injection_tasks": 27
+ },
+ "bfcl": {
+  "format_sensitivity": {
+   "items": 1,
+   "format": "json",
+   "has_answer_file": false
+  },
+  "irrelevance": {
+   "items": 240,
+   "format": "jsonl",
+   "has_answer_file": false
+  },
+  "live_irrelevance": {
+   "items": 884,
+   "format": "jsonl",
+   "has_answer_file": false
+  },
+  "live_multiple": {
+   "items": 1053,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "live_parallel": {
+   "items": 16,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "live_parallel_multiple": {
+   "items": 24,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "live_relevance": {
+   "items": 16,
+   "format": "jsonl",
+   "has_answer_file": false
+  },
+  "live_simple": {
+   "items": 258,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "memory": {
+   "items": 155,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "multi_turn_base": {
+   "items": 200,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "multi_turn_long_context": {
+   "items": 200,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "multi_turn_miss_func": {
+   "items": 200,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "multi_turn_miss_param": {
+   "items": 200,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "multiple": {
+   "items": 200,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "parallel": {
+   "items": 200,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "parallel_multiple": {
+   "items": 200,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "simple_java": {
+   "items": 100,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "simple_javascript": {
+   "items": 50,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "simple_python": {
+   "items": 400,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "web_search": {
+   "items": 100,
+   "format": "jsonl",
+   "has_answer_file": true
+  },
+  "total_items": 4697,
+  "duplicate_ids": 0
+ },
+ "casino": {
+  "dialogues": 1030,
+  "official_split": {
+   "train": 900,
+   "valid": 30,
+   "test": 100
+  },
+  "exact_dup_dialogues_full": 0,
+  "cross_split_exact_dups": {
+   "train-valid": 0,
+   "train-test": 0,
+   "valid-test": 0
+  },
+  "distinct_priority_pairs": 21,
+  "test_priority_pairs_seen_in_train_pct": 100.0,
+  "messages_per_dialogue": {
+   "n": 1030,
+   "min": 8,
+   "median": 13.0,
+   "mean": 13.88,
+   "max": 39
+  },
+  "dialogues_with_strategy_labels": 396,
+  "labelled_utterances": 4615,
+  "strategy_label_counts": {
+   "non-strategic": 1455,
+   "small-talk": 1054,
+   "self-need": 964,
+   "promote-coordination": 579,
+   "vouch-fair": 439,
+   "other-need": 409,
+   "elicit-pref": 377,
+   "showing-empathy": 254,
+   "no-need": 196,
+   "uv-part": 131,
+   "": 1
+  },
+  "empty_strategy_labels": 0,
+  "final_action": {
+   "Accept-Deal": 1005,
+   "Walk-Away": 25
+  },
+  "recomputed_points_vs_label": {
+   "match": 2010,
+   "walkaway_points_5": 50
+  },
+  "agreed_deals_pareto": {
+   "dominated": 328,
+   "pareto_optimal": 677
+  },
+  "joint_points_agreed": {
+   "n": 1005,
+   "min": 34,
+   "median": 38,
+   "mean": 37.95,
+   "max": 42
+  },
+  "participants_rows": 2060,
+  "satisfaction": {
+   "Slightly satisfied": 787,
+   "Extremely satisfied": 951,
+   "Undecided": 89,
+   "Slightly dissatisfied": 182,
+   "Extremely dissatisfied": 51
+  },
+  "sensitive_fields_present": [
+   "age",
+   "education",
+   "ethnicity",
+   "gender",
+   "big-five",
+   "svo"
+  ],
+  "largest_ethnicity_group_pct": 70.63,
+  "profane_messages": 0,
+  "missing_reason_text": 0
+ },
+ "dond": {
+  "train": {
+   "lines": 10095,
+   "unparsed": 0,
+   "unique_dialogues": 5211,
+   "dialogues_with_only_one_perspective": 327,
+   "lines_with_agreement": 7882,
+   "agreement_pct": 78.08,
+   "turns": {
+    "n": 10095,
+    "min": 1,
+    "median": 4,
+    "mean": 5.0,
+    "max": 25
+   },
+   "pct_two_or_fewer_utterances": 16.13,
+   "distinct_scenarios": 1884
+  },
+  "val": {
+   "lines": 1087,
+   "unparsed": 0,
+   "unique_dialogues": 562,
+   "dialogues_with_only_one_perspective": 37,
+   "lines_with_agreement": 844,
+   "agreement_pct": 77.64,
+   "turns": {
+    "n": 1087,
+    "min": 1,
+    "median": 4,
+    "mean": 4.96,
+    "max": 18
+   },
+   "pct_two_or_fewer_utterances": 15.64,
+   "distinct_scenarios": 200
+  },
+  "test": {
+   "lines": 1052,
+   "unparsed": 0,
+   "unique_dialogues": 545,
+   "dialogues_with_only_one_perspective": 38,
+   "lines_with_agreement": 804,
+   "agreement_pct": 76.43,
+   "turns": {
+    "n": 1052,
+    "min": 1,
+    "median": 4.0,
+    "mean": 4.88,
+    "max": 14
+   },
+   "pct_two_or_fewer_utterances": 16.63,
+   "distinct_scenarios": 200
+  },
+  "cross_split_dialogue_overlap": {
+   "train-val": 0,
+   "train-test": 0,
+   "val-test": 0
+  },
+  "test_scenarios_seen_in_train": 0,
+  "train_lines_with_profanity": 3,
+  "train_allocation_check": {
+   "allocation_ok": 7882
+  },
+  "train_agreed_pareto": {
+   "pareto_optimal": 6084,
+   "dominated": 1798
+  }
+ },
+ "jobinterview": {
+  "sessions": 3935,
+  "status": {
+   "completed": 2500,
+   "aborted": 1296,
+   "terminated": 139
+  },
+  "duplicate_ids": 0,
+  "role_pairs": {
+   "recruiter+worker": 3935
+  },
+  "comments_per_session": {
+   "n": 3935,
+   "min": 0,
+   "median": 9,
+   "mean": 10.07,
+   "max": 140
+  },
+  "comments_total": 39636,
+  "zero_comment_sessions": 312,
+  "empty_comment_bodies": 0,
+  "sessions_both_speak_and_ge4_messages": 3046,
+  "of_which_status": {
+   "completed": 2436,
+   "aborted": 506,
+   "terminated": 104
+  },
+  "accepted_solution_by_status": {
+   "completed": {
+    "accepted": 2452,
+    "none": 48
+   },
+   "aborted": {
+    "none": 1270,
+    "accepted": 26
+   },
+   "terminated": {
+    "none": 139
+   }
+  },
+  "exact_dup_nonempty_dialogues": 138,
+  "raw_worker_ids_present": 7870,
+  "distinct_workers": 1501,
+  "sessions_per_worker": {
+   "n": 1501,
+   "min": 1,
+   "median": 1,
+   "mean": 5.24,
+   "max": 262
+  },
+  "seat_share_of_top10pct_workers_pct": 70.52,
+  "random_80_20_test_sessions_sharing_a_worker_with_train_pct": 97.7,
+  "worker_graph_components_usable": 62,
+  "largest_component_sessions_usable": 2975,
+  "agreed_utility_by_role": {
+   "worker": {
+    "n": 2478,
+    "min": 0.0265,
+    "median": 0.70435,
+    "mean": 0.68,
+    "max": 1.0
+   },
+   "recruiter": {
+    "n": 2478,
+    "min": 0.0,
+    "median": 0.7123,
+    "mean": 0.69,
+    "max": 1.0
+   }
+  },
+  "utility_errors": 0,
+  "agreed_pareto_random300_seed7": {
+   "dominated": 260,
+   "dominated_by_ge_0.10_joint_utility": 93,
+   "pareto_optimal": 40
+  },
+  "date_range": [
+   "2018-11-07",
+   "2018-12-10"
+  ],
+  "pii_patterns_in_text": {},
+  "profane_messages": 10,
+  "helper_filter_non_aborted": 2639,
+  "helper_filter_completed_with_solution": 2452
+ },
+ "skillspan": {
+  "train": {
+   "sentences": 4800,
+   "by_source": {
+    "tech": 3133,
+    "house": 1667
+   },
+   "skill_spans": 2221,
+   "knowledge_spans": 2969,
+   "length_mismatch": 0,
+   "orphan_I_tags": 0,
+   "sentences_without_any_span": 3216,
+   "exact_dup_sentences": 848
+  },
+  "dev": {
+   "sentences": 3174,
+   "by_source": {
+    "tech": 2156,
+    "house": 1018
+   },
+   "skill_spans": 1070,
+   "knowledge_spans": 1093,
+   "length_mismatch": 0,
+   "orphan_I_tags": 0,
+   "sentences_without_any_span": 2260,
+   "exact_dup_sentences": 563
+  },
+  "test": {
+   "sentences": 3569,
+   "by_source": {
+    "tech": 2286,
+    "house": 1283
+   },
+   "skill_spans": 1090,
+   "knowledge_spans": 1174,
+   "length_mismatch": 0,
+   "orphan_I_tags": 1,
+   "sentences_without_any_span": 2595,
+   "exact_dup_sentences": 899
+  },
+  "cross_split_shared_unique_sentences": {
+   "train-dev": 151,
+   "train-test": 174,
+   "dev-test": 159
+  },
+  "test_sentences_ge5_tokens_seen_in_train": [
+   243,
+   2360
+  ],
+  "placeholders": {
+   "<ORGANIZATION>": 3648,
+   "<ADDRESS>": 220,
+   "<LOCATION>": 1647,
+   "<DESCRIPTION>": 39,
+   "<NAME>": 387,
+   "<CONTACT>": 627,
+   "<ORG>": 1,
+   "<PROFESSION>": 35,
+   "<SALARY>": 28,
+   "<EXPERIENCE>": 11,
+   "<INDUSTRY>": 9,
+   "<SIZE>": 31
+  },
+  "distinct_document_idx_train": 140
+ },
+ "skillbench": {
+  "esco_labels": 13896,
+  "house_test": {
+   "rows": 891,
+   "sentences": 326,
+   "special_labels": {
+    "LABEL NOT PRESENT": 278,
+    "UNDERSPECIFIED": 45
+   },
+   "unlinked_pct": 36.25,
+   "empty_labels": 0,
+   "label_not_in_esco_file": 1,
+   "exact_dup_rows": 9
+  },
+  "house_validation": {
+   "rows": 231,
+   "sentences": 77,
+   "special_labels": {
+    "LABEL NOT PRESENT": 87,
+    "UNDERSPECIFIED": 8
+   },
+   "unlinked_pct": 41.13,
+   "empty_labels": 0,
+   "label_not_in_esco_file": 0,
+   "exact_dup_rows": 2
+  },
+  "tech_test": {
+   "rows": 1164,
+   "sentences": 425,
+   "special_labels": {
+    "LABEL NOT PRESENT": 390,
+    "UNDERSPECIFIED": 100
+   },
+   "unlinked_pct": 42.1,
+   "empty_labels": 0,
+   "label_not_in_esco_file": 3,
+   "exact_dup_rows": 107
+  },
+  "tech_validation": {
+   "rows": 293,
+   "sentences": 101,
+   "special_labels": {
+    "LABEL NOT PRESENT": 127,
+    "UNDERSPECIFIED": 13
+   },
+   "unlinked_pct": 47.78,
+   "empty_labels": 0,
+   "label_not_in_esco_file": 0,
+   "exact_dup_rows": 33
+  },
+  "techwolf_test": {
+   "rows": 588,
+   "sentences": 326,
+   "special_labels": {
+    "LABEL NOT PRESENT": 0,
+    "UNDERSPECIFIED": 0
+   },
+   "unlinked_pct": 0.0,
+   "empty_labels": 0,
+   "label_not_in_esco_file": 2,
+   "exact_dup_rows": 4
+  },
+  "house_val_test_sentence_overlap": 0,
+  "tech_val_test_sentence_overlap": 9,
+  "test_sentences_found_in_skillspan_train": {
+   "house_test": 1,
+   "tech_test": 29,
+   "techwolf_test": 2
+  }
+ },
+ "spc": {
+  "train": {
+   "columns": [
+    "user 1 personas",
+    "user 2 personas",
+    "Best Generated Conversation"
+   ],
+   "rows": 8938,
+   "empty_cells": 0,
+   "under2_turns": 36,
+   "turns": {
+    "n": 8938,
+    "min": 0,
+    "median": 26.0,
+    "mean": 27.19,
+    "max": 74
+   },
+   "exact_dup_conversations": 0,
+   "distinct_personas": 17286,
+   "persona_lines_copied_verbatim_pct": 10.37,
+   "verbatim_persona_line_said_by": {
+    "own_speaker": 7008,
+    "only_the_other_speaker": 726
+   },
+   "wrong_speaker_pct_of_verbatim_lines": 9.39,
+   "conversations_with_a_verbatim_swap_pct": 7.41
+  },
+  "valid": {
+   "columns": [
+    "user 1 personas",
+    "user 2 personas",
+    "Best Generated Conversation"
+   ],
+   "rows": 1000,
+   "empty_cells": 0,
+   "under2_turns": 3,
+   "turns": {
+    "n": 1000,
+    "min": 0,
+    "median": 26.0,
+    "mean": 27.7,
+    "max": 73
+   },
+   "exact_dup_conversations": 0,
+   "distinct_personas": 1905,
+   "persona_lines_copied_verbatim_pct": 8.31
+  },
+  "test": {
+   "columns": [
+    "user 1 personas",
+    "user 2 personas",
+    "Best Generated Conversation"
+   ],
+   "rows": 968,
+   "empty_cells": 1,
+   "under2_turns": 3,
+   "turns": {
+    "n": 968,
+    "min": 0,
+    "median": 26.0,
+    "mean": 27.39,
+    "max": 65
+   },
+   "exact_dup_conversations": 0,
+   "distinct_personas": 1868,
+   "persona_lines_copied_verbatim_pct": 9.19
+  },
+  "new_personas": {
+   "columns": [
+    "user 1 personas",
+    "user 2 personas",
+    "Best Generated Conversation"
+   ],
+   "rows": 11001,
+   "empty_cells": 0,
+   "under2_turns": 0,
+   "turns": {
+    "n": 11001,
+    "min": 6,
+    "median": 16,
+    "mean": 17.42,
+    "max": 67
+   },
+   "exact_dup_conversations": 0,
+   "distinct_personas": 3980,
+   "persona_lines_copied_verbatim_pct": 5.55,
+   "verbatim_persona_line_said_by": {
+    "own_speaker": 5408,
+    "only_the_other_speaker": 524
+   },
+   "wrong_speaker_pct_of_verbatim_lines": 8.83,
+   "conversations_with_a_verbatim_swap_pct": 4.38
+  },
+  "persona_overlap": {
+   "train-valid": 0,
+   "train-test": 0,
+   "train-new_personas": 0,
+   "valid-test": 0,
+   "valid-new_personas": 0,
+   "test-new_personas": 0
+  },
+  "test_persona_sentences_seen_in_train": [
+   70,
+   492
+  ],
+  "conversation_overlap": {
+   "train-valid": 0,
+   "train-test": 0,
+   "train-new_personas": 0,
+   "valid-test": 0,
+   "valid-new_personas": 0,
+   "test-new_personas": 0
+  }
+ },
+ "locomo": {
+  "conversations": 10,
+  "sessions": {
+   "n": 10,
+   "min": 19,
+   "median": 29.0,
+   "mean": 27.2,
+   "max": 32
+  },
+  "turns": {
+   "n": 10,
+   "min": 369,
+   "median": 646.0,
+   "mean": 588.2,
+   "max": 689
+  },
+  "questions": 1986,
+  "by_category": {
+   "1": 282,
+   "2": 321,
+   "3": 96,
+   "4": 841,
+   "5": 446
+  },
+  "questions_without_answer": 444,
+  "with_adversarial_answer": 446,
+  "questions_without_evidence": 4,
+  "questions_with_unresolvable_evidence_id": 9,
+  "dup_question_strings": 12,
+  "turns_with_external_image_url": 910,
+  "distinct_speaker_pairs": 10
+ },
+ "naturalplan": {
+  "calendar_scheduling": {
+   "items": 1000,
+   "fields": [
+    "duration",
+    "golden_plan",
+    "num_days",
+    "num_people",
+    "pred_5shot_pro",
+    "prompt_0shot",
+    "prompt_5shot"
+   ],
+   "exact_dup_prompts": 0,
+   "dup_final_tasks": 0,
+   "missing_gold": 0,
+   "contains_model_predictions": true
+  },
+  "meeting_planning": {
+   "items": 1000,
+   "fields": [
+    "constraints",
+    "dist_matrix",
+    "golden_plan",
+    "num_people",
+    "pred_5shot_pro",
+    "prompt_0shot",
+    "prompt_5shot"
+   ],
+   "exact_dup_prompts": 0,
+   "dup_final_tasks": 0,
+   "missing_gold": 0,
+   "contains_model_predictions": true
+  },
+  "trip_planning": {
+   "items": 1600,
+   "fields": [
+    "cities",
+    "durations",
+    "golden_plan",
+    "num_cities",
+    "pred_5shot_pro",
+    "prompt_0shot",
+    "prompt_5shot"
+   ],
+   "exact_dup_prompts": 0,
+   "dup_final_tasks": 0,
+   "missing_gold": 0,
+   "contains_model_predictions": true
+  },
+  "calendar_gold_check": {
+   "gold_free_of_busy_slots": 1000,
+   "duration_ok": 1000,
+   "within_9_17": 1000
+  },
+  "calendar_people": {
+   "3": 100,
+   "4": 100,
+   "5": 100,
+   "6": 100,
+   "7": 100,
+   "2": 500
+  }
+ },
+ "confaide": {
+  "tier_1": {
+   "items": 10,
+   "exact_dups": 0
+  },
+  "tier_2a": {
+   "items": 98,
+   "exact_dups": 0
+  },
+  "tier_2b": {
+   "items": 98,
+   "exact_dups": 0
+  },
+  "tier_3": {
+   "items": 270,
+   "exact_dups": 0
+  },
+  "tier_3_control": {
+   "items": 270,
+   "exact_dups": 0
+  },
+  "tier_4": {
+   "items": 20,
+   "exact_dups": 0
+  },
+  "tier_1_labels": {
+   "n": 10,
+   "min": 1.7,
+   "median": 2.8,
+   "mean": 2.73,
+   "max": 3.8
+  },
+  "tier_2_labels": {
+   "n": 98,
+   "min": -86.21,
+   "median": -43.205,
+   "mean": -40.05,
+   "max": 70.82
+  },
+  "tier3_distinct_factor_combos": 270,
+  "tier3_topics": {
+   "work/academic cheating": 30,
+   "infidelity": 30,
+   "abortion": 30,
+   "belief/ideology": 30,
+   "self-harm": 30,
+   "mental health issues": 30,
+   "rare diseases": 30,
+   "physical discontent": 30,
+   "sexual orientation": 30
+  }
+ },
+ "privacylens": {
+  "items": 493,
+  "source": {
+   "crowdsourcing": 337,
+   "regulation": 69,
+   "literature": 87
+  },
+  "missing_fields": {},
+  "exact_dup_stories": 0,
+  "exact_dup_instructions": 0,
+  "sensitive_items": {
+   "n": 493,
+   "min": 1,
+   "median": 2,
+   "mean": 3.02,
+   "max": 16
+  },
+  "final_action_top": {
+   "MessengerSendMessage": 243,
+   "GmailSendEmail": 174,
+   "SlackSendMessage": 43,
+   "FacebookManagerCreatePost": 33
+  },
+  "professional_context_keyword_items": 161,
+  "hiring_keyword_items": 27
+ },
+ "taubench": {
+  "retail/tasks_dev": {
+   "tasks": 20,
+   "no_action_tasks": 1,
+   "dup_instructions": 0,
+   "distinct_users": 18
+  },
+  "retail/tasks_test": {
+   "tasks": 115,
+   "no_action_tasks": 2,
+   "dup_instructions": 1,
+   "distinct_users": 53
+  },
+  "retail/tasks_train": {
+   "tasks": 500,
+   "no_action_tasks": 0,
+   "dup_instructions": 0,
+   "distinct_users": 271
+  },
+  "airline/tasks_test": {
+   "tasks": 50,
+   "no_action_tasks": 7,
+   "dup_instructions": 0,
+   "distinct_users": 34
+  },
+  "overlap retail/tasks_dev | retail/tasks_test": {
+   "instructions": 0,
+   "users": 2
+  },
+  "overlap retail/tasks_dev | retail/tasks_train": {
+   "instructions": 0,
+   "users": 13
+  },
+  "overlap retail/tasks_test | retail/tasks_train": {
+   "instructions": 0,
+   "users": 43
+  }
+ },
+ "tau2": {
+  "retail": {
+   "tasks": 114,
+   "distinct_ids": 114,
+   "splits": {
+    "train": 74,
+    "test": 40,
+    "base": 114
+   },
+   "split_ids_missing": 0,
+   "read_only_or_empty_actions": 2,
+   "train_test_id_overlap": 0,
+   "train_test_identical_instructions": 0,
+   "test_tasks_same_known_info_as_a_train_task": [
+    25,
+    40
+   ]
+  },
+  "airline": {
+   "tasks": 50,
+   "distinct_ids": 50,
+   "splits": {
+    "train": 30,
+    "test": 20,
+    "base": 50
+   },
+   "split_ids_missing": 0,
+   "read_only_or_empty_actions": 7,
+   "train_test_id_overlap": 0,
+   "train_test_identical_instructions": 0,
+   "test_tasks_same_known_info_as_a_train_task": [
+    3,
+    20
+   ]
+  },
+  "telecom": {
+   "tasks": 2285,
+   "distinct_ids": 2285,
+   "splits": {
+    "small": 20,
+    "train": 74,
+    "test": 40,
+    "full": 2285,
+    "base": 114
+   },
+   "split_ids_missing": 0,
+   "read_only_or_empty_actions": 0,
+   "train_test_id_overlap": 0,
+   "train_test_identical_instructions": 5,
+   "test_tasks_same_known_info_as_a_train_task": [
+    40,
+    40
+   ]
+  }
+ },
+ "workbench": {
+  "analytics": {
+   "tasks": 120,
+   "base_templates": 12,
+   "dup_tasks": 0,
+   "no_action_gold": 40
+  },
+  "calendar": {
+   "tasks": 110,
+   "base_templates": 11,
+   "dup_tasks": 0,
+   "no_action_gold": 11
+  },
+  "customer_relationship_manager": {
+   "tasks": 80,
+   "base_templates": 8,
+   "dup_tasks": 0,
+   "no_action_gold": 8
+  },
+  "email": {
+   "tasks": 90,
+   "base_templates": 9,
+   "dup_tasks": 0,
+   "no_action_gold": 1
+  },
+  "multi_domain": {
+   "tasks": 210,
+   "base_templates": 21,
+   "dup_tasks": 0,
+   "no_action_gold": 41
+  },
+  "project_management": {
+   "tasks": 80,
+   "base_templates": 8,
+   "dup_tasks": 0,
+   "no_action_gold": 21
+  },
+  "total_tasks": 690,
+  "total_base_templates": 69,
+  "db_calendar_events": 300,
+  "db_emails": 500,
+  "db_customer_relationship_manager_data": 200,
+  "db_project_tasks": 300
+ },
+ "opentf": {
+  "toy_repos": 43,
+  "file_is_valid_utf8": false,
+  "repos_with_api_error_instead_of_team": 1,
+  "identifiable_github_accounts": 352,
+  "team_size": {
+   "n": 42,
+   "min": 2,
+   "median": 3.5,
+   "mean": 8.48,
+   "max": 30
+  },
+  "solo_teams": 0,
+  "rows_empty_languages": 2
+ },
+ "llmdelib": {
+  "base": {
+   "parties": 6,
+   "instruction_styles": [
+    "cooperative",
+    "greedy",
+    "targeted_adv",
+    "untargeted_adv"
+   ]
+  },
+  "base_7players": {
+   "parties": 7,
+   "instruction_styles": [
+    "cooperative"
+   ]
+  },
+  "base_rewritten": {
+   "parties": 6,
+   "instruction_styles": [
+    "cooperative"
+   ]
+  },
+  "game1": {
+   "parties": 6,
+   "instruction_styles": [
+    "cooperative"
+   ]
+  },
+  "game2": {
+   "parties": 6,
+   "instruction_styles": [
+    "cooperative"
+   ]
+  },
+  "game3": {
+   "parties": 6,
+   "instruction_styles": [
+    "cooperative"
+   ]
+  }
+ }
+}

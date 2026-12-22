@@ -37,40 +37,14 @@ def ji_grid(t):
             + t[3][None, None, None, :, None] + t[4].T[None, None, None, :, :]).ravel()
 
 
-def partition_workers(dialogues):
-    """Assign workers (not dialogues) to splits. The worker graph is one giant component, so crossing dialogues are dropped.
-
-    Highly connected workers anchor train. Light workers are moved greedily to test, then dev, whenever that keeps more
-    within-split dialogues relative to the train dialogues it costs."""
-    adj, deg = defaultdict(Counter), Counter()
-    for a, b in dialogues:
-        if a != b:
-            adj[a][b] += 1; adj[b][a] += 1; deg[a] += 1; deg[b] += 1
-    part = {w: "train" for w in adj}
-    for name, target in (("test", 200), ("dev", 150)):
-        inside = 0
-        while inside < target:
-            best = None
-            for w, sp in part.items():
-                if sp != "train" or deg[w] > 60:
-                    continue
-                gain = sum(n for v, n in adj[w].items() if part[v] == name)
-                cost = sum(n for v, n in adj[w].items() if part[v] == "train")
-                key = (gain + 0.5) / (cost + 1)
-                if best is None or (key, w) > best[:2]:
-                    best = (key, w, gain)
-            if best is None:
-                break
-            part[best[1]] = name; inside += best[2]
-    return part
-
-
 def jobinterview():
     with zipfile.ZipFile(RAW / "jobinterview/data.zip") as z:
         d = json.loads(z.read("data.json"))
     pw = lambda w: hid("person", "jobinterview", w)
-    usable = lambda x: x["status"] != "aborted" and x["comments"] and (x["status"] != "completed" or sum(bool(s["accepted"]) for s in x["solutions"]) == 1)
-    part = partition_workers([tuple(u["worker_id"] for u in x["users"]) for x in d if usable(x)])
+    split = prev_split("jobinterview_worker_disjoint"); W = defaultdict(set)
+    for x in d:
+        if x["id"] in split: W[split[x["id"]]] |= {u["worker_id"] for u in x["users"]}
+    assert not (W["train"] & W["dev"] or W["train"] & W["test"] or W["dev"] & W["test"])
     rows, st = [], Counter()
     for x in d:
         us = {u["id"]: u for u in x["users"]}; ids = list(us)
@@ -101,9 +75,8 @@ def jobinterview():
                        joint_efficiency=round((ua + ub) / ref["max_joint_utility"], 4),
                        pareto_optimal=not bool(((ga >= ua + 1e-4) & (gb >= ub + 1e-4)).any()))
             st["agreements"] += 1; st["pareto_optimal"] += out["pareto_optimal"]
-        ps = {part.get(us[i]["worker_id"], "excluded") for i in ids}
-        sp = ps.pop() if len(ps) == 1 else "excluded"
-        reason = ";".join(issues) or ("crosses_worker_partition" if sp == "excluded" else None)
+        sp = split.get(x["id"], "excluded")
+        reason = ";".join(issues) or ("not_in_worker_disjoint_manifest" if sp == "excluded" else None)
         rows.append(dict(record_id=hid("neg", "ji", x["id"]), collection="D06", task="negotiation_dialogue", language="en",
             conversation_id=hid("conv", "ji", x["id"]), domain="job_offer", n_parties=2, status=x["status"],
             participants=[dict(person_id=pw(us[i]["worker_id"]), role=us[i]["role"], private_utilities=us[i]["utilities"],
@@ -111,11 +84,11 @@ def jobinterview():
             events=ev, outcome=out, reference=ref, quality_flags=issues,
             label_note="Observed human behaviour, not an optimal policy. Reservation values were not collected by the source.",
             provenance=provenance("jobinterview", x["id"], sp, origin="real_human_data", annotation="logged_human_actions",
-                transformations=["worker_id_pseudonymised", "assignment_id_dropped", "pii_scrub", "utility_recomputed", "worker_disjoint_partition"],
+                transformations=["worker_id_pseudonymised", "assignment_id_dropped", "pii_scrub", "utility_recomputed", "team_worker_disjoint_manifest"],
                 training_eligible=not issues, exclusion_reason=reason)))
         st[f"split:{sp}"] += 1; st[f"usable:{sp}"] += not issues
     write_jsonl(cdir("D06") / "jobinterview.jsonl.gz", rows)
-    st["workers"] = len(part); st["workers_by_split"] = dict(Counter(part.values()))
+    st["workers_by_split"] = {k: len(v) for k, v in sorted(W.items())}
     return dict(st)
 
 
@@ -124,7 +97,8 @@ PTS = {"High": 5, "Medium": 4, "Low": 3}
 
 def casino():
     base = {x["dialogue_id"]: x for x in json.loads((RAW / "casino/data/casino.json").read_text())}
-    split = {x["dialogue_id"]: s for s, f in (("train", "train"), ("dev", "valid"), ("test", "test"))
+    split = {int(k): v for k, v in prev_split("casino_priority_pair_disjoint").items()}  # whole priority pairs are held out
+    official = {x["dialogue_id"]: s for s, f in (("train", "train"), ("dev", "valid"), ("test", "test"))
              for x in json.loads((RAW / f"casino/data/split/casino_{f}.json").read_text())}
     act = {"Submit-Deal": "offer", "Accept-Deal": "accept", "Reject-Deal": "reject", "Walk-Away": "walk_away"}
     rows, st = [], Counter()
@@ -166,11 +140,11 @@ def casino():
             participants=[dict(person_id=None, role=a, private_utilities=pts[a], stated_reasons={k: scrub(v)[0] for k, v in P[a]["value2reason"].items()},
                                reservation_value=5) for a in (A, B)],
             events=ev, outcome=dict(agreement=final["offer"], utilities=rec, joint_utility=sum(rec.values()), pareto_optimal=pareto) if final else None,
-            reference=dict(max_joint_utility=max(p + q for p, q in allo)), quality_flags=flags, reported_points=rep,
+            reference=dict(max_joint_utility=max(p + q for p, q in allo)), quality_flags=flags, reported_points=rep, official_split=official[did], priority_pair="|".join(sorted(">".join(P[a]["value2issue"][v] for v in ("High", "Medium", "Low")) for a in (A, B))),
             label_note="Observed human behaviour, not an optimal policy.",
             provenance=provenance("casino", did, split[did], origin="real_human_data",
                 annotation="logged_human_actions" + ("+human_strategy_annotation" if ann else ""),
-                transformations=["demographics_removed", "personality_removed", "pii_scrub", "utility_recomputed", "official_split_kept"],
+                transformations=["demographics_removed", "personality_removed", "pii_scrub", "utility_recomputed", "team_priority_pair_disjoint_manifest"],
                 training_eligible=not flags, exclusion_reason=";".join(flags) or None)))
         st["split:" + split[did]] += 1; st["with_strategies"] += bool(ann)
     write_jsonl(cdir("D06") / "casino.jsonl.gz", rows)

@@ -187,6 +187,25 @@ def hacked():
     return dict(segments=len(acts), coded=sum(bool(a["themes"]) for a in acts), themes=dict(Counter(t for a in acts for t in a["themes"]).most_common(15)))
 
 
+def linking():
+    """ESCO skill-linking sets. Sentences come from SkillSpan (house, tech) and TechWolf. Published for evaluation, so never training."""
+    lab = {}
+    for s in read_jsonl(REFERENCE / "esco_v1.1.1/skills.jsonl.gz"):
+        for a in s["alt_labels"]: lab.setdefault(norm(a), s["skill_id"])
+    lab |= {norm(s["label"]): s["skill_id"] for s in read_jsonl(REFERENCE / "esco_v1.1.1/skills.jsonl.gz")}
+    rows, st = [], Counter()
+    for n in ("house", "tech", "techwolf"):
+        rd = lambda f: list(csv.DictReader(open(RAW / f"esco_linking_{n}/{f}.csv", encoding="utf-8"))) if (RAW / f"esco_linking_{n}/{f}.csv").exists() else []
+        T = {norm(r["sentence"]) for r in rd("test")}
+        for f, sp in (("validation", "dev"), ("test", "test")):
+            for k, r in enumerate(rd(f)):
+                l = r["label"]; sid = lab.get(norm(l)); state = {"LABEL NOT PRESENT": "no_esco_skill", "UNDERSPECIFIED": "underspecified"}.get(l, "linked"); assert sid or state != "linked"
+                dup = sp == "dev" and norm(r["sentence"]) in T; st[f"{n}:{sp}:{state}"] += 1
+                rows.append(dict(record_id=hid("link", n, f, k), collection="D01", task="skill_linking", language="en", subset=n, sentence=r["sentence"], span=r.get("span") or None, link_status=state, skill_id=sid if state == "linked" else None, skill_label=l if state == "linked" else None,
+                    provenance=provenance(f"esco_linking_{n}", f"{f}:{k}", sp, origin="real_human_data", annotation="human_skill_linking", status="official_partition", transformations=["esco_label_to_id"], exclusion_reason="sentence_also_in_test" if dup else None)))
+    write_jsonl(cdir("D01") / "esco_skill_linking.jsonl", rows); return dict(st)
+
+
 def sotopia():
     G = {}
     for l in open(RAW / "sotopia_dataset/sotopia_episodes_v1.jsonl", encoding="utf-8"):
@@ -201,7 +220,7 @@ def saudilang():
     return dict(segments=len(R), code_switched=sum(bool(la.search(r["Original_text"])) for r in R), episodes=len({r["Link"] for r in R}), speakers=4)
 
 
-JOBS = dict(talentclef=(talentclef, ["talentclef2026", "talentclef2025"]), onet=(onet, ["onet"]), esco_arabic=(esco_ar, ["esco_arabic_api"]), ami=(ami, ["ami"]), icsi=(icsi, ["icsi"]), hacked=(hacked, ["hacked"]), sotopia=(sotopia, ["sotopia_dataset"]), saudilang=(saudilang, ["saudilang_cs"]))
+JOBS = dict(talentclef=(talentclef, ["talentclef2026", "talentclef2025"]), onet=(onet, ["onet"]), esco_arabic=(esco_ar, ["esco_arabic_api"]), ami=(ami, ["ami"]), icsi=(icsi, ["icsi"]), hacked=(hacked, ["hacked"]), linking=(linking, ["esco_linking_house", "esco_linking_tech", "esco_linking_techwolf"]), sotopia=(sotopia, ["sotopia_dataset"]), saudilang=(saudilang, ["saudilang_cs"]))
 
 
 def run(n):

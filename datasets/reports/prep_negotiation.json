@@ -3,25 +3,24 @@
     "pii_redactions": 0,
     "agreements": 2468,
     "pareto_optimal": 334,
-    "split:test": 219,
-    "usable:test": 204,
+    "split:excluded": 2733,
+    "usable:excluded": 1371,
     "issue:aborted_session": 1296,
-    "split:excluded": 1419,
-    "usable:excluded": 543,
+    "split:train": 973,
+    "usable:train": 958,
     "issue:no_messages": 312,
-    "split:train": 2124,
-    "usable:train": 1651,
-    "split:dev": 173,
-    "usable:dev": 150,
     "issue:completed_without_single_accepted_offer": 56,
+    "split:test": 154,
+    "usable:test": 149,
     "issue:accepted_offer_in_unfinished_dialogue": 26,
+    "split:dev": 75,
+    "usable:dev": 70,
     "issue:same_worker_on_both_sides": 51,
     "issue:offer_outside_domain": 1,
-    "workers": 949,
     "workers_by_split": {
-      "test": 347,
-      "train": 373,
-      "dev": 229
+      "dev": 49,
+      "test": 98,
+      "train": 372
     }
   },
   "casino": {
@@ -31,10 +30,10 @@
     "agreements": 1005,
     "walk_away": 25,
     "pareto_optimal": 677,
-    "split:train": 900,
+    "split:train": 737,
     "with_strategies": 396,
-    "split:test": 100,
-    "split:dev": 30
+    "split:dev": 128,
+    "split:test": 165
   },
   "dealornodeal": {
     "infeasible": 0,

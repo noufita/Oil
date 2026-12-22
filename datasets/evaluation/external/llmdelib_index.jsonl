@@ -1,0 +1,6 @@
+{"benchmark": "llmdelib", "category": "game", "item_id": "base", "text_sha256": "e38ef066ea7998f27acf049ec9a872a4a69274f04e26ff027751700c6f1f2110", "use": "evaluation_only"}
+{"benchmark": "llmdelib", "category": "game", "item_id": "base_7players", "text_sha256": "dbf8b6787199dd549f3139aa43febae43939a216f9abb9ee92cbe154c25e8cff", "use": "evaluation_only"}
+{"benchmark": "llmdelib", "category": "game", "item_id": "base_rewritten", "text_sha256": "4be7494d17f4ce87856a1760bca908e72a4cfa3e16758a1660b92bfb652492dc", "use": "evaluation_only"}
+{"benchmark": "llmdelib", "category": "game", "item_id": "game1", "text_sha256": "bdb3c334de5d2b9628e6dc3395767f6c7a9fc2da2b1eaf035b9f3854ad636949", "use": "evaluation_only"}
+{"benchmark": "llmdelib", "category": "game", "item_id": "game2", "text_sha256": "48bd4cdad4fe75101c4da7d6fba6c67fbe501c2938d41e1a0ac976c9aafcb3bc", "use": "evaluation_only"}
+{"benchmark": "llmdelib", "category": "game", "item_id": "game3", "text_sha256": "2d005fab0545431035d701e6431e909d608e7b6e13fa8652cd92ca2b3f28f360", "use": "evaluation_only"}

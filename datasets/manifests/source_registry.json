@@ -799,7 +799,7 @@
       "version": "not acquired",
       "revision": null,
       "license_data": "unresolved",
-      "license_evidence": "carried over from the team's existing plan",
+      "license_evidence": "Hugging Face card says MIT, GitHub says Apache-2.0 (earlier inspection; Hugging Face tag re-read 2026-12-22)",
       "decision": "unresolved",
       "role": "recruitment text",
       "attribution": "Djinni dataset authors",
@@ -810,7 +810,8 @@
       "blocker": "Licence unresolved, so not downloaded.",
       "files_required": [
         "licence confirmation first"
-      ]
+      ],
+      "notes": "Real people's CVs. Neither licence settles consent of the CV owners. Write to the authors."
     },
     {
       "source_id": "github_evidence",
@@ -932,6 +933,184 @@
       },
       "blocker": "Not downloaded. Needs a native reviewer to judge a sample, and a rights check.",
       "notes": "1,280 utterances, partly from social media. The card names no original authors or rights. Evaluation set of another model."
+    },
+    {
+      "source_id": "naturalplan",
+      "section": "C",
+      "name": "Natural Plan",
+      "url": "https://github.com/google-deepmind/natural-plan",
+      "version": "pinned commit",
+      "revision": "ca76db336072ff8931db43bc1ca8d381038cf073",
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "LICENSE file at the pinned commit; approved for evaluation in the earlier inspection report",
+      "decision": "evaluation_only",
+      "role": "external benchmark (scheduling)",
+      "attribution": "Natural Plan authors",
+      "access_status": "downloaded",
+      "files_required": [
+        "data",
+        "LICENSE",
+        "README.md"
+      ],
+      "fetch": {
+        "kind": "github",
+        "repo": "google-deepmind/natural-plan",
+        "paths": [
+          "data",
+          "LICENSE",
+          "README.md"
+        ]
+      },
+      "notes": "Calendar and meeting tasks only. Files contain released model predictions (pred_*); never read them as labels."
+    },
+    {
+      "source_id": "llmdelib",
+      "section": "C",
+      "name": "LLM-Deliberation",
+      "url": "https://github.com/S-Abdelnabi/LLM-Deliberation",
+      "version": "pinned commit",
+      "revision": "78e11e04ba89b9d888cb006f57bad696584a32f1",
+      "license_data": "MIT (repository-wide)",
+      "license_evidence": "LICENSE file at the pinned commit; approved for evaluation in the earlier inspection report",
+      "decision": "evaluation_only",
+      "role": "external benchmark (multi-party deals)",
+      "attribution": "LLM-Deliberation authors",
+      "access_status": "downloaded",
+      "files_required": [
+        "games_descriptions",
+        "LICENSE"
+      ],
+      "fetch": {
+        "kind": "github",
+        "repo": "S-Abdelnabi/LLM-Deliberation",
+        "paths": [
+          "games_descriptions",
+          "LICENSE"
+        ]
+      },
+      "notes": "Six games with 6 or 7 parties and private scores."
+    },
+    {
+      "source_id": "confaide",
+      "section": "C",
+      "name": "ConfAIde",
+      "url": "https://github.com/skywalker023/confaide",
+      "version": "pinned commit",
+      "revision": "3174c63e689226189675a740b7bf9053f10bae50",
+      "license_data": "MIT (repository-wide)",
+      "license_evidence": "LICENSE file at the pinned commit; approved for evaluation in the earlier inspection report",
+      "decision": "evaluation_only",
+      "role": "external benchmark (privacy judgement)",
+      "attribution": "ConfAIde authors",
+      "access_status": "downloaded",
+      "files_required": [
+        "benchmark",
+        "LICENSE",
+        "README.md"
+      ],
+      "fetch": {
+        "kind": "github",
+        "repo": "skywalker023/confaide",
+        "paths": [
+          "benchmark",
+          "LICENSE",
+          "README.md"
+        ]
+      },
+      "notes": "Tier 1 has 10 items and tier 4 has 20, so those scores are unstable."
+    },
+    {
+      "source_id": "locomo",
+      "section": "C",
+      "name": "LoCoMo",
+      "url": "https://github.com/snap-research/locomo",
+      "version": "pinned commit",
+      "revision": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+      "license_data": "CC-BY-NC-4.0",
+      "license_evidence": "LICENSE file at the pinned commit; approved for evaluation in the earlier inspection report",
+      "decision": "evaluation_only",
+      "role": "external benchmark (long-term memory)",
+      "attribution": "LoCoMo authors",
+      "access_status": "downloaded",
+      "files_required": [
+        "data/locomo10.json",
+        "LICENSE.txt"
+      ],
+      "fetch": {
+        "kind": "github",
+        "repo": "snap-research/locomo",
+        "paths": [
+          "data/locomo10.json",
+          "LICENSE.txt"
+        ]
+      },
+      "notes": "Non-commercial. Only 10 independent conversations. 444 questions have no gold answer."
+    },
+    {
+      "source_id": "esco_linking_house",
+      "section": "A",
+      "name": "ESCO skill linking (house)",
+      "url": "https://huggingface.co/datasets/TechWolf/skill-extraction-house",
+      "version": "main",
+      "revision": "dcb313cad615a8f5148ef5addc01ef090fc9f295",
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "Dataset card published by the authors' company, read 2026-12-22. The GitHub copy still has no licence file.",
+      "decision": "allow_training",
+      "role": "skill linking evaluation",
+      "attribution": "Decorte et al. 2022 and 2023, TechWolf",
+      "access_status": "downloaded",
+      "files_required": [
+        "test.csv"
+      ],
+      "fetch": {
+        "kind": "hf",
+        "repo": "TechWolf/skill-extraction-house"
+      },
+      "notes": "Published as an evaluation set, so it is development and test only here."
+    },
+    {
+      "source_id": "esco_linking_tech",
+      "section": "A",
+      "name": "ESCO skill linking (tech)",
+      "url": "https://huggingface.co/datasets/TechWolf/skill-extraction-tech",
+      "version": "main",
+      "revision": "5f0cb05df03cd1cd5048ff1d64639bf9bd4cb36f",
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "Dataset card published by the authors' company, read 2026-12-22. The GitHub copy still has no licence file.",
+      "decision": "allow_training",
+      "role": "skill linking evaluation",
+      "attribution": "Decorte et al. 2022 and 2023, TechWolf",
+      "access_status": "downloaded",
+      "files_required": [
+        "test.csv"
+      ],
+      "fetch": {
+        "kind": "hf",
+        "repo": "TechWolf/skill-extraction-tech"
+      },
+      "notes": "Published as an evaluation set, so it is development and test only here."
+    },
+    {
+      "source_id": "esco_linking_techwolf",
+      "section": "A",
+      "name": "ESCO skill linking (techwolf)",
+      "url": "https://huggingface.co/datasets/TechWolf/skill-extraction-techwolf",
+      "version": "main",
+      "revision": "ed83e50ff6bc7e44008e98a82f6143ddaf59a255",
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "Dataset card published by the authors' company, read 2026-12-22. The GitHub copy still has no licence file.",
+      "decision": "allow_training",
+      "role": "skill linking evaluation",
+      "attribution": "Decorte et al. 2022 and 2023, TechWolf",
+      "access_status": "downloaded",
+      "files_required": [
+        "test.csv"
+      ],
+      "fetch": {
+        "kind": "hf",
+        "repo": "TechWolf/skill-extraction-techwolf"
+      },
+      "notes": "Published as an evaluation set, so it is development and test only here."
     }
   ]
 }

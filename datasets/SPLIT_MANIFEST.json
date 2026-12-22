@@ -4,13 +4,22 @@
   "rule": "Split by group before pairing or augmentation. Every record carries its split in provenance.split.",
   "official_partitions_kept": [
     "skillspan",
-    "casino",
     "dealornodeal",
     "talentclef2026",
     "talentclef2025",
-    "ami"
+    "ami",
+    "esco_linking"
   ],
-  "excluded": "JobInterview dialogues between workers of different partitions, or with session defects, are kept with split=excluded or an exclusion_reason.",
+  "team_manifests": {
+    "folder": "previous_work/agent-dataset-research/inspection_output/split_manifests",
+    "used_for": [
+      "jobinterview",
+      "casino",
+      "skillspan",
+      "workbench"
+    ]
+  },
+  "excluded": "JobInterview sessions outside the team manifest, or with session defects, are kept with split=excluded or an exclusion_reason.",
   "files": {
     "custom_profiles": {
       "file": "processed/D01_professional_identity_and_skills/custom_profiles.jsonl",
@@ -40,6 +49,18 @@
         "train": "156a7a5eb05e31f310b3bfee9b244087e0c59fbaa7c57dce02ce49b888389ea8"
       }
     },
+    "esco_skill_linking": {
+      "file": "processed/D01_professional_identity_and_skills/esco_skill_linking.jsonl",
+      "group_unit": "official partition",
+      "counts": {
+        "dev": 524,
+        "test": 2643
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "9a7b0a24e13ac528ae5d46c0c6b97cb083393ab291f17648b046430da1372435",
+        "test": "8355d1566fb8e61e80f4cec6df2f64dcaccf026aef55175dfb53d31a85526265"
+      }
+    },
     "esco_skill_normalization": {
       "file": "processed/D01_professional_identity_and_skills/esco_skill_normalization.jsonl.gz",
       "group_unit": "ESCO skill concept",
@@ -56,7 +77,7 @@
     },
     "skillspan_sentences": {
       "file": "processed/D01_professional_identity_and_skills/skillspan_sentences.jsonl.gz",
-      "group_unit": "official split, posting",
+      "group_unit": "team manifest on the official split",
       "counts": {
         "train": 4800,
         "dev": 3174,
@@ -242,16 +263,16 @@
     },
     "casino": {
       "file": "processed/D06_communication_and_negotiation/casino.jsonl.gz",
-      "group_unit": "official split, conversation (no worker IDs published)",
+      "group_unit": "priority pair (team manifest)",
       "counts": {
-        "train": 900,
-        "test": 100,
-        "dev": 30
+        "train": 737,
+        "dev": 128,
+        "test": 165
       },
       "sha256_of_sorted_record_ids": {
-        "dev": "914122e411ece9813e9e8d536d8985bf845b95474127ae18c66d353bf8a83107",
-        "test": "3935f5cfff5a07559013e0ef68af938b619bed19fb49ce07138134e6a9a8c53f",
-        "train": "3cd993467178ad6778206e3137290c98febf437d9fcdea3a150be7e1d08d685c"
+        "dev": "27bf8c0cacc0590e18144db4e7375d446340392f56e9901b67e75af00b5fd826",
+        "test": "0292186282ea6451c53adaa73a7dfdbfb5e72b8bc58b7c802aa0eacbfe2e8e15",
+        "train": "43ae4c1e1a7261ce560a025094d470115eb470a84a3e51a8bb617d65d8a3b94f"
       }
     },
     "communication_acts": {
@@ -294,18 +315,18 @@
     },
     "jobinterview": {
       "file": "processed/D06_communication_and_negotiation/jobinterview.jsonl.gz",
-      "group_unit": "worker (both sides)",
+      "group_unit": "worker, both sides (team manifest)",
       "counts": {
-        "test": 219,
-        "excluded": 1419,
-        "train": 2124,
-        "dev": 173
+        "excluded": 2733,
+        "train": 973,
+        "test": 154,
+        "dev": 75
       },
       "sha256_of_sorted_record_ids": {
-        "dev": "3f0561b93b855fdf875aa171d18e513dcd71442fc3a1ecc239d6ea717e491e27",
-        "excluded": "c79561205dd1c93ebd9b7a6f2c7027a5fa7c9c5d0229b935028161fd84873d2d",
-        "test": "f9a0e8269d763d9fdb0ccc8777180a2f2ff653ff3d592d66ca64ee0da355adf3",
-        "train": "dc6c309f505a95f2dd9e0e44abc3149e0009db28c33ca0edaccf1fbacb5bf7e1"
+        "dev": "6222712ea162620f9e33869d33e712a447ddf2634eb87c63e7707d9fb0ebbf68",
+        "excluded": "de58cf48bbacb0ab8312cdd795a023c8a0944ab8ed8571b9d88b3534f7ca0568",
+        "test": "f70f54eda8b7f276755943541b80981251982add670ffd511de2bd099c28ce34",
+        "train": "a44029a111f44218567494b3ee5167c231cbc02b891a26a1f16fd20fd1efa753"
       }
     },
     "multiparty_instances": {
@@ -354,42 +375,42 @@
       "file": "processed/D09_autonomous_multi_agent/executed_scripted.jsonl",
       "group_unit": "scenario family",
       "counts": {
-        "train": 160,
-        "dev": 40,
-        "test": 40
+        "train": 200,
+        "dev": 50,
+        "test": 50
       },
       "sha256_of_sorted_record_ids": {
-        "dev": "e51989350aaa24f58d9232bf566b32d1fd44f0aefbe3efe6f35f4a8f411e288b",
-        "test": "acfd82cf0fead27cbbbbac63d0efbc854f622ec903656d9c75f8ab2a878eed70",
-        "train": "23af6c37e44bec680507680bdc771190c798532cf50e21649eac8f138ebe4daf"
+        "dev": "20cb5003fbb6d7741e5f71990492ed7649e219016981d8bd36b3758721c47fe9",
+        "test": "dce2f10ef1fc599dd53dfe2b6f0e5f74140dbf4543ba74d423e04eab5087f7e0",
+        "train": "9ef7682addafd3f21a98b157435e2aef68b7445640dad35051d68338f62710dd"
       }
     },
     "reference_actions": {
       "file": "processed/D09_autonomous_multi_agent/reference_actions.jsonl",
       "group_unit": "scenario family",
       "counts": {
-        "train": 80,
-        "dev": 20,
-        "test": 20
+        "train": 100,
+        "dev": 25,
+        "test": 25
       },
       "sha256_of_sorted_record_ids": {
-        "dev": "0ba1b6c4cc79add8d4ee54b862ef35fc9ed61acacc4cb7d53749939768783467",
-        "test": "f6c81b0d2a345e26ae85fd68e944e7b26f36d2a29671a59481d12f35e571414c",
-        "train": "e540256c2a926a67c66373eb81f1af6ade5ecfdb56aa711f560ea3e0f281dbf4"
+        "dev": "5040c5cbd1603549092bb391faf94c06cf06cbaa0ab18a7704036cbf8cacaaa0",
+        "test": "7b7e266d8686fb333cc5881e9eef79962d201a236d1a4125af9e45b429731ac9",
+        "train": "fa521608bbf6d6ff5ff87fba7f7881039c9152ac3fa5d436c65e45b115b54e61"
       }
     },
     "scenarios": {
       "file": "processed/D09_autonomous_multi_agent/scenarios.jsonl",
       "group_unit": "scenario family",
       "counts": {
-        "train": 80,
-        "dev": 20,
-        "test": 20
+        "train": 100,
+        "dev": 25,
+        "test": 25
       },
       "sha256_of_sorted_record_ids": {
-        "dev": "74ef5c546563d6c7b7f11f10e9e14c53c77f6c79411d4e03695caa5ed0ae7c61",
-        "test": "34596a75e193bf3c198cb6dbb77e93cebc7e2f32efe07fd77d53d4ab0da718d2",
-        "train": "5eea1bac166c9fdd1118b9159f9206d61aeef763a501b62bbedcfc2558654b3d"
+        "dev": "7aaeb0cbc585be9caa32c0b6f06f9450c3d7698b73beb8aeca436e1e4a77ddc4",
+        "test": "e76161ce13772873da9b4bc15a462a240fec8c6812d37bbf3c7f3c082c4d36ff",
+        "train": "cd23d22f49f0767b78a1337f5398649b55f109ba266f82dd4062e4fed09c1816"
       }
     }
   },

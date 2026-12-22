@@ -62,6 +62,39 @@
       "literature": 87
     }
   },
+  "naturalplan": {
+    "items": 2000,
+    "categories": {
+      "calendar_scheduling": 1000,
+      "meeting_planning": 1000
+    }
+  },
+  "confaide": {
+    "items": 496,
+    "categories": {
+      "tier_1": 10,
+      "tier_2a": 98,
+      "tier_2b": 98,
+      "tier_3": 270,
+      "tier_4": 20
+    }
+  },
+  "llmdelib": {
+    "items": 6,
+    "categories": {
+      "game": 6
+    }
+  },
+  "locomo": {
+    "items": 1986,
+    "categories": {
+      "category_2": 321,
+      "category_3": 96,
+      "category_1": 282,
+      "category_4": 841,
+      "category_5": 446
+    }
+  },
   "talentclef2026": {
     "items": 998,
     "categories": {

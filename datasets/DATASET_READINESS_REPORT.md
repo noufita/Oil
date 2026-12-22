@@ -22,8 +22,9 @@ Version 1.0.0-pilot. **Overall: usable for pilot experiments. Not ready to suppo
 |---|---|---|---|---|---|---|
 | D01 | custom_profiles | rule_generated_from_model_authored_templates | 254 | 142 | 54 | 58 |
 | D01 | esco_arabic_skill_normalization | real_world_taxonomy | 13821 | 10948 | 1368 | 1367 |
+| D01 | esco_skill_linking | real_human_data | 3167 | 0 | 471 | 2643 |
 | D01 | esco_skill_normalization | real_world_taxonomy | 85107 | 66973 | 8476 | 8415 |
-| D01 | skillspan_sentences | real_human_data | 11543 | 3705 | 2449 | 3569 |
+| D01 | skillspan_sentences | real_human_data | 11543 | 3617 | 2389 | 2612 |
 | D02 | custom_opportunities | rule_generated_from_model_authored_templates | 108 | 64 | 22 | 22 |
 | D02 | onet_occupations | real_world_taxonomy | 1016 | 850 | 123 | 43 |
 | D02 | skillspan_postings | real_human_data | 263 | 97 | 28 | 65 |
@@ -37,17 +38,17 @@ Version 1.0.0-pilot. **Overall: usable for pilot experiments. Not ready to suppo
 | D05 | mandate_decisions | rule_generated_from_model_authored_templates | 492 | 304 | 94 | 94 |
 | D05 | owner_mandates | rule_generated_from_model_authored_templates | 254 | 142 | 54 | 58 |
 | D06 | ami_meetings | real_human_data | 139 | 98 | 21 | 20 |
-| D06 | casino | real_human_data | 1030 | 900 | 30 | 100 |
+| D06 | casino | real_human_data | 1030 | 737 | 128 | 165 |
 | D06 | communication_acts | model_authored_template | 162 | 81 | 39 | 42 |
 | D06 | hacked_hackathon | real_human_data | 1 | 0 | 1 | 0 |
 | D06 | icsi_meetings | real_human_data | 75 | 37 | 23 | 15 |
-| D06 | jobinterview | real_human_data | 3935 | 1651 | 150 | 204 |
+| D06 | jobinterview | real_human_data | 3935 | 958 | 70 | 149 |
 | D06 | multiparty_instances | rule_generated_from_model_authored_templates | 60 | 36 | 12 | 12 |
 | D07 | next_action | rule_generated_from_model_authored_templates | 364 | 224 | 70 | 70 |
 | D08 | memory_cases | rule_generated_from_model_authored_templates | 120 | 72 | 24 | 24 |
-| D09 | executed_scripted | executed_agent_trajectory | 240 | 0 | 0 | 0 |
-| D09 | reference_actions | rule_generated_from_model_authored_templates | 120 | 80 | 20 | 20 |
-| D09 | scenarios | rule_generated_from_model_authored_templates | 120 | 80 | 20 | 20 |
+| D09 | executed_scripted | executed_agent_trajectory | 300 | 0 | 0 | 0 |
+| D09 | reference_actions | rule_generated_from_model_authored_templates | 150 | 100 | 25 | 25 |
+| D09 | scenarios | rule_generated_from_model_authored_templates | 150 | 100 | 25 | 25 |
 
 Test rows are never exported for training. `usable` excludes duplicates, defective sessions and ambiguous labels.
 
@@ -56,6 +57,7 @@ Test rows are never exported for training. `usable` excludes duplicates, defecti
 | Use | State |
 |---|---|
 | Skill extraction (English) | Ready: expert labels, clean splits |
+| Linking skills in text to ESCO | Evaluation only: human links, CC-BY-4.0 |
 | Skill normalisation (English and formal Arabic), occupation-skill ranking (English) | Ready: ESCO editor labels, with the licence wording to confirm |
 | Meeting dialogue acts, proposals and replies | Ready: human labels from AMI and ICSI |
 | Occupational knowledge | Ready: O*NET 31.1, reference or retrieval |

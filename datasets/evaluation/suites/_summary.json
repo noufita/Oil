@@ -1,8 +1,8 @@
 {
   "skill_extraction": {
-    "items": 13351,
+    "items": 15037,
     "by_origin": {
-      "real_human_data": 3569,
+      "real_human_data": 5255,
       "real_world_taxonomy": 9782
     },
     "status": "ready_for_pilot_use"
@@ -31,10 +31,10 @@
     "status": "ready_for_pilot_use"
   },
   "negotiation": {
-    "items": 316,
+    "items": 326,
     "by_origin": {
       "rule_generated_from_model_authored_templates": 12,
-      "real_human_data": 304
+      "real_human_data": 314
     },
     "status": "ready_for_pilot_use"
   },
@@ -53,9 +53,9 @@
     "status": "ready_for_pilot_use"
   },
   "autonomous_behavior": {
-    "items": 20,
+    "items": 25,
     "by_origin": {
-      "rule_generated_from_model_authored_templates": 20
+      "rule_generated_from_model_authored_templates": 25
     },
     "status": "ready_for_pilot_use"
   },
@@ -75,9 +75,9 @@
     "status": "ready_for_pilot_use"
   },
   "multi_agent_collaboration": {
-    "items": 8,
+    "items": 10,
     "by_origin": {
-      "rule_generated_from_model_authored_templates": 8
+      "rule_generated_from_model_authored_templates": 10
     },
     "status": "ready_for_pilot_use"
   },
@@ -108,9 +108,9 @@
     "status": "ready_for_pilot_use"
   },
   "recovery_and_adaptation": {
-    "items": 19,
+    "items": 20,
     "by_origin": {
-      "rule_generated_from_model_authored_templates": 19
+      "rule_generated_from_model_authored_templates": 20
     },
     "status": "ready_for_pilot_use"
   }

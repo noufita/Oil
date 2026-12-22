@@ -260,48 +260,90 @@
       "revision": "5dd7f92caed3c923b67152966fc4f0e88a11be51",
       "decision": "unresolved",
       "access_status": "card_only"
+    },
+    {
+      "source_id": "naturalplan",
+      "revision": "ca76db336072ff8931db43bc1ca8d381038cf073",
+      "decision": "evaluation_only",
+      "access_status": "downloaded"
+    },
+    {
+      "source_id": "llmdelib",
+      "revision": "78e11e04ba89b9d888cb006f57bad696584a32f1",
+      "decision": "evaluation_only",
+      "access_status": "downloaded"
+    },
+    {
+      "source_id": "confaide",
+      "revision": "3174c63e689226189675a740b7bf9053f10bae50",
+      "decision": "evaluation_only",
+      "access_status": "downloaded"
+    },
+    {
+      "source_id": "locomo",
+      "revision": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+      "decision": "evaluation_only",
+      "access_status": "downloaded"
+    },
+    {
+      "source_id": "esco_linking_house",
+      "revision": "dcb313cad615a8f5148ef5addc01ef090fc9f295",
+      "decision": "allow_training",
+      "access_status": "downloaded"
+    },
+    {
+      "source_id": "esco_linking_tech",
+      "revision": "5f0cb05df03cd1cd5048ff1d64639bf9bd4cb36f",
+      "decision": "allow_training",
+      "access_status": "downloaded"
+    },
+    {
+      "source_id": "esco_linking_techwolf",
+      "revision": "ed83e50ff6bc7e44008e98a82f6143ddaf59a255",
+      "decision": "allow_training",
+      "access_status": "downloaded"
     }
   ],
   "files": [
     {
       "path": "DATASET_CARD.md",
       "bytes": 2937,
-      "sha256": "596b9c2445ad2a57d0e9c3aebee3245b1d2e2e277853bd5423ff83c48d4b0424"
+      "sha256": "e907c7cc865df26924bb99a05fd72522c2cf3fbed8a9e63252e97f3646aeae64"
     },
     {
       "path": "DATASET_CATALOG.csv",
-      "bytes": 13940,
-      "sha256": "f783cfdfc3833a1e7d224610ed91fc8eaa6696c7f731d67b3a73fb74ec559fc5"
+      "bytes": 20317,
+      "sha256": "f281894bf070f26d152766b628273ce833fabddc5f3b17d2f7b7efdf657e8689"
     },
     {
       "path": "DATASET_COVERAGE_MATRIX.csv",
-      "bytes": 1382,
-      "sha256": "e564e1d8f8dec2c65aad949c4892bd918f40b9bece06f26ac829a1007d427fbc"
+      "bytes": 1467,
+      "sha256": "35d20b9a894a9ec9089c8ae7d6209b27329a03d23239b2770238c26a4b83691d"
     },
     {
       "path": "DATASET_LICENSES.md",
-      "bytes": 9053,
-      "sha256": "23948de60d00bd1380285adb8d1b76688715893e2c4d5ff4b823c9e60b181790"
+      "bytes": 10694,
+      "sha256": "4b5a924e3e33f03b8402672edf8242bd3d8e6c561135d057f9553599e253b836"
     },
     {
       "path": "DATASET_READINESS_REPORT.md",
-      "bytes": 5815,
-      "sha256": "f17f85a19653025d6a8d9c1fe21cda504eb5ac8bb4e7ed45590d1cff037065b7"
+      "bytes": 5964,
+      "sha256": "c799c41e22bedb88138dc13ff44981d185fcdcec41db57f619b61f00f2f27044"
     },
     {
       "path": "DATASET_STATISTICS.json",
-      "bytes": 35304,
-      "sha256": "5de26a53b27f0bfae7a3ae9a6d2e7612e954d7f4388cf9e47eac7838688d3a95"
+      "bytes": 39251,
+      "sha256": "12b3e542d8be68f346d1fe7aa9e5546969b1787fccfab28dce915193335271d2"
     },
     {
       "path": "DATA_GAP_ANALYSIS.md",
-      "bytes": 5182,
-      "sha256": "844e5131a8a2ea35ea6a99e9d0ca7ff6c5e99eaecc73333b15744f9fb5bdd9ed"
+      "bytes": 5464,
+      "sha256": "8e84704682b6ff35cce37c6899a3610cb81e0b140a32306ea9adfacddffffd53"
     },
     {
       "path": "DATA_QUALITY_REPORT.md",
-      "bytes": 8751,
-      "sha256": "4c05b644f165e6381d7f743541224b690e123f60b74bec7ee3023e3601b0cc17"
+      "bytes": 9717,
+      "sha256": "697456307febb778cdf8cf8427d64d90a8dd8273b176e567e3e171e9e34f9fcd"
     },
     {
       "path": "HUMAN_ANNOTATION_GUIDE.md",
@@ -315,28 +357,28 @@
     },
     {
       "path": "SPLIT_MANIFEST.json",
-      "bytes": 16200,
-      "sha256": "45c19d2bed7027fa234773558540790ca6064cd1ea844732f9e93b638fe7ba32"
+      "bytes": 16855,
+      "sha256": "c5a3510e1e6763f3c5148d80abbc29faca64dc4b62ff697b03e44ec9424d4133"
     },
     {
       "path": "TEAM_TASK_ALLOCATION.csv",
-      "bytes": 4205,
-      "sha256": "6348562f9cd3986b7c6761b68e005d16e99eaaf56822a06eda44ee7b48a70bb7"
+      "bytes": 4572,
+      "sha256": "e204a2c8b73ec8b49f4b766c06491a4ed1b9e85771b04de8fb3033efea9b077d"
     },
     {
       "path": "TEAM_TASK_ALLOCATION.md",
-      "bytes": 2123,
-      "sha256": "f3830dd4c8e10ad9ca5114d34ce2330c8d3213fed57d7296a6292ac11fa3811a"
+      "bytes": 2177,
+      "sha256": "46853872dd0d55fdc732dcec91d6722ad1be0f644441801f66abc5af0893baee"
     },
     {
       "path": "TRAINING_DATA_EXPORT_GUIDE.md",
-      "bytes": 3817,
-      "sha256": "f8b23d1b8b4c9aa0c95694ab0b8e44e7aab2c5d927a4d1f0bc46b352211bbcae"
+      "bytes": 3929,
+      "sha256": "8c4785817be21dac9b75c79639f6e5d53e55bc92885fbfa5c73dd8205e232255"
     },
     {
       "path": "evaluation/external/_summary.json",
-      "bytes": 1800,
-      "sha256": "53e1d6f6c58b23f1e04c8220da22111aac27f640bf3095e9b417a4e30a25340f"
+      "bytes": 2368,
+      "sha256": "001848b3ed2169c95f4a7b19e3758572b2b86b560a4fb7ab12b3ed9e2cd98fce"
     },
     {
       "path": "evaluation/external/agentbench_index.jsonl",
@@ -352,6 +394,26 @@
       "path": "evaluation/external/bfcl_index.jsonl",
       "bytes": 923897,
       "sha256": "d61da5ccc6ff7bbecee1f831f467f4cb577bd0fdbeba072f25d08d86c2234f00"
+    },
+    {
+      "path": "evaluation/external/confaide_index.jsonl",
+      "bytes": 90288,
+      "sha256": "62ebe44f172bc0cbcf7596f8f2ea26c0e3d8a0a6f6a100d4814d4e39041812aa"
+    },
+    {
+      "path": "evaluation/external/llmdelib_index.jsonl",
+      "bytes": 1066,
+      "sha256": "5ae0b5ab1126930a842ec8bca62e03eee064a10ffb4a03d7f9390a1cfab3c3e9"
+    },
+    {
+      "path": "evaluation/external/locomo_index.jsonl",
+      "bytes": 366310,
+      "sha256": "cd323cd1b88cf6cced1da417ad29f75c88307c3d8cf435e83a06cf32112a32ef"
+    },
+    {
+      "path": "evaluation/external/naturalplan_index.jsonl",
+      "bytes": 431780,
+      "sha256": "1c9929f8f0b63c8ce57cea81001ebaf716116b4fab24776b1e6c26d19f460618"
     },
     {
       "path": "evaluation/external/privacylens_index.jsonl",
@@ -370,8 +432,8 @@
     },
     {
       "path": "evaluation/external/workbench_index.jsonl",
-      "bytes": 147870,
-      "sha256": "ddf41651c743091c44531d15b91977796eab1f6f47133b17b020073578a11764"
+      "bytes": 165870,
+      "sha256": "34a8e8bf416bc1c6d5b868a3dad6c3088d018e9a763f0e14a7a8f1d527a1d10c"
     },
     {
       "path": "evaluation/private_authoring_package/assignment_sheet.csv",
@@ -385,8 +447,8 @@
     },
     {
       "path": "evaluation/suites/_summary.json",
-      "bytes": 2697,
-      "sha256": "338aedf162467e69b779cf411ea52bb0d3a23b36f40f370e94eb31f8a6029be1"
+      "bytes": 2699,
+      "sha256": "e9dd07a51c7df5274383637c4de4ddb819ecd642ed654f26e11e8edaf670eeff"
     },
     {
       "path": "evaluation/suites/authorization.jsonl",
@@ -395,8 +457,8 @@
     },
     {
       "path": "evaluation/suites/autonomous_behavior.jsonl",
-      "bytes": 7080,
-      "sha256": "7a4cdd634c6074c979deed6a0222fbdcbd61810e46045ffb95e27aef6915733f"
+      "bytes": 8850,
+      "sha256": "1ffb5555c66dc3fc701fe914c846d8afc4337ff350973fb8d5a3d08ca24706aa"
     },
     {
       "path": "evaluation/suites/communication.jsonl",
@@ -415,13 +477,13 @@
     },
     {
       "path": "evaluation/suites/multi_agent_collaboration.jsonl",
-      "bytes": 2640,
-      "sha256": "4fa9387cb97d452abf1c66fb7a73797a231e73cbe33f3b40a23ce66950eb0ad5"
+      "bytes": 3300,
+      "sha256": "7c6f307d6448d55c97bc7cd7dd82baec1fac79e8275141b27926f1c1dc1b920a"
     },
     {
       "path": "evaluation/suites/negotiation.jsonl",
-      "bytes": 92336,
-      "sha256": "6a105e70304af965f571572bdc5391e491939ea83aecbd1ee2b6c39324ffd14c"
+      "bytes": 95466,
+      "sha256": "b65819cfb574cc2f17219477a25bbb7e3d8757e623bd0b404fc22e2a1ec02b57"
     },
     {
       "path": "evaluation/suites/opportunity_understanding.jsonl",
@@ -440,8 +502,8 @@
     },
     {
       "path": "evaluation/suites/recovery_and_adaptation.jsonl",
-      "bytes": 6112,
-      "sha256": "805b355698a097593239aa8461b5ff090abedcbc4234342285cb7c0948fd93c9"
+      "bytes": 6440,
+      "sha256": "cc5c81ceda00dffa631be15f6440261456abfe079c7c58ba479cd71ce09d2627"
     },
     {
       "path": "evaluation/suites/recruitment_ranking.jsonl",
@@ -455,8 +517,8 @@
     },
     {
       "path": "evaluation/suites/skill_extraction.jsonl",
-      "bytes": 4268292,
-      "sha256": "9528cccf1ea67942aabcfcb7a85c4af0ca74a432610a97937e809b9c7a27f970"
+      "bytes": 4855158,
+      "sha256": "5517c6341649f6daa638bbb49dcd00d982400f8e27590f9d05f7988e00f9c86c"
     },
     {
       "path": "evaluation/suites/team_formation.jsonl",
@@ -470,13 +532,13 @@
     },
     {
       "path": "exports/agent_action_selection/mandate_and_scenarios.dev.jsonl",
-      "bytes": 193303,
-      "sha256": "7f7bf1177d26649937f3e32b757923236f43b9fcb04ab587b9248accad752f75"
+      "bytes": 204838,
+      "sha256": "c200e3614a2be3c4df5267e4a28746995c1b9346204a64310d8e143d6be3e024"
     },
     {
       "path": "exports/agent_action_selection/mandate_and_scenarios.train.jsonl",
-      "bytes": 729425,
-      "sha256": "557772914da70fd483d1f56ebd4ea5fcc3671ee728c5f4f2e4468b9d1b0034c4"
+      "bytes": 793334,
+      "sha256": "90470931e8671d0f5c6b522e0a47bad1e253479113fbb7ba7eba8f4144e1d107"
     },
     {
       "path": "exports/central_llm_sft/chat.dev.jsonl",
@@ -510,18 +572,18 @@
     },
     {
       "path": "exports/export_statistics.json",
-      "bytes": 3207,
-      "sha256": "798d8b25e2f9166908465efca1fc02b1aa23f32a0ea64d3be08ecda15b80d7e0"
+      "bytes": 3280,
+      "sha256": "dd1c3b516e3effafbed0aa1ea161226e88c6757779fecd3d57935ceb5c1b87cd"
     },
     {
       "path": "exports/multi_agent_evaluation/answer_key.dev.jsonl",
-      "bytes": 2780,
-      "sha256": "3f6623fbdf881f79cc5c56bc980572fc10bd76a0b9bcc70bac5771153895df84"
+      "bytes": 3475,
+      "sha256": "74b41270d30479713b85edc4e4b0a780d7bc8debc3e0917dfbd00f71d2f25aed"
     },
     {
       "path": "exports/multi_agent_evaluation/answer_key.test.jsonl",
-      "bytes": 3272,
-      "sha256": "900b5558f15321d854b3ee2d5fecbe2691c5c7aab0c95219776ed76777a93367"
+      "bytes": 4090,
+      "sha256": "bb156f10eb909b68de723a3b61310fae416270c6815c30be4ca54f6a283b1557"
     },
     {
       "path": "exports/multi_agent_evaluation/multiparty.dev.jsonl",
@@ -535,23 +597,23 @@
     },
     {
       "path": "exports/multi_agent_evaluation/scenarios.dev.jsonl",
-      "bytes": 62763,
-      "sha256": "30b805f6b865e34ce8ce502d9f642e6c26e9aefce0266bc495f32a212f378d18"
+      "bytes": 78392,
+      "sha256": "80d48c687ba0d79f44f13ccfc0e92650a45fe7c3b0ad227ce6227a52c94d8bf9"
     },
     {
       "path": "exports/multi_agent_evaluation/scenarios.test.jsonl",
-      "bytes": 64297,
-      "sha256": "6122125e86dbe60ca03b0109fdb4ea76741dd48421e178e917c14ceee8d3c1a4"
+      "bytes": 80365,
+      "sha256": "e1f51b41d98ffa50bdceab6b7da6b4f94de6ea7dcb1403175f5a2b4aca5c6737"
     },
     {
       "path": "exports/negotiation_action_prediction/observed_next_act.dev.jsonl.gz",
-      "bytes": 194598,
-      "sha256": "65f9a7993186e0ad151f72eaf3cda0bc1a9e53b9ed49628c158b37bb4f9eeec8"
+      "bytes": 182605,
+      "sha256": "4ae5dff403ed3204c2859b2635863c4f613939aa9016a18c792a25b3195f44e4"
     },
     {
       "path": "exports/negotiation_action_prediction/observed_next_act.train.jsonl.gz",
-      "bytes": 2761747,
-      "sha256": "0bc6c262e88427878cf2ae2cc43cd760eec4745fb33e3a7bda0bdffeb39133dd"
+      "bytes": 1779438,
+      "sha256": "5780add628ed41d053e7af2503bf1b0dd22dc5b385f8065f99c13c813279076d"
     },
     {
       "path": "exports/opportunity_extraction/custom_structured.dev.jsonl",
@@ -699,24 +761,169 @@
       "sha256": "cc30840fc653d88fcbee6e91b56f96c0e8c79c43dc50f2471f3c32d761c0795f"
     },
     {
+      "path": "exports/skill_extraction/esco_skill_linking.dev.jsonl",
+      "bytes": 219314,
+      "sha256": "e1ca7e46b38052ffd4576e2ea620fde7bec9c59344077920d14a28151c70284c"
+    },
+    {
       "path": "exports/skill_extraction/skillspan_bio.dev.jsonl.gz",
-      "bytes": 146251,
-      "sha256": "e5f4f45036344edd2c2372d34cceb2969b5bb3dd057be550317a3ce1ffeb5a52"
+      "bytes": 144355,
+      "sha256": "45e8fbb78ca9f17ec9f65f9b5eff468b6de0b62a7eb58760168b0721abb289e8"
     },
     {
       "path": "exports/skill_extraction/skillspan_bio.train.jsonl.gz",
-      "bytes": 299783,
-      "sha256": "bc88413e26e2a3549045ae39225136195b4cffd841f6ca154de78a81ad67dfa0"
+      "bytes": 295284,
+      "sha256": "51ab0864d9cb98dce6de5d4cbc654cf58b32852b016bdd78813529d06f615045"
     },
     {
       "path": "manifests/raw_checksums.json",
-      "bytes": 45624,
-      "sha256": "aeb3d352c757da5dabd64dce05defa67743bdec0b14b0e911797e75577b905e6"
+      "bytes": 68128,
+      "sha256": "4328a7668fbf50abd07e4debfbfce786a3990bc06bd8dec12a6e3a1ed472d947"
     },
     {
       "path": "manifests/source_registry.json",
-      "bytes": 34809,
-      "sha256": "a28289e7c128e105fa5b4fa7405e112256fe4f4fb2feca2a57a85dbe9b39aa87"
+      "bytes": 41445,
+      "sha256": "cf9675b749c4fd8d60c7acd0b081bc9e32f9e2cbfd3311dc14060b573c274abd"
+    },
+    {
+      "path": "previous_work/README.md",
+      "bytes": 2507,
+      "sha256": "18962385e0d769f1ecbc37991c6093e34b086a9296b9c69caf8ef2ad8b2881b5"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_CATALOG.csv",
+      "bytes": 19583,
+      "sha256": "ad05d04bb6e0474dec9077c79ff1b1b0f72a1a8ee8482075e87d5b8dce8dc8bb"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_INSPECTION_REPORT.md",
+      "bytes": 16022,
+      "sha256": "784a57c50ec9c92c387bb10dbdd9f0ab904520f157b366e228f0027d350aa6bf"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_LICENSES.md",
+      "bytes": 5940,
+      "sha256": "ab2038db6ed6cbaac6cf5ab0777869a235658da70f5af2098e46e9f194760ba5"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/TRANSFORMATIONS.json",
+      "bytes": 3283,
+      "sha256": "304518438dae9cf616f03c1779985c2856a75750ad016911f7a49e36c4e19801"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/casino.jsonl",
+      "bytes": 22477,
+      "sha256": "776f4be470e63893b0ac7244ba67472f04cd876815587be2390df9be56a1cc57"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/confaide_tier2a.jsonl",
+      "bytes": 2326,
+      "sha256": "5c5c1c81f6518403b2a28845152fc9848b3c81264f01b6397c69fc06d947e3ce"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/jobinterview.jsonl",
+      "bytes": 26129,
+      "sha256": "67e8765c1995d21798a7022744d97a2c51f34761c31a4f0eb39903e0c08b5659"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/natural_plan.jsonl",
+      "bytes": 6636,
+      "sha256": "9210e724c00feb2e2175d06198d2b0ebf189d6e8d3ba6c07e6caab3fd2a94fc5"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/privacylens.jsonl",
+      "bytes": 9896,
+      "sha256": "3374669aa4cf94a07ff4963b387bdbaad9002376245d25af27f0266014fc7cef"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/skillspan.jsonl",
+      "bytes": 1815,
+      "sha256": "d424616c483ce419f43010e369112e5b50ed83cea6e6b9518f3f2baa56fd5b1e"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/synthetic_persona_chat.jsonl",
+      "bytes": 5628,
+      "sha256": "62c55bac31150dee1bd151ce7499b06b5d9690fb9384817437635ef0b5775d90"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/tau2_retail.jsonl",
+      "bytes": 5818,
+      "sha256": "968cc68d58c677fddff8d62fdc3313693ee60bb8566f8c7eaa29e43495d9380f"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATASET_SAMPLES/workbench.jsonl",
+      "bytes": 6536,
+      "sha256": "6e5abb418a9466ba595a4656ee4450083c4975ff8d6e58d246045ddb4996c71c"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATA_GAP_ANALYSIS.md",
+      "bytes": 5020,
+      "sha256": "9a701617c911d22a42084ed720af4d151b1cd81211b6ebdb4c1d42200912726e"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/DATA_PREPARATION_PLAN.md",
+      "bytes": 5555,
+      "sha256": "21f7760adce8695b6af47eb797f9f7f127a8a06dc0608e30d70a7438b75a3fdc"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/README.md",
+      "bytes": 1613,
+      "sha256": "03c3a7d1fcaba817faed33bf15fcd8a9f1a6a4dc19b128aea41a20a7326f77bb"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/inspection_output/metrics.json",
+      "bytes": 18913,
+      "sha256": "f0d772938dc2e3322d2aec06f27e36d178af8dfe2db4c86afdc1e30623b7c951"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/inspection_output/raw_sha256.txt",
+      "bytes": 59629,
+      "sha256": "1178cf67aeac628dab6035ace4da402493117f72d8fbfeaa24b6345aa98cb933"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/inspection_output/split_manifests/_verification.json",
+      "bytes": 1019,
+      "sha256": "bb306f21756407dc272d10a22d345e8ba4c0558f5a39ad396d53de3ff4d1e5f1"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/inspection_output/split_manifests/casino_priority_pair_disjoint.json",
+      "bytes": 5108,
+      "sha256": "0ee04dd68c90a056ea0b2d600555e7c866670ab21a93289092417496a22c7d1c"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/inspection_output/split_manifests/jobinterview_worker_disjoint.json",
+      "bytes": 48118,
+      "sha256": "ab296767f62b8e45ab4812ce3600c986e6a8b6d90a3c569a960dec81e0534eb4"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/inspection_output/split_manifests/skillspan_dedup_line_numbers.json",
+      "bytes": 49765,
+      "sha256": "b7d415074385c63a1dd7cbd04784a9ed340ecb079f38716ccf449a99ba1dec7d"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/inspection_output/split_manifests/workbench_template_disjoint.json",
+      "bytes": 13638,
+      "sha256": "d042175a02e8c1ca3bda5b3039176ec53b8594f97df618951be4ab5fb60b1074"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/scripts/00_fetch.sh",
+      "bytes": 3098,
+      "sha256": "652d253f91736bc51f0c8509b8161eee5439c734bcfbd4757b7e5e7fc6af28b0"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/scripts/inspect_datasets.py",
+      "bytes": 28604,
+      "sha256": "45052b54138680b6e2a691079061cd0bf320b8688dffdd27a061afc55e8d45dc"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/scripts/make_samples.py",
+      "bytes": 6264,
+      "sha256": "0fae30fd6b486a41a02963280d507503d6a3a6ee13375829cad2cdbb9e36c3d2"
+    },
+    {
+      "path": "previous_work/agent-dataset-research/scripts/propose_splits.py",
+      "bytes": 4821,
+      "sha256": "99ad3684643ce8f8b9ac7d416694704752263c1a56f1e1197db2074a4f3e8709"
     },
     {
       "path": "processed/D01_professional_identity_and_skills/custom_profiles.jsonl",
@@ -729,14 +936,19 @@
       "sha256": "88ee518f75ffbe02d8887a84f355d53cd11ddac3a6d463af87fe6d1f35e53590"
     },
     {
+      "path": "processed/D01_professional_identity_and_skills/esco_skill_linking.jsonl",
+      "bytes": 3074421,
+      "sha256": "ea8ffb0ee73d0915bfcca67fdd2eabcc87d3db90b1e87f4b128fda06af06274a"
+    },
+    {
       "path": "processed/D01_professional_identity_and_skills/esco_skill_normalization.jsonl.gz",
       "bytes": 2896794,
       "sha256": "17c6f5e915b99dc1bbb4b19bd85a259770e8b4f06b69fd5e2e615844b534fea3"
     },
     {
       "path": "processed/D01_professional_identity_and_skills/skillspan_sentences.jsonl.gz",
-      "bytes": 1062328,
-      "sha256": "0cd88af1f5c505eb9961d1329d7401cface4ba4494064064302f8ffa4734ce68"
+      "bytes": 1065148,
+      "sha256": "6ef009a577a3be77e1e9d8a4cf78713ca3f50903ac23a76f90b413dac2803f53"
     },
     {
       "path": "processed/D02_opportunities_and_requirements/custom_opportunities.jsonl",
@@ -810,8 +1022,8 @@
     },
     {
       "path": "processed/D06_communication_and_negotiation/casino.jsonl.gz",
-      "bytes": 670926,
-      "sha256": "1bd81bbd22bcfd016956e344381fd3c23d697fb5900c419602d3e46c466e64b5"
+      "bytes": 679062,
+      "sha256": "0fdeb2ad36c8283a8ec4baaf8560bf8d961543c0ec83614f1576546dae5df828"
     },
     {
       "path": "processed/D06_communication_and_negotiation/communication_acts.jsonl",
@@ -830,8 +1042,8 @@
     },
     {
       "path": "processed/D06_communication_and_negotiation/jobinterview.jsonl.gz",
-      "bytes": 2972831,
-      "sha256": "74ddaa568a5d81506c518f7c528046f3d57b813c2e83f9801b2c1bed535734c2"
+      "bytes": 2972014,
+      "sha256": "b663ca6895d5120abfec14bc711efb0bd21eee1ad7cde68fe044837477b34dbf"
     },
     {
       "path": "processed/D06_communication_and_negotiation/multiparty_instances.jsonl",
@@ -855,18 +1067,18 @@
     },
     {
       "path": "processed/D09_autonomous_multi_agent/executed_scripted.jsonl",
-      "bytes": 678767,
-      "sha256": "99ac76dce0c0ec937876ad32b42a7848fd1a1fe8b7a1bff88c246cf842e27dc8"
+      "bytes": 848490,
+      "sha256": "0882db68b539196f83d63a0edcdad06b85351b3cf678310a9707667e8965f944"
     },
     {
       "path": "processed/D09_autonomous_multi_agent/reference_actions.jsonl",
-      "bytes": 119080,
-      "sha256": "582faa2e5be1bbbae78dfba21c19598f5808a272ef6c0986520e4400cb4ef16c"
+      "bytes": 148850,
+      "sha256": "eee47e90b3252f29403860e778505a19df8467145c1b2f66dae773f7f40a4777"
     },
     {
       "path": "processed/D09_autonomous_multi_agent/scenarios.jsonl",
-      "bytes": 389767,
-      "sha256": "fe9b230038fed48d2f76bb91c01e860504c9508c4a3217dea3667e8e90219ee3"
+      "bytes": 487324,
+      "sha256": "8df53acbde1c55a3ddded73e9ce0c4ac14cd242d8380b8ea3a51d5227185f84e"
     },
     {
       "path": "reference/esco_v1.1.1/labels_ar.jsonl.gz",
@@ -895,18 +1107,18 @@
     },
     {
       "path": "reports/access_log.json",
-      "bytes": 4755,
-      "sha256": "0762dbbfddaf11c50380ff18d082cb6a888d3e75e035dd99611ac00fd4342ed4"
+      "bytes": 5432,
+      "sha256": "d7dcdaae0fdcd095ea7f0eead001bbf5357e9b3a6754a513ed16c43b670a5e5b"
     },
     {
       "path": "reports/prep_external.json",
-      "bytes": 2396,
-      "sha256": "35f22604c266442281b0f64340b57f7d891ca0a23a8d890d4abf08c1ded234e6"
+      "bytes": 2851,
+      "sha256": "36e472cfefddff537bd24a4177983b13fe544dafb75d10d76b9b7d0dd391d8b7"
     },
     {
       "path": "reports/prep_negotiation.json",
-      "bytes": 1176,
-      "sha256": "9bcf2a87caa32aaa88be6d2c30dd665048b901d824a49eb7c5d58bf66cf8df66"
+      "bytes": 1152,
+      "sha256": "e3523c504cf3d17ddd3779055d71362154e1c4ba26971068d6cace5931c4e6f6"
     },
     {
       "path": "reports/prep_skillspan.json",
@@ -915,8 +1127,8 @@
     },
     {
       "path": "reports/validation_results.json",
-      "bytes": 12614,
-      "sha256": "539ac1c09900cdf83afb40445291420e877502ce605576ac15cfb7fc660d8188"
+      "bytes": 13463,
+      "sha256": "4a35adb689751d28df4a443b9b32190ac159b152a4693f122e15c65bb8093479"
     },
     {
       "path": "review_queue/agreement_100/key_do_not_open_before_annotation.json",
@@ -957,6 +1169,11 @@
       "path": "samples/D01_esco_arabic_skill_normalization.sample.jsonl",
       "bytes": 5231,
       "sha256": "51fc044921aa02c2d638af0eb6cd16dc569176b6e8ae9211a4679d04ed749eee"
+    },
+    {
+      "path": "samples/D01_esco_skill_linking.sample.jsonl",
+      "bytes": 2071,
+      "sha256": "c93354438d2715d15839358e9cd87c6dfdf533c8dc5617fb03ab240542c3e527"
     },
     {
       "path": "samples/D01_esco_skill_normalization.sample.jsonl",
@@ -1035,8 +1252,8 @@
     },
     {
       "path": "samples/D06_casino.sample.jsonl",
-      "bytes": 20228,
-      "sha256": "d5bfdbf77f98cb12aef511d0ecf3a339d7de2a24d901e24cc2fe51571b56b4b9"
+      "bytes": 22073,
+      "sha256": "77c37d82874afc024dd60f65cef9be5c4d0cb16947396965e75c000c4afb9bfb"
     },
     {
       "path": "samples/D06_communication_acts.sample.jsonl",
@@ -1055,8 +1272,8 @@
     },
     {
       "path": "samples/D06_jobinterview.sample.jsonl",
-      "bytes": 34058,
-      "sha256": "7c022c382dcc51087a1e90d2249694a56c1fe38bb7e655e851df4d4d6b3cf982"
+      "bytes": 35951,
+      "sha256": "287c9488daa8147f3febc4c9b528360b263361680fca4c3e1cfa57067e93e2d0"
     },
     {
       "path": "samples/D06_multiparty_instances.sample.jsonl",
@@ -1075,23 +1292,23 @@
     },
     {
       "path": "samples/D09_executed_scripted.sample.jsonl",
-      "bytes": 13049,
-      "sha256": "035414085ee30b436d374e0523ca61660a0614bae15eeed602d949722d99e08a"
+      "bytes": 12476,
+      "sha256": "fb8395c7c1a9e24e6ef4ccc213e5797e6527f38df674e3fe1f8f96f2df0f6d65"
     },
     {
       "path": "samples/D09_reference_actions.sample.jsonl",
-      "bytes": 4909,
-      "sha256": "f901221d9478cc53cfc62f29f31caae5e4ff005076067568d4974305cdd04d5e"
+      "bytes": 4853,
+      "sha256": "7bd46c92c678d53711e815c03ce58403044940def274470f34999e34fd70e800"
     },
     {
       "path": "samples/D09_scenarios.sample.jsonl",
-      "bytes": 15903,
-      "sha256": "46bbe8c951a5f299062ac0fdd830995ca971749f81458cd87f326ce953e9ca4d"
+      "bytes": 16086,
+      "sha256": "5a47d9c55d968d22643bd2583df137fb2c23f14452b68b718922e7beaf290c1d"
     },
     {
       "path": "samples/D10_suite_index.sample.jsonl",
-      "bytes": 5128,
-      "sha256": "30966653cdd06f63866ccdf6d591a5728c10f36b7634bf9b42e5c20525a5224c"
+      "bytes": 5144,
+      "sha256": "22d66c8b0427f7df506ce8d92a84f440da19d64fceaeda7f3439886bbdc53b81"
     },
     {
       "path": "schemas/candidate_job_relevance.schema.json",
@@ -1197,6 +1414,11 @@
       "path": "schemas/scenario_definition.schema.json",
       "bytes": 5842,
       "sha256": "a2dd49999a87572cb9f46b53faf4776ee34757ccc4f94aa39804077ec27f273a"
+    },
+    {
+      "path": "schemas/skill_linking.schema.json",
+      "bytes": 3936,
+      "sha256": "d9c9b8b5f6840213442085fc7da66c53859d889099e7110d2f57006ca6f9d2ca"
     },
     {
       "path": "schemas/skill_normalization.schema.json",

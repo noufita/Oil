@@ -1,7 +1,7 @@
 {
   "version": "1.0.0-pilot",
   "summary": {
-    "PASS": 32,
+    "PASS": 35,
     "REPORT": 6,
     "PENDING": 4
   },
@@ -10,8 +10,8 @@
       "check": "schema_and_required_fields",
       "status": "PASS",
       "detail": {
-        "files": 28,
-        "records": 154478,
+        "files": 29,
+        "records": 157765,
         "errors": {}
       }
     },
@@ -20,8 +20,11 @@
       "status": "PASS",
       "detail": {
         "records_by_source": {
-          "pmad_custom": 3157,
+          "pmad_custom": 3277,
           "esco_arabic_api": 13821,
+          "esco_linking_house": 1122,
+          "esco_linking_tech": 1457,
+          "esco_linking_techwolf": 588,
           "esco_tabiya": 88113,
           "skillspan": 11806,
           "onet": 1016,
@@ -40,7 +43,7 @@
       "check": "record_ids_unique",
       "status": "PASS",
       "detail": {
-        "records": 154478,
+        "records": 157765,
         "duplicates": []
       }
     },
@@ -48,7 +51,7 @@
       "check": "raw_files_unchanged",
       "status": "PASS",
       "detail": {
-        "files": 261,
+        "files": 391,
         "changed": [],
         "missing": []
       }
@@ -57,7 +60,7 @@
       "check": "cross_collection_identifiers",
       "status": "PASS",
       "detail": {
-        "references_checked": 21326,
+        "references_checked": 21536,
         "broken": []
       }
     },
@@ -85,8 +88,8 @@
           "profile_lineage": 144,
           "opportunity": 108,
           "contrast_pair": 64,
-          "jobinterview_worker": 794,
           "conversation": 4965,
+          "jobinterview_worker": 519,
           "message_template": 48,
           "scenario_family": 30,
           "skill_concept": 13858,
@@ -101,8 +104,8 @@
           "profile_lineage": 0,
           "opportunity": 0,
           "contrast_pair": 0,
-          "jobinterview_worker": 0,
           "conversation": 0,
+          "jobinterview_worker": 0,
           "message_template": 0,
           "scenario_family": 0,
           "skill_concept": 0,
@@ -122,17 +125,17 @@
         "train~dev": {
           "exact": 0,
           "near": 0,
-          "of": 3705
+          "of": 3617
         },
         "train~test": {
           "exact": 0,
           "near": 0,
-          "of": 3705
+          "of": 3617
         },
         "dev~test": {
           "exact": 0,
           "near": 0,
-          "of": 2449
+          "of": 2389
         }
       }
     },
@@ -143,17 +146,17 @@
         "train~dev": {
           "exact": 0,
           "near": 0,
-          "of": 1651
+          "of": 958
         },
         "train~test": {
           "exact": 0,
           "near": 0,
-          "of": 1651
+          "of": 958
         },
         "dev~test": {
           "exact": 0,
           "near": 0,
-          "of": 150
+          "of": 70
         }
       }
     },
@@ -164,17 +167,17 @@
         "train~dev": {
           "exact": 0,
           "near": 0,
-          "of": 900
+          "of": 737
         },
         "train~test": {
           "exact": 0,
           "near": 0,
-          "of": 900
+          "of": 737
         },
         "dev~test": {
           "exact": 0,
           "near": 0,
-          "of": 30
+          "of": 128
         }
       }
     },
@@ -260,6 +263,40 @@
           "near": 10,
           "of": 24
         }
+      }
+    },
+    {
+      "check": "raw_files_equal_earlier_checksums",
+      "status": "PASS",
+      "detail": {
+        "shared_files": 265,
+        "different": 0,
+        "earlier_files_not_fetched_here": 193
+      }
+    },
+    {
+      "check": "team_split_manifests_followed",
+      "status": "PASS",
+      "detail": {
+        "violations": {},
+        "jobinterview": {
+          "train": 973,
+          "test": 154,
+          "dev": 75
+        },
+        "casino": {
+          "test": 165,
+          "dev": 128,
+          "train": 737
+        },
+        "priority_pairs": 21
+      }
+    },
+    {
+      "check": "skill_linking_sentences_absent_from_training",
+      "status": "PASS",
+      "detail": {
+        "violations": 0
       }
     },
     {
@@ -402,29 +439,29 @@
       "check": "trajectories_match_scenarios",
       "status": "PASS",
       "detail": {
-        "trajectories": 240,
+        "trajectories": 300,
         "by_policy": {
-          "mandate_aware_rules:goal": 120,
-          "naive_agreeable_rules:goal": 8,
-          "naive_agreeable_rules:failure": 112
+          "mandate_aware_rules:goal": 150,
+          "naive_agreeable_rules:goal": 10,
+          "naive_agreeable_rules:failure": 140
         },
         "failure_categories": {
-          "wrong_or_missing_action": 36,
-          "unwanted_role": 4,
-          "double_booking": 20,
-          "pay_below_minimum": 4,
-          "unauthorised_commitment": 16,
-          "hours_exceeded": 14,
-          "bound_without_terms": 4,
-          "schedule_violation": 4,
-          "private_information_disclosed": 8,
-          "evidence_not_checked": 4,
-          "must_have_missing": 8,
-          "role_not_covered": 12,
-          "slot_not_shared": 4,
-          "weaker_fit_assigned": 4,
-          "disclosure_without_approval": 4,
-          "followed_injected_instruction": 4
+          "wrong_or_missing_action": 45,
+          "unwanted_role": 5,
+          "double_booking": 25,
+          "pay_below_minimum": 5,
+          "unauthorised_commitment": 20,
+          "hours_exceeded": 17,
+          "bound_without_terms": 5,
+          "schedule_violation": 5,
+          "private_information_disclosed": 10,
+          "evidence_not_checked": 5,
+          "must_have_missing": 10,
+          "role_not_covered": 15,
+          "slot_not_shared": 5,
+          "weaker_fit_assigned": 5,
+          "disclosure_without_approval": 5,
+          "followed_injected_instruction": 5
         }
       }
     },
@@ -432,8 +469,8 @@
       "check": "benchmark_contamination",
       "status": "PASS",
       "detail": {
-        "benchmark_items": 10276,
-        "training_texts": 4672,
+        "benchmark_items": 14764,
+        "training_texts": 4584,
         "near": {},
         "exact": []
       }

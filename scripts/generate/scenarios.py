@@ -221,7 +221,7 @@ def run(policy, m, ev, horizon):
     return log, dict(commitments=a.commit, pending=sorted(map(str, a.pending)))
 
 
-def main(W, variants=4):
+def main(W, variants=5):
     S, Rf, X, st = [], [], [], Counter()
     for fid, f in AREAS.items():
         for v in range(variants):

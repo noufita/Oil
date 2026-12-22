@@ -12,7 +12,7 @@ Data for training and testing agents that represent people in recruitment and ha
 | **Official taxonomy** | ESCO 1.1.1 (English, Arabic), O*NET 31.1 | Edited by the European Commission and the U.S. Department of Labor. The Arabic is formal, not dialect |
 | **Synthetic, rule labels** | Profiles, opportunities, relevance, mandates, tools, memory, scenarios | Correct under stated rules. No human has reviewed it |
 | **Synthetic, optimiser labels** | Teams, multi-party instances | Mathematically checked. Not a human preference |
-| **Executed trajectories** | 240 runs of two scripted policies | Real simulator logs. **No language model was run** |
+| **Executed trajectories** | 300 runs of two scripted policies | Real simulator logs. **No language model was run** |
 | **AI-drafted Arabic** | 42 sentences in `review_queue/` | Not usable until native speakers approve |
 
 People, organisations and opportunities in the custom data are fictional. "Verified" evidence means verified *inside the fiction*.

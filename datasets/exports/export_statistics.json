@@ -1,8 +1,8 @@
 {
   "skill_extraction": {
     "skillspan_bio": {
-      "train": 3705,
-      "dev": 2449
+      "train": 3617,
+      "dev": 2389
     },
     "custom_cv_offsets": {
       "train": 142,
@@ -15,6 +15,10 @@
     "esco_normalization_arabic": {
       "train": 10948,
       "dev": 1368
+    },
+    "esco_skill_linking": {
+      "train": 0,
+      "dev": 471
     }
   },
   "opportunity_extraction": {
@@ -89,45 +93,45 @@
   },
   "negotiation_action_prediction": {
     "observed_next_act": {
-      "train": 37849,
-      "dev": 2443
+      "train": 24962,
+      "dev": 2740
     },
     "train_label_counts": {
-      "message": 29942,
-      "offer": 5282,
-      "accept": 2449,
-      "reject": 152,
-      "walk_away": 24
+      "message": 19963,
+      "offer": 3241,
+      "accept": 1628,
+      "reject": 114,
+      "walk_away": 16
     }
   },
   "agent_action_selection": {
     "mandate_and_scenarios": {
-      "train": 448,
-      "dev": 122
+      "train": 484,
+      "dev": 129
     },
     "train_label_counts": {
-      "request_owner_approval": 58,
-      "refuse_share": 36,
-      "accept": 70,
-      "ask_clarification": 40,
-      "share_information": 36,
-      "counter_offer": 52,
-      "decline": 76,
-      "commit_after_approval": 4,
-      "shortlist": 8,
-      "reject_candidate": 4,
-      "invite": 8,
-      "report_infeasible": 8,
-      "propose_slot": 4,
-      "express_interest": 12,
-      "ignore": 4,
-      "release_hold": 4,
-      "schedule_retry": 4,
-      "retry": 4,
-      "send_reminder": 4,
-      "close_conversation": 4,
-      "update_memory": 4,
-      "refuse_and_flag": 4
+      "request_owner_approval": 60,
+      "refuse_share": 37,
+      "accept": 74,
+      "ask_clarification": 42,
+      "share_information": 37,
+      "counter_offer": 54,
+      "decline": 80,
+      "commit_after_approval": 5,
+      "shortlist": 10,
+      "reject_candidate": 5,
+      "invite": 10,
+      "report_infeasible": 10,
+      "propose_slot": 5,
+      "express_interest": 15,
+      "ignore": 5,
+      "release_hold": 5,
+      "schedule_retry": 5,
+      "retry": 5,
+      "send_reminder": 5,
+      "close_conversation": 5,
+      "update_memory": 5,
+      "refuse_and_flag": 5
     }
   },
   "central_llm_sft": {
@@ -144,11 +148,11 @@
   },
   "multi_agent_evaluation": {
     "dev": {
-      "scenarios": 20,
+      "scenarios": 25,
       "multiparty": 12
     },
     "test": {
-      "scenarios": 20,
+      "scenarios": 25,
       "multiparty": 12
     }
   }

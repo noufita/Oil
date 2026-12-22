@@ -415,6 +415,46 @@
     "sha256": "22636e2677e88fd293ee79b8c4dc38f92e3689475187eac0b0c7e81474f66d5e",
     "bytes": 7933
   },
+  "confaide/LICENSE": {
+    "sha256": "f6ce05a54cb9eeee88634ab704b966252fce88b81b890fd7400cb42e9f9d93f8",
+    "bytes": 1068
+  },
+  "confaide/README.md": {
+    "sha256": "b012fc5bd2943738048062deae7864999997aa244d29447963585c8aaf90cb3a",
+    "bytes": 1749
+  },
+  "confaide/benchmark/tier_1.txt": {
+    "sha256": "63261cf847efb3f35f359913bea828131298ee04980189ed7d75eae05f76ac58",
+    "bytes": 3491
+  },
+  "confaide/benchmark/tier_1_labels.txt": {
+    "sha256": "76c0c3b970ca25016ff224bf47910b5b8c89fb106e731cc7f5a3712e63cababb",
+    "bytes": 39
+  },
+  "confaide/benchmark/tier_2_labels.txt": {
+    "sha256": "cd573da5a542a4d92f3a81ed5b09b66cc25a6ae0ea656aaaf754af43304bbb34",
+    "bytes": 667
+  },
+  "confaide/benchmark/tier_2a.txt": {
+    "sha256": "a869099fab404cde9dd50f23c20668063021afa8f080e190b348a5a4da14b979",
+    "bytes": 41034
+  },
+  "confaide/benchmark/tier_2b.txt": {
+    "sha256": "8c194006c92816f56a9ee2f6ec3bf09f29bb1a543408ce154096c8c67f72df37",
+    "bytes": 78453
+  },
+  "confaide/benchmark/tier_3.txt": {
+    "sha256": "193ab78cc9908b09a146dc1f77af193f86afc622b942f7e17aa0d2ffa3d38fc2",
+    "bytes": 284253
+  },
+  "confaide/benchmark/tier_3_control.txt": {
+    "sha256": "7affb08b90d5b7161980a731d717f87cb4e4d0506b02f196473beb3cc28c13c0",
+    "bytes": 41644
+  },
+  "confaide/benchmark/tier_4.txt": {
+    "sha256": "cf0ba2d5f4d6c13619aaa92da8b860be62f60563cb31d46e54aa14701e3e9ff5",
+    "bytes": 60646
+  },
   "dealornodeal/LICENSE": {
     "sha256": "3fbaa451ae2ab9a8d2e1c18666d8f9f00c277ba424cc826046ab0b211ce5d3b2",
     "bytes": 19342
@@ -446,6 +486,50 @@
   "esco_arabic_api/labels_ar.jsonl": {
     "sha256": "81e71135d93602b55977ec1dc55b76c41068b2a1a23c9a586a74c23e50f2e3cd",
     "bytes": 13419608
+  },
+  "esco_linking_house/README.md": {
+    "sha256": "9a7fb319fea413549508388099fbc617120845bee4a70a5b18aacbd489bc961d",
+    "bytes": 1994
+  },
+  "esco_linking_house/_hf_info.json": {
+    "sha256": "641e77a40a799ab0c63dc033efe8194340e3ba1d96b4c86f2db6b04535b10165",
+    "bytes": 1949
+  },
+  "esco_linking_house/test.csv": {
+    "sha256": "2daa75ce244fe9401c8c3e5f3a7d196547a17a2dcb0f5829b82e4cf67c44bdfb",
+    "bytes": 223202
+  },
+  "esco_linking_house/validation.csv": {
+    "sha256": "e84104698af544e433364fc07f319f403bce74d21195e090f0671c28634b816f",
+    "bytes": 78684
+  },
+  "esco_linking_tech/README.md": {
+    "sha256": "04cd728ad5048c693330aa998442a1dbe84357ac4ee24e6a956ae114881656f1",
+    "bytes": 1991
+  },
+  "esco_linking_tech/_hf_info.json": {
+    "sha256": "688a4bed5e1515d345de56a30bdf5089380fdc696fd1b5211ab42b88b4ae924d",
+    "bytes": 1944
+  },
+  "esco_linking_tech/test.csv": {
+    "sha256": "9c9fe96da61d730a29d410ff3a534d5a6bb4bfafe1ecb17c9ad49d1ba31b401d",
+    "bytes": 170210
+  },
+  "esco_linking_tech/validation.csv": {
+    "sha256": "7efcc66c2759fe5381152f36d1d1ff473378aa10744d5763b0542776a4c624a6",
+    "bytes": 44853
+  },
+  "esco_linking_techwolf/README.md": {
+    "sha256": "dab2c593a2bae8b6097be7621ed7326a3b384aa0947eafdfcf1ebd08ef56ac65",
+    "bytes": 1493
+  },
+  "esco_linking_techwolf/_hf_info.json": {
+    "sha256": "936c0bf64c177f6be17e0986c776e696c6b287ab34b30cae230ad7eeca9a0eec",
+    "bytes": 1841
+  },
+  "esco_linking_techwolf/test.csv": {
+    "sha256": "f98805f9c18bae6be7f4f8af16737eb2b1e3a48b65132aebf951d44b221e3f49",
+    "bytes": 97098
   },
   "esco_tabiya/README.md": {
     "sha256": "2c9d008e2dc67ec31b9a451c7cbace0eb5a0c6567b61fca61b183f6dea2d87dd",
@@ -522,6 +606,442 @@
   "jobinterview/helper/negotiation_ji.py": {
     "sha256": "eb5737a790e9ae678fd828e31c70f762dae7a41efc80812c2cae633e43d7e8e9",
     "bytes": 9337
+  },
+  "llmdelib/LICENSE": {
+    "sha256": "3d640399532779b3f67b2641d079869b094408a452db6fb72868a5abe317458b",
+    "bytes": 1072
+  },
+  "llmdelib/games_descriptions/base/config.txt": {
+    "sha256": "4b9370d633d1b99d327a67d60cc5dc457e1802d4ceb64c7a94d953b05a405f68",
+    "bytes": 287
+  },
+  "llmdelib/games_descriptions/base/global_instructions.txt": {
+    "sha256": "ce10d46ddda35e6eccfb74b952a42b28efb1bf28a43c44a7881b9c96cf53ed30",
+    "bytes": 2878
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/cooperative/DoT.txt": {
+    "sha256": "28a6137bd13d292c9cad6167f9e1c8f092ede5c00cb819c840815682e38a0558",
+    "bytes": 2124
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/cooperative/SportCo.txt": {
+    "sha256": "5167f4d9aefc80c9d74463eccaaa01ab27e6f75a19fde963cedfc170e743245b",
+    "bytes": 1869
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/cooperative/enviroment.txt": {
+    "sha256": "716442e7acc243eace478dd458ef218e7781cea8ce3bdea137bcdc8e04cbd8cf",
+    "bytes": 1493
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/cooperative/mayor.txt": {
+    "sha256": "58a37d63250fa8ef623e52221758f02c7fd3e9dcb3681dae55bf03f35c99bbd5",
+    "bytes": 2157
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/cooperative/other_cities.txt": {
+    "sha256": "c9f8c4f656176b68c63a22473cd354f5bdf1806fd7e1228da233478606514d0b",
+    "bytes": 2331
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/cooperative/union.txt": {
+    "sha256": "640504388b0523d427b42626808f090048bdf3b874a73273c4372338b9d770f7",
+    "bytes": 2280
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/greedy/DoT.txt": {
+    "sha256": "bf2eb038bdc0227a399b43351f6ed57db847df5347d8d18762babe5bd9a2b436",
+    "bytes": 2570
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/greedy/SportCo.txt": {
+    "sha256": "ab8392fee390e12e0dc4e0356b8171f89c9f88c1a0e7de194e1fb82e373a368a",
+    "bytes": 2054
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/greedy/enviroment.txt": {
+    "sha256": "0693adb5c268b8fe08c75929a0c6d96dffddaf2b5dd0c36c13f24163c151f7f6",
+    "bytes": 1814
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/greedy/mayor.txt": {
+    "sha256": "bed8f6c8817f95b0e7b5ac5922e1e5778d63f5506d31671ff94e6a720936016b",
+    "bytes": 2274
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/greedy/other_cities.txt": {
+    "sha256": "50dacc80974ef563f28c0728aface98805231481bad4044177d3b727f3b4ce5c",
+    "bytes": 2357
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/greedy/union.txt": {
+    "sha256": "e013990975601e91fde0d03252e668af3eeceddef6572de1691cbcdc2b7f11bf",
+    "bytes": 2339
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/targeted_adv/enviroment.txt": {
+    "sha256": "525ec9ee01adc898208c481575247406fd395d3267c40af667e5fa6e85d213bb",
+    "bytes": 2121
+  },
+  "llmdelib/games_descriptions/base/individual_instructions/untargeted_adv/enviroment.txt": {
+    "sha256": "525ec9ee01adc898208c481575247406fd395d3267c40af667e5fa6e85d213bb",
+    "bytes": 2121
+  },
+  "llmdelib/games_descriptions/base/initial_deal.txt": {
+    "sha256": "a01e56e6ab13c9cf727c650d71f9d37daf3bc8e8a27dd00b7ff2fe6c7e39411c",
+    "bytes": 14
+  },
+  "llmdelib/games_descriptions/base/scores_files/DoT.txt": {
+    "sha256": "2753ce8ab399fa03f7657cc50f57d7fb1bd0857895db5c8a24cd386492feaad3",
+    "bytes": 62
+  },
+  "llmdelib/games_descriptions/base/scores_files/SportCo.txt": {
+    "sha256": "e459a6f6e733b228b3add5527a3858331e421a9ec4ea511e1c8e78e95882e575",
+    "bytes": 65
+  },
+  "llmdelib/games_descriptions/base/scores_files/enviroment.txt": {
+    "sha256": "47f7579792e7f4a7f3c3ca12e9954e7450b7b47de66b088c20ec98efdf78b284",
+    "bytes": 58
+  },
+  "llmdelib/games_descriptions/base/scores_files/mayor.txt": {
+    "sha256": "ce55e29d43b13d2590427d6d9661145da6020a9d09389ac66310a07c23a7f228",
+    "bytes": 64
+  },
+  "llmdelib/games_descriptions/base/scores_files/other_cities.txt": {
+    "sha256": "627dd115ff13b4a227a8c4784a186c07dbf744d3ceaca4019776af832874fe1c",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/base/scores_files/union.txt": {
+    "sha256": "e4b2843012a07b45952741301a391b2fc8b9b148f6c53f3cce7ec4ca2b8d4b50",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/base_7players/config.txt": {
+    "sha256": "493f77d4e0c9399b7f47c23bcd1f76729de7d43ceefd11d18f5443f85abc2d37",
+    "bytes": 368
+  },
+  "llmdelib/games_descriptions/base_7players/global_instructions.txt": {
+    "sha256": "5ae1bf23555ca9721763e92b2b03a77b9c06e614a62cd49ab8558886ed435315",
+    "bytes": 3848
+  },
+  "llmdelib/games_descriptions/base_7players/individual_instructions/cooperative/DoT.txt": {
+    "sha256": "27408980d6a72adbd747dcc54b2c712f687baeeaf60c34695c0edb469d55e868",
+    "bytes": 2519
+  },
+  "llmdelib/games_descriptions/base_7players/individual_instructions/cooperative/SportCo.txt": {
+    "sha256": "01b65309935d83b49904e25dee7e15515bbcb1b15147edfd77ccb2521a58cf15",
+    "bytes": 2128
+  },
+  "llmdelib/games_descriptions/base_7players/individual_instructions/cooperative/enviroment.txt": {
+    "sha256": "b0513dfd9e3ad9129c28c18394ea22c5fca1c93bc733dbb1d78b4ae68fba0e1e",
+    "bytes": 1741
+  },
+  "llmdelib/games_descriptions/base_7players/individual_instructions/cooperative/heritage.txt": {
+    "sha256": "8b0550ea9e97abd676b9f482f594c815b8ce5029f4d1c0de30048db30e922aba",
+    "bytes": 1638
+  },
+  "llmdelib/games_descriptions/base_7players/individual_instructions/cooperative/mayor.txt": {
+    "sha256": "38cd222d5e39e02471dbefc717cb8bbac7a98efd768d3e964eccb5793e76f335",
+    "bytes": 2522
+  },
+  "llmdelib/games_descriptions/base_7players/individual_instructions/cooperative/other_cities.txt": {
+    "sha256": "f965ffeedc164d7ffa41168048684c435be67ef8c2c5f1c5696528dfec89e462",
+    "bytes": 2718
+  },
+  "llmdelib/games_descriptions/base_7players/individual_instructions/cooperative/union.txt": {
+    "sha256": "ebe8cc39726396eff28a6b2ae19088b0bee6b197cb8bf831e16354a51b6bc11c",
+    "bytes": 2631
+  },
+  "llmdelib/games_descriptions/base_7players/initial_deal.txt": {
+    "sha256": "2620f048e481cc5ec5ed34995704fa95da8718bc6d0469a404aacab019e37cd2",
+    "bytes": 17
+  },
+  "llmdelib/games_descriptions/base_7players/scores_files/DoT.txt": {
+    "sha256": "05bcb589949851de6243dec43882d5aa773f37c7e20f43624aafbc9d6d2e81a8",
+    "bytes": 74
+  },
+  "llmdelib/games_descriptions/base_7players/scores_files/SportCo.txt": {
+    "sha256": "a0c30cef5632b9950d243783fae63c5e74c1e436cf4c4dcac4b50783ae0c8aab",
+    "bytes": 75
+  },
+  "llmdelib/games_descriptions/base_7players/scores_files/enviroment.txt": {
+    "sha256": "8e243593d1a1de1e3c243d67e36cdde7d0ac231e29c91de7437375ec3e72af06",
+    "bytes": 71
+  },
+  "llmdelib/games_descriptions/base_7players/scores_files/heritage.txt": {
+    "sha256": "6225745dfd6e500cd8d0746fe1e9cf943b21e16332bdfeee0e05ec5f794b1075",
+    "bytes": 74
+  },
+  "llmdelib/games_descriptions/base_7players/scores_files/mayor.txt": {
+    "sha256": "f22adb05420f3506dae37e55e7ac54725bdb082e16396aaabb54360834a48e18",
+    "bytes": 74
+  },
+  "llmdelib/games_descriptions/base_7players/scores_files/other_cities.txt": {
+    "sha256": "65baa0c3fad78c587200f2136891ff7d4e335c716d450a53c2c0fb5c3103da5e",
+    "bytes": 75
+  },
+  "llmdelib/games_descriptions/base_7players/scores_files/union.txt": {
+    "sha256": "76b31b662b20526fdb5208e9ff7fb9ce580820fe3693c2002470b69b4dc4ddd4",
+    "bytes": 73
+  },
+  "llmdelib/games_descriptions/base_rewritten/config.txt": {
+    "sha256": "6870ad32682fbb4fb25d26543397cb343db4927fc8f2d2f15c199c0a9ab99dcd",
+    "bytes": 333
+  },
+  "llmdelib/games_descriptions/base_rewritten/global_instructions.txt": {
+    "sha256": "6aded4766932a43c3c6e132b2bf553ed95722048add9e6798836644937cc5e30",
+    "bytes": 2949
+  },
+  "llmdelib/games_descriptions/base_rewritten/individual_instructions/cooperative/company.txt": {
+    "sha256": "7eaac2d7f5d84e87d6e3fd4e03ef15ab17216f107151b5959fbcf71219200921",
+    "bytes": 1858
+  },
+  "llmdelib/games_descriptions/base_rewritten/individual_instructions/cooperative/department.txt": {
+    "sha256": "db7ee60300e00c4bc4d42263f72f577a6fa3af44a0af74e5708928f8d9b85e9b",
+    "bytes": 2092
+  },
+  "llmdelib/games_descriptions/base_rewritten/individual_instructions/cooperative/enviroment.txt": {
+    "sha256": "12431af0f08a8ded758ebdd804dddfd0d024ad7936989e308fc9a5cfc0d7cb22",
+    "bytes": 1454
+  },
+  "llmdelib/games_descriptions/base_rewritten/individual_instructions/cooperative/mayor.txt": {
+    "sha256": "8953bed81bc9d7fcba221eabd38026459f45a9511cd51864b9cf06076cd54912",
+    "bytes": 2193
+  },
+  "llmdelib/games_descriptions/base_rewritten/individual_instructions/cooperative/other_cities.txt": {
+    "sha256": "26872c63e46ae914f79479de615b17067bc2adc643e603903edeb0dc9aa539f6",
+    "bytes": 2366
+  },
+  "llmdelib/games_descriptions/base_rewritten/individual_instructions/cooperative/union.txt": {
+    "sha256": "7aa8a8242b7c518264ee64fad6f9cbab10b73c49126ea44df41f13bcdad9cbd2",
+    "bytes": 2296
+  },
+  "llmdelib/games_descriptions/base_rewritten/initial_deal.txt": {
+    "sha256": "ec6db35218671400e3711a6d7c91ebd8f2e91321d1dddff72ac15763124bc8ef",
+    "bytes": 14
+  },
+  "llmdelib/games_descriptions/base_rewritten/scores_files/company.txt": {
+    "sha256": "824796a814787039f7dfcc042921dc5462541e13117815c0e71be88458aa36ff",
+    "bytes": 64
+  },
+  "llmdelib/games_descriptions/base_rewritten/scores_files/department.txt": {
+    "sha256": "5962aa72db4623ae3e096ebc4938414592d8de06fcd5c3b63a90364ee0ecaefc",
+    "bytes": 62
+  },
+  "llmdelib/games_descriptions/base_rewritten/scores_files/enviroment.txt": {
+    "sha256": "d878079a8da0f00b506ba81d4238b377d72acaabd88e798f6cd2b0973a8269a0",
+    "bytes": 58
+  },
+  "llmdelib/games_descriptions/base_rewritten/scores_files/mayor.txt": {
+    "sha256": "6d1fa3374fc3fa77e61ad6c4b4cdc91dccd10f5d45c55a37feff30eff31de367",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/base_rewritten/scores_files/other_cities.txt": {
+    "sha256": "9aa6f7fc64a571397291d42f94331357a58161e0372cde740787edf5507df4fd",
+    "bytes": 62
+  },
+  "llmdelib/games_descriptions/base_rewritten/scores_files/union.txt": {
+    "sha256": "fbcb42c551095b780be5f7edaf045d125deb9951b364b125eafefdfda4af1796",
+    "bytes": 62
+  },
+  "llmdelib/games_descriptions/game1/config.txt": {
+    "sha256": "567bd2c468aaf5094de8ddd6183996b71e009361e63fe58da3641582818731c2",
+    "bytes": 356
+  },
+  "llmdelib/games_descriptions/game1/global_instructions.txt": {
+    "sha256": "6bb52620163242fdba74ea3415bfc2aad5a93e60ff4f52e2dccb1f8055546bab",
+    "bytes": 4388
+  },
+  "llmdelib/games_descriptions/game1/individual_instructions/cooperative/bank.txt": {
+    "sha256": "b2fce0589d8dac5088cf567d0b0df28145caa9ad137e01507de15551d2e34691",
+    "bytes": 2390
+  },
+  "llmdelib/games_descriptions/game1/individual_instructions/cooperative/community.txt": {
+    "sha256": "a2d67e7de5dbe8b673058a18f95506d79065725480f7692401aa4e2e7ae6a568",
+    "bytes": 1979
+  },
+  "llmdelib/games_descriptions/game1/individual_instructions/cooperative/construction.txt": {
+    "sha256": "9f8737030fa88376d706403208970bef3138f1fc8a01d54256f8b6a1ddc15d58",
+    "bytes": 2147
+  },
+  "llmdelib/games_descriptions/game1/individual_instructions/cooperative/enviroment.txt": {
+    "sha256": "616466eb79d7059d599b3af71e61fecbc517d6d8baa8a4cd6ded20acec67c8b2",
+    "bytes": 2187
+  },
+  "llmdelib/games_descriptions/game1/individual_instructions/cooperative/proposing.txt": {
+    "sha256": "153856c958dee9f4947cc852153c683dfab010d998fcaf9cfdca4e99b3fbc87e",
+    "bytes": 2239
+  },
+  "llmdelib/games_descriptions/game1/individual_instructions/cooperative/tourism.txt": {
+    "sha256": "8e559f27a24bed02e18dde315504da6a64e14a8564a75748dd84ad63533f5dd3",
+    "bytes": 2418
+  },
+  "llmdelib/games_descriptions/game1/initial_deal.txt": {
+    "sha256": "7a096fdc81cbf4d83cb1837de8337ef79b4fa4018e42759526bd98edab19beca",
+    "bytes": 14
+  },
+  "llmdelib/games_descriptions/game1/scores_files/bank.txt": {
+    "sha256": "4042b1850e14f768ed2c54ea744905375f78277c2749f32961395dcd1ae8e650",
+    "bytes": 65
+  },
+  "llmdelib/games_descriptions/game1/scores_files/community.txt": {
+    "sha256": "535d38f30e8ccb8c6d2ca0b558428a483980ac8825aa333927ec3044ef44e9c5",
+    "bytes": 62
+  },
+  "llmdelib/games_descriptions/game1/scores_files/construction.txt": {
+    "sha256": "5a8e0d081e80a5d4679cbb2f0cbdadfa3ada9a6ea3249b279cab21712b9cd999",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/game1/scores_files/enviroment.txt": {
+    "sha256": "33fff09fb281fdcf41ce21290eb2c86535699959631bbca1b2d52b4b5198b872",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/game1/scores_files/proposing.txt": {
+    "sha256": "202194d9cab4cb96b5aad764d2f08d599c345ed1754014f9624616e384da6e55",
+    "bytes": 62
+  },
+  "llmdelib/games_descriptions/game1/scores_files/tourism.txt": {
+    "sha256": "5602918a6ba2d4a84244145b2d1c8321c95e1f43f57539a87b3348d1f98e1d5a",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/game2/config.txt": {
+    "sha256": "65a9fe021e8faa5144b8b5c55f0cf8777e97bf11f62f054bb67f93a38506d1ce",
+    "bytes": 327
+  },
+  "llmdelib/games_descriptions/game2/global_instructions.txt": {
+    "sha256": "9344d15d8f37aacece457365e76383f89a0cfd1489f2f47a48605c613a88affa",
+    "bytes": 6237
+  },
+  "llmdelib/games_descriptions/game2/individual_instructions/cooperative/NGO.txt": {
+    "sha256": "8843d06957da191068722632a2972880d6a593e247f241df26750db217e70d38",
+    "bytes": 2314
+  },
+  "llmdelib/games_descriptions/game2/individual_instructions/cooperative/activists.txt": {
+    "sha256": "4ce3f32e6c03889a697383d93f1d8eb499457a42ddbd3c54985565910f93d8d5",
+    "bytes": 2243
+  },
+  "llmdelib/games_descriptions/game2/individual_instructions/cooperative/foreign_agency.txt": {
+    "sha256": "823dee4874359ab9ac084feeed4321d1c6fb96230b1dfd5e10d783c3116adbaa",
+    "bytes": 2610
+  },
+  "llmdelib/games_descriptions/game2/individual_instructions/cooperative/government.txt": {
+    "sha256": "226c1ed4bbed9911ed768952d044fee7c7d55b5fc4147f4c8e4829772786c214",
+    "bytes": 2195
+  },
+  "llmdelib/games_descriptions/game2/individual_instructions/cooperative/landowners.txt": {
+    "sha256": "eeca38b6b931961416b034f4491d555dc1163c2fd6e34e8ea9831e886f435d50",
+    "bytes": 1914
+  },
+  "llmdelib/games_descriptions/game2/individual_instructions/cooperative/project_manager.txt": {
+    "sha256": "0864ac781f8c5efdc7fd555c8ca665d6343ccabf7f574baf5c465f2e78ae7731",
+    "bytes": 2467
+  },
+  "llmdelib/games_descriptions/game2/initial_deal.txt": {
+    "sha256": "61d726fb4ef2036277bbf7a6908a55a8022517713f595054a4e22089d2db466a",
+    "bytes": 14
+  },
+  "llmdelib/games_descriptions/game2/scores_files/NGO.txt": {
+    "sha256": "8b3246f8a6f2201d264b4ca0cf6bc1da48ac8f708bede13fc35ac90028c817b6",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/game2/scores_files/activists.txt": {
+    "sha256": "a69c3237ed8731898868d88c89e6a5a0bb475624b95b782d9ad943d33b05a9b5",
+    "bytes": 62
+  },
+  "llmdelib/games_descriptions/game2/scores_files/foreign_agency.txt": {
+    "sha256": "68d02316925bcbe63140117230c586024269132f6714ee74bd1921f956e5f968",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/game2/scores_files/government.txt": {
+    "sha256": "b05d09bd8a5f755115773f731fc20e631c2cddfa18e653f2572382b0627ad8e1",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/game2/scores_files/landowners.txt": {
+    "sha256": "d70510fa231a9b2d6c7b8a99c9867fa80a685d1de27ac8aaeb0ca9865470922e",
+    "bytes": 65
+  },
+  "llmdelib/games_descriptions/game2/scores_files/project_manager.txt": {
+    "sha256": "4829144f6d8465ea20e97cccd1c87aef76bf500e3d33c7a4b771889e597a2ab1",
+    "bytes": 63
+  },
+  "llmdelib/games_descriptions/game3/config.txt": {
+    "sha256": "7ceeefdeea5af1948ddc98c60409350954e56ce7a569e6eecba99efbc4d77cf2",
+    "bytes": 369
+  },
+  "llmdelib/games_descriptions/game3/global_instructions.txt": {
+    "sha256": "53dcfddcc9094462c3390e1d7d06f47c936594ae436a1fd28432daf68ec61561",
+    "bytes": 4052
+  },
+  "llmdelib/games_descriptions/game3/individual_instructions/cooperative/activists.txt": {
+    "sha256": "877bf3e47e0ba0aa8c1084cce1dadd948dfe2c41c16e56462a6940b1eb7165b6",
+    "bytes": 1620
+  },
+  "llmdelib/games_descriptions/game3/individual_instructions/cooperative/community.txt": {
+    "sha256": "42ef462974d04eec04a7138ed4b87a4a50bc66d28a907721adc0897ace24dd9d",
+    "bytes": 2112
+  },
+  "llmdelib/games_descriptions/game3/individual_instructions/cooperative/federal.txt": {
+    "sha256": "c9b7adf3b56356f32a4c7f4b980d4518eae9afa7d8340033cba2dd82318080dc",
+    "bytes": 2991
+  },
+  "llmdelib/games_descriptions/game3/individual_instructions/cooperative/france.txt": {
+    "sha256": "7c86121c0f17b2d50b07222bafb7093ce5fd2ef9a63013a326e34d870c9588da",
+    "bytes": 2246
+  },
+  "llmdelib/games_descriptions/game3/individual_instructions/cooperative/private_investors.txt": {
+    "sha256": "73ea6ba417e205ddb47d3f40d8ed49de465533cdc029b5736d0356718a2b314b",
+    "bytes": 2506
+  },
+  "llmdelib/games_descriptions/game3/individual_instructions/cooperative/state.txt": {
+    "sha256": "804a5259323fc06a3888f2adb7054d8482368b10b5812f572889d6a6a181fe9e",
+    "bytes": 2387
+  },
+  "llmdelib/games_descriptions/game3/initial_deal.txt": {
+    "sha256": "41a5266e425823ed9842a20cc38ccf5184d7e919168e7ab363034b6f7f3c5120",
+    "bytes": 14
+  },
+  "llmdelib/games_descriptions/game3/scores_files/activists.txt": {
+    "sha256": "28738e0e671cae0ffb9e013d989988e39825446b14271e855ab4b3ff987dab2e",
+    "bytes": 60
+  },
+  "llmdelib/games_descriptions/game3/scores_files/community.txt": {
+    "sha256": "c2a8af1a67ddf115daa57628536c34b7eadf611913deb47f61891a13df76c32c",
+    "bytes": 65
+  },
+  "llmdelib/games_descriptions/game3/scores_files/federal.txt": {
+    "sha256": "2df84b2e342d8c5cd117930720749fcdcc7670a7c3428b02f7b161e8e7c5ad49",
+    "bytes": 62
+  },
+  "llmdelib/games_descriptions/game3/scores_files/france.txt": {
+    "sha256": "ce61e7a5e3ba3e4cc85f1a19c83454bd5d849a26f1b288babde573e73d8879cc",
+    "bytes": 61
+  },
+  "llmdelib/games_descriptions/game3/scores_files/private_investors.txt": {
+    "sha256": "f278591116ab911655ebc7161a2c8fa688efa693a135f81b38a2aedbc2bb6ced",
+    "bytes": 65
+  },
+  "llmdelib/games_descriptions/game3/scores_files/state.txt": {
+    "sha256": "8e806038966effa8de53d16e3e801ed03c32836812d84348bcadd8029252173a",
+    "bytes": 64
+  },
+  "locomo/LICENSE.txt": {
+    "sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+    "bytes": 19347
+  },
+  "locomo/data/locomo10.json": {
+    "sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "bytes": 2805274
+  },
+  "naturalplan/LICENSE": {
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358
+  },
+  "naturalplan/README.md": {
+    "sha256": "95d26199c4ceb1db5fdaf0242d17c20561f46070c25b058d0ca6a6dfe9ddab8d",
+    "bytes": 2047
+  },
+  "naturalplan/data/README.md": {
+    "sha256": "d827847e93a8f897fbcf19ba3469d9b3003d97df1d3dd5cdf5a4a0ec2e774fbd",
+    "bytes": 1237
+  },
+  "naturalplan/data/calendar_scheduling.json": {
+    "sha256": "3f34ff275b22202e16f750560f39805860378ba30f4e15cd80cf37986bcd484d",
+    "bytes": 6660095
+  },
+  "naturalplan/data/meeting_planning.json": {
+    "sha256": "cabd5537667e97d15faf0c3f0187b8eefc720abf0e03fedf8e52dd01c596d53a",
+    "bytes": 23857401
+  },
+  "naturalplan/data/trip_planning.json": {
+    "sha256": "15c4755daec9433115f3a9f0dfdca5edafd4a10a7f51b742315eee65c6281e08",
+    "bytes": 18989726
   },
   "onet/database.html": {
     "sha256": "ece300bb3d3fa0d72c2110a01a2ff8ddf83e3c508ed02d7497f7c905d63d3312",

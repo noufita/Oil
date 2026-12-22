@@ -1,6 +1,6 @@
 # Data gap analysis
 
-Your earlier plan, split manifests, checksums and gap analysis were **not present** in this repository or any place this work could reach. This analysis starts from the project brief. Compare it with your earlier one before replacing anything.
+The earlier gap analysis is kept in `previous_work/`. Its gaps 1 to 5 still stand. This file updates them after the V1 build.
 
 ## Most important gaps
 
@@ -15,17 +15,19 @@ Your earlier plan, split manifests, checksums and gap analysis were **not presen
 | 7 | Rules are shared by train and test | Synthetic test scores overstate ability | Human labels, private families |
 | 8 | Tool calling has 12 situation classes | Narrow coverage | ToolBench subset after licence decision; new situation classes |
 | 9 | Opportunity fields beyond skills have no human labels | Only synthetic text covers deadlines, hours, eligibility | Annotate 100 real postings |
+| 10 | Few hiring-privacy cases and dishonest counterparts | The earlier plan asked for 60-100 hiring-privacy cases. PrivacyLens has 27 | Team writes them in the PrivacyLens format: salary, reason for leaving, other offers, references |
+| 11 | No consented hackathon outcomes | Team quality cannot be measured | Volunteers from one or two events, with opt-in consent, as the earlier plan describes |
 
 ## Sizes: what is realistic
 
 | Collection | Now (usable train) | Proposed pilot target | Reason |
 |---|---|---|---|
-| Skill extraction | 3,705 sentences | keep | Clean and expert-labelled. Measure the learning curve first |
+| Skill extraction | 3,617 sentences | keep | Clean and expert-labelled. Measure the learning curve first |
 | Opportunity extraction | 97 real + 64 synthetic | +100 annotated real postings | Real text matters more than volume |
 | Recruitment relevance | 517 rule-labelled | +200 human pairs | Needed to know if the rules match people |
 | Team formation | 48 | 48 to 100 | The optimiser gives unlimited labels, but variety is limited by profiles |
 | Mandate decisions | 304 | keep until kappa is known | More rows of an unverified rule add nothing |
-| Two-party dialogue | 2,551 | keep | Enough for next-act prediction. Rare acts are the limit |
+| Two-party dialogue | 1,695 | keep | Enough for next-act prediction. Rare acts are the limit |
 | Multi-party | 36 instances, 135 human meetings | +20 role-played negotiations | No source has both payoffs and language |
 | Tool calling | 224 | +8 situation classes, about 20 each | Breadth before depth |
 | Memory | 72 | +6 case types | Six wordings repeat today |

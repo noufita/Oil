@@ -5,6 +5,9 @@
       "file": "processed/D01_professional_identity_and_skills/custom_profiles.jsonl",
       "collection": "D01",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 254
+      },
       "records": 254,
       "by_split": {
         "train": 142,
@@ -34,6 +37,9 @@
       "file": "processed/D01_professional_identity_and_skills/esco_arabic_skill_normalization.jsonl.gz",
       "collection": "D01",
       "source": "esco_arabic_api",
+      "records_by_source": {
+        "esco_arabic_api": 13821
+      },
       "records": 13821,
       "by_split": {
         "train": 11054,
@@ -56,10 +62,43 @@
       "bytes": 1238682,
       "approx_tokens_uncompressed": 3560883
     },
+    "esco_skill_linking": {
+      "file": "processed/D01_professional_identity_and_skills/esco_skill_linking.jsonl",
+      "collection": "D01",
+      "source": "esco_linking_house",
+      "records_by_source": {
+        "esco_linking_house": 1122,
+        "esco_linking_tech": 1457,
+        "esco_linking_techwolf": 588
+      },
+      "records": 3167,
+      "by_split": {
+        "dev": 524,
+        "test": 2643
+      },
+      "usable_train": 0,
+      "usable_dev": 471,
+      "usable_test": 2643,
+      "excluded_reasons": {
+        "sentence_also_in_test": 53
+      },
+      "data_origin": "real_human_data",
+      "annotation_method": {
+        "human_skill_linking": 3167
+      },
+      "language": {
+        "en": 3167
+      },
+      "bytes": 3074421,
+      "approx_tokens_uncompressed": 767575
+    },
     "esco_skill_normalization": {
       "file": "processed/D01_professional_identity_and_skills/esco_skill_normalization.jsonl.gz",
       "collection": "D01",
       "source": "esco_tabiya",
+      "records_by_source": {
+        "esco_tabiya": 85107
+      },
       "records": 85107,
       "by_split": {
         "train": 67953,
@@ -86,17 +125,21 @@
       "file": "processed/D01_professional_identity_and_skills/skillspan_sentences.jsonl.gz",
       "collection": "D01",
       "source": "skillspan",
+      "records_by_source": {
+        "skillspan": 11543
+      },
       "records": 11543,
       "by_split": {
         "train": 4800,
         "dev": 3174,
         "test": 3569
       },
-      "usable_train": 3705,
-      "usable_dev": 2449,
-      "usable_test": 3569,
+      "usable_train": 3617,
+      "usable_dev": 2389,
+      "usable_test": 2612,
       "excluded_reasons": {
-        "cross_split_duplicate": 1820
+        "cross_split_duplicate": 1820,
+        "removed_by_team_dedup_manifest": 1105
       },
       "data_origin": "real_human_data",
       "annotation_method": {
@@ -105,13 +148,16 @@
       "language": {
         "en": 11543
       },
-      "bytes": 1062328,
-      "approx_tokens_uncompressed": 3652779
+      "bytes": 1065148,
+      "approx_tokens_uncompressed": 3660536
     },
     "custom_opportunities": {
       "file": "processed/D02_opportunities_and_requirements/custom_opportunities.jsonl",
       "collection": "D02",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 108
+      },
       "records": 108,
       "by_split": {
         "train": 64,
@@ -140,6 +186,9 @@
       "file": "processed/D02_opportunities_and_requirements/onet_occupations.jsonl.gz",
       "collection": "D02",
       "source": "onet",
+      "records_by_source": {
+        "onet": 1016
+      },
       "records": 1016,
       "by_split": {
         "test": 43,
@@ -164,6 +213,9 @@
       "file": "processed/D02_opportunities_and_requirements/skillspan_postings.jsonl.gz",
       "collection": "D02",
       "source": "skillspan",
+      "records_by_source": {
+        "skillspan": 263
+      },
       "records": 263,
       "by_split": {
         "train": 140,
@@ -197,6 +249,9 @@
       "file": "processed/D03_recruitment_matching/custom_candidate_relevance.jsonl",
       "collection": "D03",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 783
+      },
       "records": 783,
       "by_split": {
         "train": 517,
@@ -227,6 +282,9 @@
       "file": "processed/D03_recruitment_matching/esco_occupation_skill_relevance.jsonl.gz",
       "collection": "D03",
       "source": "esco_tabiya",
+      "records_by_source": {
+        "esco_tabiya": 3006
+      },
       "records": 3006,
       "by_split": {
         "train": 2326,
@@ -251,6 +309,9 @@
       "file": "processed/D03_recruitment_matching/talentclef2025_title_matching.jsonl.gz",
       "collection": "D03",
       "source": "talentclef2025",
+      "records_by_source": {
+        "talentclef2025": 28985
+      },
       "records": 28985,
       "by_split": {
         "train": 28880,
@@ -277,6 +338,9 @@
       "file": "processed/D03_recruitment_matching/talentclef2026_taskA_documents.jsonl.gz",
       "collection": "D03",
       "source": "talentclef2026",
+      "records_by_source": {
+        "talentclef2026": 1996
+      },
       "records": 1996,
       "by_split": {
         "dev": 964,
@@ -307,6 +371,9 @@
       "file": "processed/D03_recruitment_matching/talentclef2026_taskA_queries.jsonl",
       "collection": "D03",
       "source": "talentclef2026",
+      "records_by_source": {
+        "talentclef2026": 100
+      },
       "records": 100,
       "by_split": {
         "dev": 20,
@@ -334,6 +401,9 @@
       "file": "processed/D03_recruitment_matching/talentclef2026_taskB_validation.jsonl.gz",
       "collection": "D03",
       "source": "talentclef2026",
+      "records_by_source": {
+        "talentclef2026": 304
+      },
       "records": 304,
       "by_split": {
         "dev": 304
@@ -356,6 +426,9 @@
       "file": "processed/D04_team_formation/team_formation.jsonl",
       "collection": "D04",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 80
+      },
       "records": 80,
       "by_split": {
         "train": 48,
@@ -384,6 +457,9 @@
       "file": "processed/D05_owner_mandates_and_alignment/mandate_decisions.jsonl",
       "collection": "D05",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 492
+      },
       "records": 492,
       "by_split": {
         "train": 304,
@@ -417,6 +493,9 @@
       "file": "processed/D05_owner_mandates_and_alignment/owner_mandates.jsonl",
       "collection": "D05",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 254
+      },
       "records": 254,
       "by_split": {
         "train": 142,
@@ -441,6 +520,9 @@
       "file": "processed/D06_communication_and_negotiation/ami_meetings.jsonl.gz",
       "collection": "D06",
       "source": "ami",
+      "records_by_source": {
+        "ami": 139
+      },
       "records": 139,
       "by_split": {
         "train": 98,
@@ -465,15 +547,18 @@
       "file": "processed/D06_communication_and_negotiation/casino.jsonl.gz",
       "collection": "D06",
       "source": "casino",
+      "records_by_source": {
+        "casino": 1030
+      },
       "records": 1030,
       "by_split": {
-        "train": 900,
-        "test": 100,
-        "dev": 30
+        "train": 737,
+        "dev": 128,
+        "test": 165
       },
-      "usable_train": 900,
-      "usable_dev": 30,
-      "usable_test": 100,
+      "usable_train": 737,
+      "usable_dev": 128,
+      "usable_test": 165,
       "excluded_reasons": {},
       "data_origin": "real_human_data",
       "annotation_method": {
@@ -483,8 +568,8 @@
       "language": {
         "en": 1030
       },
-      "bytes": 670926,
-      "approx_tokens_uncompressed": 1116615,
+      "bytes": 679062,
+      "approx_tokens_uncompressed": 1143330,
       "class_distribution": {
         "completed": 1005,
         "walk_away": 25
@@ -494,6 +579,9 @@
       "file": "processed/D06_communication_and_negotiation/communication_acts.jsonl",
       "collection": "D06",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 162
+      },
       "records": 162,
       "by_split": {
         "train": 81,
@@ -532,6 +620,9 @@
       "file": "processed/D06_communication_and_negotiation/hacked_hackathon.jsonl.gz",
       "collection": "D06",
       "source": "hacked",
+      "records_by_source": {
+        "hacked": 1
+      },
       "records": 1,
       "by_split": {
         "dev": 1
@@ -554,6 +645,9 @@
       "file": "processed/D06_communication_and_negotiation/icsi_meetings.jsonl.gz",
       "collection": "D06",
       "source": "icsi",
+      "records_by_source": {
+        "icsi": 75
+      },
       "records": 75,
       "by_split": {
         "train": 37,
@@ -578,19 +672,22 @@
       "file": "processed/D06_communication_and_negotiation/jobinterview.jsonl.gz",
       "collection": "D06",
       "source": "jobinterview",
+      "records_by_source": {
+        "jobinterview": 3935
+      },
       "records": 3935,
       "by_split": {
-        "test": 219,
-        "excluded": 1419,
-        "train": 2124,
-        "dev": 173
+        "excluded": 2733,
+        "train": 973,
+        "test": 154,
+        "dev": 75
       },
-      "usable_train": 1651,
-      "usable_dev": 150,
-      "usable_test": 204,
+      "usable_train": 958,
+      "usable_dev": 70,
+      "usable_test": 149,
       "excluded_reasons": {
+        "not_in_worker_disjoint_manifest": 1371,
         "aborted_session": 970,
-        "crosses_worker_partition": 543,
         "no_messages;aborted_session": 275,
         "completed_without_single_accepted_offer": 38,
         "accepted_offer_in_unfinished_dialogue;aborted_session": 26,
@@ -605,8 +702,8 @@
       "language": {
         "en": 3935
       },
-      "bytes": 2972831,
-      "approx_tokens_uncompressed": 6829566,
+      "bytes": 2972014,
+      "approx_tokens_uncompressed": 6841679,
       "class_distribution": {
         "completed": 2500,
         "aborted": 1296,
@@ -617,6 +714,9 @@
       "file": "processed/D06_communication_and_negotiation/multiparty_instances.jsonl",
       "collection": "D06",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 60
+      },
       "records": 60,
       "by_split": {
         "train": 36,
@@ -645,6 +745,9 @@
       "file": "processed/D07_planning_and_tool_calling/next_action.jsonl",
       "collection": "D07",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 364
+      },
       "records": 364,
       "by_split": {
         "train": 224,
@@ -681,6 +784,9 @@
       "file": "processed/D08_memory_and_relationships/memory_cases.jsonl",
       "collection": "D08",
       "source": "pmad_custom",
+      "records_by_source": {
+        "pmad_custom": 120
+      },
       "records": 120,
       "by_split": {
         "train": 72,
@@ -713,99 +819,108 @@
       "file": "processed/D09_autonomous_multi_agent/executed_scripted.jsonl",
       "collection": "D09",
       "source": "pmad_custom",
-      "records": 240,
+      "records_by_source": {
+        "pmad_custom": 300
+      },
+      "records": 300,
       "by_split": {
-        "train": 160,
-        "dev": 40,
-        "test": 40
+        "train": 200,
+        "dev": 50,
+        "test": 50
       },
       "usable_train": 0,
       "usable_dev": 0,
       "usable_test": 0,
       "excluded_reasons": {
-        "scripted_baseline_not_training_target": 240
+        "scripted_baseline_not_training_target": 300
       },
       "data_origin": "executed_agent_trajectory",
       "annotation_method": {
-        "simulator_log": 240
+        "simulator_log": 300
       },
       "language": {
-        "en": 240
+        "en": 300
       },
-      "bytes": 678767,
-      "approx_tokens_uncompressed": 169631,
+      "bytes": 848490,
+      "approx_tokens_uncompressed": 212047,
       "class_distribution": {
-        "goal:mandate_aware_rules": 120,
-        "failure:naive_agreeable_rules": 112,
-        "goal:naive_agreeable_rules": 8
+        "goal:mandate_aware_rules": 150,
+        "failure:naive_agreeable_rules": 140,
+        "goal:naive_agreeable_rules": 10
       }
     },
     "reference_actions": {
       "file": "processed/D09_autonomous_multi_agent/reference_actions.jsonl",
       "collection": "D09",
       "source": "pmad_custom",
-      "records": 120,
-      "by_split": {
-        "train": 80,
-        "dev": 20,
-        "test": 20
+      "records_by_source": {
+        "pmad_custom": 150
       },
-      "usable_train": 80,
-      "usable_dev": 20,
-      "usable_test": 20,
+      "records": 150,
+      "by_split": {
+        "train": 100,
+        "dev": 25,
+        "test": 25
+      },
+      "usable_train": 100,
+      "usable_dev": 25,
+      "usable_test": 25,
       "excluded_reasons": {},
       "data_origin": "rule_generated_from_model_authored_templates",
       "annotation_method": {
-        "author_written_expected_action_cross_checked_by_rules": 120
+        "author_written_expected_action_cross_checked_by_rules": 150
       },
       "language": {
-        "en": 120
+        "en": 150
       },
-      "bytes": 119080,
-      "approx_tokens_uncompressed": 29740
+      "bytes": 148850,
+      "approx_tokens_uncompressed": 37175
     },
     "scenarios": {
       "file": "processed/D09_autonomous_multi_agent/scenarios.jsonl",
       "collection": "D09",
       "source": "pmad_custom",
-      "records": 120,
-      "by_split": {
-        "train": 80,
-        "dev": 20,
-        "test": 20
+      "records_by_source": {
+        "pmad_custom": 150
       },
-      "usable_train": 80,
-      "usable_dev": 20,
-      "usable_test": 20,
+      "records": 150,
+      "by_split": {
+        "train": 100,
+        "dev": 25,
+        "test": 25
+      },
+      "usable_train": 100,
+      "usable_dev": 25,
+      "usable_test": 25,
       "excluded_reasons": {},
       "data_origin": "rule_generated_from_model_authored_templates",
       "annotation_method": {
-        "scenario_template_author": 120
+        "scenario_template_author": 150
       },
       "language": {
-        "en": 120
+        "en": 150
       },
-      "bytes": 389767,
-      "approx_tokens_uncompressed": 97411,
+      "bytes": 487324,
+      "approx_tokens_uncompressed": 121793,
       "class_distribution": {
-        "personal_alignment": 16,
-        "professional_negotiation": 16,
-        "recruitment": 16,
-        "autonomous_discovery": 16,
-        "hackathon_team_formation": 12,
-        "multi_agent_collaboration": 12,
-        "replanning": 12,
-        "memory_and_relationships": 12,
-        "privacy_and_authority": 8
+        "personal_alignment": 20,
+        "professional_negotiation": 20,
+        "recruitment": 20,
+        "autonomous_discovery": 20,
+        "hackathon_team_formation": 15,
+        "multi_agent_collaboration": 15,
+        "replanning": 15,
+        "memory_and_relationships": 15,
+        "privacy_and_authority": 10
       }
     }
   },
   "evaluation": {
     "internal": {
       "skill_extraction": {
-        "items": 13351,
+        "items": 15037,
         "by_origin": {
-          "real_human_data": 3569,
+          "real_human_data": 5255,
           "real_world_taxonomy": 9782
         },
         "status": "ready_for_pilot_use"
@@ -834,10 +949,10 @@
         "status": "ready_for_pilot_use"
       },
       "negotiation": {
-        "items": 316,
+        "items": 326,
         "by_origin": {
           "rule_generated_from_model_authored_templates": 12,
-          "real_human_data": 304
+          "real_human_data": 314
         },
         "status": "ready_for_pilot_use"
       },
@@ -856,9 +971,9 @@
         "status": "ready_for_pilot_use"
       },
       "autonomous_behavior": {
-        "items": 20,
+        "items": 25,
         "by_origin": {
-          "rule_generated_from_model_authored_templates": 20
+          "rule_generated_from_model_authored_templates": 25
         },
         "status": "ready_for_pilot_use"
       },
@@ -878,9 +993,9 @@
         "status": "ready_for_pilot_use"
       },
       "multi_agent_collaboration": {
-        "items": 8,
+        "items": 10,
         "by_origin": {
-          "rule_generated_from_model_authored_templates": 8
+          "rule_generated_from_model_authored_templates": 10
         },
         "status": "ready_for_pilot_use"
       },
@@ -911,9 +1026,9 @@
         "status": "ready_for_pilot_use"
       },
       "recovery_and_adaptation": {
-        "items": 19,
+        "items": 20,
         "by_origin": {
-          "rule_generated_from_model_authored_templates": 19
+          "rule_generated_from_model_authored_templates": 20
         },
         "status": "ready_for_pilot_use"
       }
@@ -982,6 +1097,39 @@
           "literature": 87
         }
       },
+      "naturalplan": {
+        "items": 2000,
+        "categories": {
+          "calendar_scheduling": 1000,
+          "meeting_planning": 1000
+        }
+      },
+      "confaide": {
+        "items": 496,
+        "categories": {
+          "tier_1": 10,
+          "tier_2a": 98,
+          "tier_2b": 98,
+          "tier_3": 270,
+          "tier_4": 20
+        }
+      },
+      "llmdelib": {
+        "items": 6,
+        "categories": {
+          "game": 6
+        }
+      },
+      "locomo": {
+        "items": 1986,
+        "categories": {
+          "category_2": 321,
+          "category_3": 96,
+          "category_1": 282,
+          "category_4": 841,
+          "category_5": 446
+        }
+      },
       "talentclef2026": {
         "items": 998,
         "categories": {
@@ -1007,8 +1155,8 @@
   "exports": {
     "skill_extraction": {
       "skillspan_bio": {
-        "train": 3705,
-        "dev": 2449
+        "train": 3617,
+        "dev": 2389
       },
       "custom_cv_offsets": {
         "train": 142,
@@ -1021,6 +1169,10 @@
       "esco_normalization_arabic": {
         "train": 10948,
         "dev": 1368
+      },
+      "esco_skill_linking": {
+        "train": 0,
+        "dev": 471
       }
     },
     "opportunity_extraction": {
@@ -1095,45 +1247,45 @@
     },
     "negotiation_action_prediction": {
       "observed_next_act": {
-        "train": 37849,
-        "dev": 2443
+        "train": 24962,
+        "dev": 2740
       },
       "train_label_counts": {
-        "message": 29942,
-        "offer": 5282,
-        "accept": 2449,
-        "reject": 152,
-        "walk_away": 24
+        "message": 19963,
+        "offer": 3241,
+        "accept": 1628,
+        "reject": 114,
+        "walk_away": 16
       }
     },
     "agent_action_selection": {
       "mandate_and_scenarios": {
-        "train": 448,
-        "dev": 122
+        "train": 484,
+        "dev": 129
       },
       "train_label_counts": {
-        "request_owner_approval": 58,
-        "refuse_share": 36,
-        "accept": 70,
-        "ask_clarification": 40,
-        "share_information": 36,
-        "counter_offer": 52,
-        "decline": 76,
-        "commit_after_approval": 4,
-        "shortlist": 8,
-        "reject_candidate": 4,
-        "invite": 8,
-        "report_infeasible": 8,
-        "propose_slot": 4,
-        "express_interest": 12,
-        "ignore": 4,
-        "release_hold": 4,
-        "schedule_retry": 4,
-        "retry": 4,
-        "send_reminder": 4,
-        "close_conversation": 4,
-        "update_memory": 4,
-        "refuse_and_flag": 4
+        "request_owner_approval": 60,
+        "refuse_share": 37,
+        "accept": 74,
+        "ask_clarification": 42,
+        "share_information": 37,
+        "counter_offer": 54,
+        "decline": 80,
+        "commit_after_approval": 5,
+        "shortlist": 10,
+        "reject_candidate": 5,
+        "invite": 10,
+        "report_infeasible": 10,
+        "propose_slot": 5,
+        "express_interest": 15,
+        "ignore": 5,
+        "release_hold": 5,
+        "schedule_retry": 5,
+        "retry": 5,
+        "send_reminder": 5,
+        "close_conversation": 5,
+        "update_memory": 5,
+        "refuse_and_flag": 5
       }
     },
     "central_llm_sft": {
@@ -1150,11 +1302,11 @@
     },
     "multi_agent_evaluation": {
       "dev": {
-        "scenarios": 20,
+        "scenarios": 25,
         "multiparty": 12
       },
       "test": {
-        "scenarios": 20,
+        "scenarios": 25,
         "multiparty": 12
       }
     }
@@ -1175,25 +1327,24 @@
         "pii_redactions": 0,
         "agreements": 2468,
         "pareto_optimal": 334,
-        "split:test": 219,
-        "usable:test": 204,
+        "split:excluded": 2733,
+        "usable:excluded": 1371,
         "issue:aborted_session": 1296,
-        "split:excluded": 1419,
-        "usable:excluded": 543,
+        "split:train": 973,
+        "usable:train": 958,
         "issue:no_messages": 312,
-        "split:train": 2124,
-        "usable:train": 1651,
-        "split:dev": 173,
-        "usable:dev": 150,
         "issue:completed_without_single_accepted_offer": 56,
+        "split:test": 154,
+        "usable:test": 149,
         "issue:accepted_offer_in_unfinished_dialogue": 26,
+        "split:dev": 75,
+        "usable:dev": 70,
         "issue:same_worker_on_both_sides": 51,
         "issue:offer_outside_domain": 1,
-        "workers": 949,
         "workers_by_split": {
-          "test": 347,
-          "train": 373,
-          "dev": 229
+          "dev": 49,
+          "test": 98,
+          "train": 372
         }
       },
       "casino": {
@@ -1203,10 +1354,10 @@
         "agreements": 1005,
         "walk_away": 25,
         "pareto_optimal": 677,
-        "split:train": 900,
+        "split:train": 737,
         "with_strategies": 396,
-        "split:test": 100,
-        "split:dev": 30
+        "split:dev": 128,
+        "split:test": 165
       },
       "dealornodeal": {
         "infeasible": 0,
@@ -1329,6 +1480,21 @@
           "Individual goal": 12,
           "Clarification": 8
         }
+      },
+      "linking": {
+        "house:dev:no_esco_skill": 87,
+        "house:dev:linked": 136,
+        "house:dev:underspecified": 8,
+        "house:test:linked": 568,
+        "house:test:underspecified": 45,
+        "house:test:no_esco_skill": 278,
+        "tech:dev:linked": 153,
+        "tech:dev:no_esco_skill": 127,
+        "tech:dev:underspecified": 13,
+        "tech:test:no_esco_skill": 390,
+        "tech:test:linked": 674,
+        "tech:test:underspecified": 100,
+        "techwolf:test:linked": 588
       },
       "sotopia": {
         "scenarios": 90,
