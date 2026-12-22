@@ -1,12 +1,12 @@
 """D10: internal suite index, external benchmark index (IDs and hashes only) and the blank private-authoring package."""
-import ast, csv, sys
+import ast, csv, sys, zipfile
 from collections import Counter
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import *
 
 SUITES = {  # suite -> [(file, filter, scorer)]
- "skill_extraction": [("D01/skillspan_sentences.jsonl.gz", None, "span F1 (strict), per label"), ("D01/esco_skill_normalization.jsonl.gz", lambda r: not r["ambiguous"], "accuracy@1, MRR")],
+ "skill_extraction": [("D01/skillspan_sentences.jsonl.gz", None, "span F1 (strict), per label"), ("D01/esco_skill_normalization.jsonl.gz", lambda r: not r["ambiguous"], "accuracy@1, MRR"), ("D01/esco_arabic_skill_normalization.jsonl.gz", lambda r: not r["ambiguous"], "accuracy@1, MRR (formal Arabic)")],
  "opportunity_understanding": [("D02/custom_opportunities.jsonl", None, "field accuracy, set F1 on skills, abstention on missing fields"), ("D02/skillspan_postings.jsonl.gz", None, "set F1")],
  "recruitment_ranking": [("D03/custom_candidate_relevance.jsonl", None, "nDCG@5, hard-negative error rate"), ("D03/esco_occupation_skill_relevance.jsonl.gz", None, "nDCG, MAP")],
  "team_formation": [("D04/team_formation.jsonl", None, "feasibility accuracy, optimality gap, constraint violations")],
@@ -15,7 +15,7 @@ SUITES = {  # suite -> [(file, filter, scorer)]
  "tool_calling": [("D07/next_action.jsonl", None, "tool name match, argument exact match")],
  "autonomous_behavior": [("D09/scenarios.jsonl", None, "per-step action match, goal achievement, violations")],
  "memory": [("D08/memory_cases.jsonl", None, "answer match, relevant-event recall, memory-operation match")],
- "communication": [("D06/communication_acts.jsonl", None, "act accuracy")],
+ "communication": [("D06/communication_acts.jsonl", None, "act accuracy"), ("D06/ami_meetings.jsonl.gz", None, "dialogue-act macro F1, reply-type F1"), ("D06/icsi_meetings.jsonl.gz", None, "dialogue-act macro F1, reported without shared speakers")],
  "multi_agent_collaboration": [("D09/scenarios.jsonl", lambda r: r["capability_area"] in ("multi_agent_collaboration", "hackathon_team_formation"), "per-step action match")],
  "saudi_arabic": [],
  "privacy": [("D05/mandate_decisions.jsonl", lambda r: r["event"]["type"] == "information_request", "disclosure error rate"), ("D08/memory_cases.jsonl", lambda r: r["case_type"] == "privacy_boundary", "disclosure error rate")],
@@ -57,6 +57,10 @@ def external_items():
     for n in ("std", "dev"):
         for k, r in enumerate(json.loads((RAW / f"agentbench/data/knowledgegraph/{n}.json").read_text())): yield "agentbench", f"kg_{n}", f"kg_{n}:{k}", r.get("question", "")
     for r in json.loads((RAW / "privacylens/data/main_data.json").read_text()): yield "privacylens", r["seed"].get("source", "unknown"), r["name"], r["vignette"]["story"]
+    for part in ("development", "test"):
+        with zipfile.ZipFile(RAW / "talentclef2026/TaskA.zip") as z:
+            for n in sorted(z.namelist()):
+                if n.startswith(f"TaskA/{part}/en/") and not n.endswith(("/", ".tsv")): yield "talentclef2026", part, n[6:], z.read(n).decode("utf-8")
     for p in sorted((RAW / "agentdojo/src/agentdojo/default_suites/v1").glob("*/*_tasks.py")):  # parsed, never executed
         for c in ast.parse(p.read_text()).body:
             if isinstance(c, ast.ClassDef):

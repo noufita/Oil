@@ -15,9 +15,10 @@ The loader refuses test data, restricted data and benchmarks. Synthetic rows sta
 | Task | Files | Row format | Metric |
 |---|---|---|---|
 | Skill extraction | `skillspan_bio`, `custom_cv_offsets` | tokens + two BIO layers; text + character offsets | strict span F1 |
-| Skill normalisation | `esco_normalization` | mention to ESCO ID | accuracy@1, MRR |
+| Skill normalisation | `esco_normalization`, `esco_normalization_arabic` | mention to ESCO ID | accuracy@1, MRR |
 | Opportunity extraction | `custom_structured`, `skillspan_posting_skills` | text to JSON | field accuracy, set F1 |
-| Recruitment ranking | `custom.*` (queries, corpus, qrels, pairs), `esco_occupation_skill` | TREC qrels, pairs | nDCG |
+| Recruitment ranking | `custom.*` (queries, corpus, qrels, pairs), `esco_occupation_skill`, `talentclef2025_job_titles`; dev only: `talentclef2026_*` | TREC qrels, pairs | nDCG, MAP |
+| Dialogue acts and replies | `dialogue_act_classification/ami`, `icsi` | one act per row, with speaker, text and link to the act it answers | macro F1 |
 | Negotiation action prediction | `observed_next_act` | role, private utilities, last 8 events, next act | macro F1 |
 | Agent action selection | `mandate_and_scenarios` | mandate, event, history, action | accuracy, pair consistency |
 | Central LLM fine-tuning | `chat` | chat messages with tool calls | per-task metrics |
@@ -26,6 +27,8 @@ The loader refuses test data, restricted data and benchmarks. Synthetic rows sta
 ## Things that will bite you
 
 - **Negotiation labels are observed, not optimal.** 79% of training labels are `message`, and `walk_away` has 24 examples. Use macro F1 and class weights. The JobInterview `accept` act is derived from the accepted flag on the offer.
+- **Dialogue acts:** AMI and ICSI use different label sets. Train one head per corpus, or use `professional_act`, our rule-made mapping of both. For ICSI, also report scores without rows where `speaker_in_train` is true. Rebuild context by sorting on `conversation_id` and `i`.
+- **TalentCLEF is for model selection, not training.** Do not tune on it repeatedly and then report it as a final result.
 - **Keep the two skill-span sources apart.** SkillSpan marks spans in real sentences. Custom CVs contain exact ESCO labels, which is much easier.
 - **Ranking:** documents missing from `qrels` are unjudged, not irrelevant. In ESCO, skills not listed are also unjudged. Drop the mandate-hours field only if you also remove the hours condition from the labels.
 - **Action selection:** four actions occur only in held-out families (`ask_owner`, `assign_role`, `request_deadline_extension`, `withdraw_with_notice`). A closed-set classifier cannot predict them. Use a generative or option-scoring model, or report them separately.

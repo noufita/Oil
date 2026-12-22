@@ -1,4 +1,8 @@
 {
+  "README.md": {
+    "sha256": "69a185923cb70aa0cba0ec44ecbf13c07cccf9336c7419b6e266ce95f6acaa0d",
+    "bytes": 153
+  },
   "a2a/LICENSE": {
     "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "bytes": 11358
@@ -74,6 +78,10 @@
   "agentdojo/src/agentdojo/default_suites/v1/workspace/user_tasks.py": {
     "sha256": "d2a550b812b7f40ee2dea17ac19d44f2dd063d103524118216b563eca6e44171",
     "bytes": 55415
+  },
+  "ami/ami_public_manual_1.6.2.zip": {
+    "sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+    "bytes": 22887865
   },
   "bfcl/LICENSE": {
     "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
@@ -435,6 +443,10 @@
     "sha256": "5ad7df00b8bc4b1fff565cb4dc38b23afc7874c496b0ed2e1c58c232326ff996",
     "bytes": 468508
   },
+  "esco_arabic_api/labels_ar.jsonl": {
+    "sha256": "81e71135d93602b55977ec1dc55b76c41068b2a1a23c9a586a74c23e50f2e3cd",
+    "bytes": 13419608
+  },
   "esco_tabiya/README.md": {
     "sha256": "2c9d008e2dc67ec31b9a451c7cbace0eb5a0c6567b61fca61b183f6dea2d87dd",
     "bytes": 1056
@@ -483,6 +495,18 @@
     "sha256": "ae25b22ffa0a44d4e4a5135a9d4c12dd5e98b561d229842ea481239935c357a4",
     "bytes": 12518
   },
+  "hacked/HACKED_Hackathon1Sample.tab": {
+    "sha256": "9cb8238cb829c30ddc0fa1f1082c7dc7c3c0957329b8dc2fe139ad672f488fa0",
+    "bytes": 124628
+  },
+  "hacked/_dataverse_record.json": {
+    "sha256": "fe555e469c618861d8903fee2d302cae4bf246d261d24e88dbe0a8644c34c0a4",
+    "bytes": 11938
+  },
+  "icsi/ICSI_core_NXT.zip": {
+    "sha256": "cf4860245b9ca9c9ed11a66e5a74cfea2a99a686a52f7580aa0a6bc2225895a9",
+    "bytes": 19488722
+  },
   "jobinterview/LICENSE": {
     "sha256": "b1c72068b3d8b1f4dc0a509035aee17848ff129b259d6889a76754512aceb873",
     "bytes": 1107
@@ -499,6 +523,14 @@
     "sha256": "eb5737a790e9ae678fd828e31c70f762dae7a41efc80812c2cae633e43d7e8e9",
     "bytes": 9337
   },
+  "onet/database.html": {
+    "sha256": "ece300bb3d3fa0d72c2110a01a2ff8ddf83e3c508ed02d7497f7c905d63d3312",
+    "bytes": 431782
+  },
+  "onet/db_31_1_csv.zip": {
+    "sha256": "34cc83255d3b112094f404470b2b122dee955261c56fed4a5fc7271ec3edb9cf",
+    "bytes": 16239249
+  },
   "privacylens/LICENSE": {
     "sha256": "8079ebdd44998d089304fc2a2b4302afc1e112e89c2d91f51713fd89fa87fc15",
     "bytes": 1109
@@ -510,6 +542,18 @@
   "privacylens/data/main_data.json": {
     "sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
     "bytes": 2714319
+  },
+  "saudilang_cs/README.md": {
+    "sha256": "d21ea69dca92e6fc05e42788fc8298989b9699b954daa1bf69c33ab41320f022",
+    "bytes": 3536
+  },
+  "saudilang_cs/_hf_info.json": {
+    "sha256": "153e86ce82acef7533718d2f7f4b792081083e0f2be3368ba17c8200a9c58c36",
+    "bytes": 1816
+  },
+  "saudilang_cs/scc_testset.csv": {
+    "sha256": "d694eca3df8fa9e86656dcbc59aacf4ae0f4576ea8e88c6d535811f26e2e5d3b",
+    "bytes": 1219516
   },
   "skillspan/LICENSE": {
     "sha256": "c7843d7998182d06cfe6d0cf4b215d487595527dfcd3ddce6584a9fdb8f61416",
@@ -555,6 +599,30 @@
     "sha256": "5e884c3426087d14fc437d328eb72132082edbfe1e776292ae0e6e9b36c1e1f6",
     "bytes": 2207996
   },
+  "sotopia_dataset/README.md": {
+    "sha256": "3085bbcd1b7d6b2b5e29eae2b2ef243408683f118c4798010718dacd85cfe7f9",
+    "bytes": 1214
+  },
+  "sotopia_dataset/_hf_info.json": {
+    "sha256": "391f6d4be2228147ea34ed922eaff4d1445204c3dc341ad7332bf493d437a1f4",
+    "bytes": 1680
+  },
+  "sotopia_dataset/benchmark_agents.json": {
+    "sha256": "341cc03ec8e02a890beedb2d20f85e8a134d9f2a62a9198054965c2651c55f13",
+    "bytes": 15472
+  },
+  "sotopia_dataset/sotopia_episodes_v1.csv": {
+    "sha256": "9a01a5d4b0f9f6dad6d2e8bfc9fec534bea36c913c1b280880c29a7604e1de62",
+    "bytes": 182386362
+  },
+  "sotopia_dataset/sotopia_episodes_v1.jsonl": {
+    "sha256": "100a4ab47e058f6483d51f090cc1a0f76b9006499d32ad901eeb545e1b38cdcf",
+    "bytes": 184497280
+  },
+  "sotopia_dataset/sotopia_episodes_v1_hf.jsonl": {
+    "sha256": "3a282406c85f5d3c2b6a955c15e758573ef1b7d2a219d50cde29a9b7976611b7",
+    "bytes": 180178928
+  },
   "sotopia_framework/LICENSE": {
     "sha256": "6dd21159fa800241dbf31d4941e8979a7e54d495b45aaa116e3299a95324c06e",
     "bytes": 1064
@@ -562,6 +630,46 @@
   "sotopia_framework/README.md": {
     "sha256": "35dcb9a1ee7ca766ecccaa870f1c18dac961c50a02299387cc1407060121833f",
     "bytes": 5580
+  },
+  "talentclef2025/TaskA.zip": {
+    "sha256": "2ebd5202661f17620e4c3900dcf565a28277b29fdca6478e1713dbf516b4cddf",
+    "bytes": 1129307
+  },
+  "talentclef2025/TaskB.zip": {
+    "sha256": "b7a29d0a7bb56d887e92ff453fb147df9682252853d26bf00899ade189cf19ff",
+    "bytes": 4556562
+  },
+  "talentclef2025/_zenodo_record.json": {
+    "sha256": "8f10d021b0d1175c868ef948271a657738c7f93b74567e9986938b32fe34a9c7",
+    "bytes": 12595
+  },
+  "talentclef2025/sampleset_TaskA.zip": {
+    "sha256": "4ce003a2b7181d92e4029fabb7d494240283d826ad4c5bd3ac8d9617a177e970",
+    "bytes": 4029
+  },
+  "talentclef2025/sampleset_TaskB.zip": {
+    "sha256": "13a7ac1604946a7fec09c2806a9d9d7283ca01000755da71922329a8b9edece6",
+    "bytes": 870
+  },
+  "talentclef2026/TaskA.zip": {
+    "sha256": "3437ef0437b0f603a15c5e3f8e62e3450ba24cb2bbbdbc5ad328829bbce0e179",
+    "bytes": 3753484
+  },
+  "talentclef2026/TaskB.zip": {
+    "sha256": "6ba7fe008fde1392fd12b9de21248c246585bd1363b2897c90c01b6479a89e70",
+    "bytes": 5545817
+  },
+  "talentclef2026/_zenodo_record.json": {
+    "sha256": "414baabaeb1ccf02fe7062d231aa13603fc07f23dc5377bf5e5428ae5cfed416",
+    "bytes": 12006
+  },
+  "talentclef2026/sampleset_TaskA.zip": {
+    "sha256": "1561fe802072c621c0345d9a9ecdd1fa18425e58871fe4a5c96e3e59057a4893",
+    "bytes": 9268
+  },
+  "talentclef2026/sampleset_TaskB.zip": {
+    "sha256": "e5ae0751f8449e63ddee7fd63bccac5f89c96863da94e75a9ede7abe52ee0878",
+    "bytes": 1248
   },
   "talentclef_docs/README.md": {
     "sha256": "8c101c97b6eeaefaf1d177afe9e94a445bf7713ee098a0285fd10d62854ca050",

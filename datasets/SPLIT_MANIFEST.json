@@ -5,7 +5,10 @@
   "official_partitions_kept": [
     "skillspan",
     "casino",
-    "dealornodeal"
+    "dealornodeal",
+    "talentclef2026",
+    "talentclef2025",
+    "ami"
   ],
   "excluded": "JobInterview dialogues between workers of different partitions, or with session defects, are kept with split=excluded or an exclusion_reason.",
   "files": {
@@ -21,6 +24,20 @@
         "dev": "904e7028b69f037d267bcfd06b50a0b9f9aa79d6317468b0fa5f3c14c16618b4",
         "test": "3230a6d2c80b321849fad679dc9972285ada175750ffb011c85f9c5b3d73b601",
         "train": "9c9c3b5b4f4ba24064b3edf0e874a09ba069f7aae0a94dcdea798d9b7d8e4acf"
+      }
+    },
+    "esco_arabic_skill_normalization": {
+      "file": "processed/D01_professional_identity_and_skills/esco_arabic_skill_normalization.jsonl.gz",
+      "group_unit": "ESCO skill concept, shared with English",
+      "counts": {
+        "train": 11054,
+        "test": 1383,
+        "dev": 1384
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "80944833efeac4219ac29128466204a95a0a3f435c475a4c68d617774004417c",
+        "test": "a4cef7d1d166e30395513028fc3e903d2f62c4a33983904cb74dfa05a460fa66",
+        "train": "156a7a5eb05e31f310b3bfee9b244087e0c59fbaa7c57dce02ce49b888389ea8"
       }
     },
     "esco_skill_normalization": {
@@ -65,6 +82,20 @@
         "train": "1d82b7e5fd0ff302541f01b04e9b6ed653e35bb1c5860f0a5468e620967f30ab"
       }
     },
+    "onet_occupations": {
+      "file": "processed/D02_opportunities_and_requirements/onet_occupations.jsonl.gz",
+      "group_unit": "SOC minor group",
+      "counts": {
+        "test": 43,
+        "train": 850,
+        "dev": 123
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "a98999395de5c3f34e1092b64cd1cdae29b005103a165dc3eb61f65698201718",
+        "test": "14602dbba71e6982e6a8643fee02c8c0c63a4dff750585d527a19266846e9ef2",
+        "train": "45df2a3fd2a290d96b14452114c782da87aea61bf8754a509f09316ce2fcbe82"
+      }
+    },
     "skillspan_postings": {
       "file": "processed/D02_opportunities_and_requirements/skillspan_postings.jsonl.gz",
       "group_unit": "official split, posting",
@@ -105,6 +136,52 @@
         "dev": "f61ff2b8bed23eadb0d5cf1662a293cef6f7651e652b27436411b5ec8a4cb5ef",
         "test": "ee9d977a27b01b89b299394d3ff7282315f7a600c25a9880f0bca14475860cb1",
         "train": "629a4c4b175a63a2de4341ff3b07d7dbc2d79fb21adb457c9323b91e5c6483e1"
+      }
+    },
+    "talentclef2025_title_matching": {
+      "file": "processed/D03_recruitment_matching/talentclef2025_title_matching.jsonl.gz",
+      "group_unit": "official partition; training titles found in validation blocked",
+      "counts": {
+        "train": 28880,
+        "dev": 105
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "64ec03fa39dc1642e28f6ee7572ad97b3eaedbb34c2b0f13cdd983fd98a1db90",
+        "train": "8f52c1fb6e83c1febb0630e486ece208097a5cd23f9c88da7c3dea2be20a457f"
+      }
+    },
+    "talentclef2026_taskA_documents": {
+      "file": "processed/D03_recruitment_matching/talentclef2026_taskA_documents.jsonl.gz",
+      "group_unit": "official partition, translation pair",
+      "counts": {
+        "dev": 964,
+        "test": 1032
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "f46ba10386f94404d56139fc7277076682b7f56ac1e15acad29041c8e53732d3",
+        "test": "972ff29875c10a90a318d5161f3916edd9acc0513254d55cdc6211ad056df0ad"
+      }
+    },
+    "talentclef2026_taskA_queries": {
+      "file": "processed/D03_recruitment_matching/talentclef2026_taskA_queries.jsonl",
+      "group_unit": "official partition, translation pair",
+      "counts": {
+        "dev": 20,
+        "test": 80
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "89f3237094edc4094c716a7e7351161c23840f743d693b339fd7c2657d2d2302",
+        "test": "657fb5d85f339d92d61b78e724f81186a7458d2f8b93e99f84bbb998b3b594f3"
+      }
+    },
+    "talentclef2026_taskB_validation": {
+      "file": "processed/D03_recruitment_matching/talentclef2026_taskB_validation.jsonl.gz",
+      "group_unit": "official partition",
+      "counts": {
+        "dev": 304
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "629ce554c154a675f2456e48a2554a76249616be2b769e57da0d433c1088a3c8"
       }
     },
     "team_formation": {
@@ -149,6 +226,20 @@
         "train": "d7cfbf379d01399a30a231b6ff17e60d07c6248412e26cc8471ca7e5e78950f7"
       }
     },
+    "ami_meetings": {
+      "file": "processed/D06_communication_and_negotiation/ami_meetings.jsonl.gz",
+      "group_unit": "official partition, person",
+      "counts": {
+        "train": 98,
+        "dev": 21,
+        "test": 20
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "6b3268e82d99e69d234f1922e668e5a4d9d56196255bd5fe35aae8ca08feb959",
+        "test": "3ef4216e254c241756e10c77cb943b2bc57051c5c4aac3b5a603a7e20473b677",
+        "train": "69c5dbde2e8cdd8e11e6cc7160db276f79e88a7ab298f1cddbf18f9aafd4f368"
+      }
+    },
     "casino": {
       "file": "processed/D06_communication_and_negotiation/casino.jsonl.gz",
       "group_unit": "official split, conversation (no worker IDs published)",
@@ -175,6 +266,30 @@
         "dev": "5763e88aa5127202158b2db2db09bbb528a1b99b2ecdac5aac50de8c961514ea",
         "test": "e5f96b7b67f1c8d1283239fa43336c77398b6cf01236e7e3fea09ae622644619",
         "train": "e3fe3aca61c5e31038a557a165f7b56089b5f5d9d2991c0ae2b6969a1f38f068"
+      }
+    },
+    "hacked_hackathon": {
+      "file": "processed/D06_communication_and_negotiation/hacked_hackathon.jsonl.gz",
+      "group_unit": "single conversation, development only",
+      "counts": {
+        "dev": 1
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "d47dd46df9f36517ce34f6e40c0f30fb1d276ae25bcde7100b12ebed9e4a4b96"
+      }
+    },
+    "icsi_meetings": {
+      "file": "processed/D06_communication_and_negotiation/icsi_meetings.jsonl.gz",
+      "group_unit": "meeting series (shared speakers marked)",
+      "counts": {
+        "train": 37,
+        "test": 15,
+        "dev": 23
+      },
+      "sha256_of_sorted_record_ids": {
+        "dev": "f1c2078789c3223d7ffb48b18de366923e9438eb09a980439383d3564594c78c",
+        "test": "d7f9f31e4a7e50d5c44faa5c62ee754441ecee13ed51a7cd2c3a3e8429fb2e29",
+        "train": "1059f39131659168aec27dbf2c0f311d6d3d1f677c4c8e9668a907ed89a4e122"
       }
     },
     "jobinterview": {

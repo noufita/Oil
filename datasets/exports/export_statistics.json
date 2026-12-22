@@ -11,6 +11,10 @@
     "esco_normalization": {
       "train": 66973,
       "dev": 8476
+    },
+    "esco_normalization_arabic": {
+      "train": 10948,
+      "dev": 1368
     }
   },
   "opportunity_extraction": {
@@ -35,6 +39,52 @@
     "esco_occupation_skill": {
       "train": 2326,
       "dev": 388
+    },
+    "talentclef2026_taskA_en": {
+      "train": 0,
+      "dev": 472,
+      "dev_queries": 10
+    },
+    "talentclef2026_taskA_es": {
+      "train": 0,
+      "dev": 472,
+      "dev_queries": 10
+    },
+    "talentclef2025_job_titles": {
+      "train": 27439,
+      "dev": 105
+    }
+  },
+  "dialogue_act_classification": {
+    "ami": {
+      "train": 77595,
+      "dev": 17305,
+      "train_professional_acts": {
+        "none": 64765,
+        "proposal": 6607,
+        "question": 2907,
+        "request_for_opinion": 1639,
+        "offer": 1031,
+        "request_for_proposal": 517,
+        "clarification_request": 129
+      }
+    },
+    "icsi": {
+      "train": 61350,
+      "dev": 29318,
+      "train_professional_acts": {
+        "none": 53032,
+        "acceptance": 3496,
+        "proposal": 1986,
+        "understanding_check": 1130,
+        "rejection": 507,
+        "command": 418,
+        "commitment": 225,
+        "non_committal": 182,
+        "partial_acceptance": 160,
+        "partial_rejection": 109,
+        "repetition_request": 105
+      }
     }
   },
   "negotiation_action_prediction": {

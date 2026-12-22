@@ -19,7 +19,15 @@ ACTS = ["accept", "decline", "counter_offer", "ask_clarification", "request_owne
 mandate = dict(type="object", required=["owner_mandate_id", "goals", "preferred_roles", "unwanted_roles", "availability", "constraints", "information_sharing", "authority"],
     properties=dict(owner_mandate_id=MID, goals=arr(s, minItems=1), preferred_roles=arr(s, minItems=1), unwanted_roles=arr(s), availability=dict(type="object", required=["slots", "max_weekly_hours"], properties=dict(slots=arr(s, minItems=1), max_weekly_hours=i)),
         information_sharing=dict(type="object", additionalProperties=enum("public", "ask_owner", "never")), authority=dict(type="object", required=["may_accept", "requires_owner_approval", "max_weekly_hours_without_approval"])))
+act = dict(type="object", required=["i", "speaker", "start", "act", "professional_act", "text", "reply_to", "reply_type"], properties=dict(i=i, speaker=s, start=n, act=nul(s), text=s, reply_to=nul(i), reply_type=enum(None, "support", "objection", "uncertain", "partial_support", "elaboration"),
+    professional_act=enum(None, "proposal", "offer", "request_for_proposal", "question", "request_for_opinion", "clarification_request", "acceptance", "partial_acceptance", "rejection", "partial_rejection", "commitment", "command", "understanding_check", "repetition_request", "non_committal")))
 T = {
+ "ranking_document": ("D03", dict(document_type=enum("job", "cv"), official_id=s, translation_group=s, text=dict(type="string", minLength=50))),
+ "cv_ranking_query": ("D03", dict(official_query_id=s, translation_group=s, relevant_document_ids=nul(arr(s, minItems=1, uniqueItems=True)), candidate_pool=s, unjudged_policy=s)),
+ "job_skill_ranking": ("D03", dict(official_query_id=s, query=s, graded_skill_ids=dict(type="object", required=["1", "2"], additionalProperties=arr(SKID)), skill_ids_outside_esco_v1_1_1=arr(SKID), title_in_our_esco_train=b)),
+ "job_title_matching": ("D03", dict(title=s, matching_titles=arr(s, minItems=1), occupation_id=nul(SKID), isco_group=nul(s))),
+ "occupation_knowledge": ("D02", dict(soc_code=s, soc_minor_group=s, title=s, description=s, reported_titles=arr(s), job_zone=nul(i), tasks=arr(o), software=arr(o), important=o)),
+ "meeting_dialogue_acts": ("D06", dict(conversation_id=CID, setting=s, series=s, n_speakers=dict(type="integer", minimum=2), acts=arr(act, minItems=1))),
  "skill_span_extraction": ("D01", dict(opportunity_id=OID, tokens=arr(s, minItems=1), tags_skill=arr(enum("B", "I", "O")), tags_knowledge=arr(enum("B", "I", "O")), duplicate_of=nul(s),
      spans=arr(dict(type="object", required=["start", "end", "label", "text", "esco_candidates", "esco_status"], properties=dict(start=i, end=i, label=enum("skill", "knowledge"), text=s, esco_candidates=arr(SKID)))))),
  "skill_normalization": ("D01", dict(mention=s, skill_id=SKID, skill_label=s, candidate_skill_ids=arr(SKID, minItems=1), ambiguous=b)),

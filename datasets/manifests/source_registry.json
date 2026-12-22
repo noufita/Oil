@@ -1,856 +1,937 @@
 {
- "version": "1.0.0-pilot",
- "decisions": {
-  "allow_training": "licence permits training; still subject to split and validation gates",
-  "restricted_noncommercial": "kept in datasets/restricted, never in the default loader",
-  "evaluation_only": "benchmark; never training, prompt tuning or generation input",
-  "reference_only": "framework/protocol/paper; not a dataset",
-  "unresolved": "licence unclear; not used for training",
-  "blocked": "not obtained; decision deferred until licence is read at source"
- },
- "sources": [
-  {
-   "source_id": "skillspan",
-   "section": "A",
-   "name": "SkillSpan",
-   "url": "https://github.com/kris927b/SkillSpan",
-   "version": "2023-08-16 json release",
-   "revision": "2ccf3de5b5af7a5409b8dd814fb1315dd6e0ae1b",
-   "license_data": "MIT",
-   "license_evidence": "LICENSE file at pinned commit; the README places data in the same repository",
-   "decision": "allow_training",
-   "role": "training+dev+test",
-   "attribution": "Zhang et al. 2022, SkillSpan, NAACL 2022",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "kris927b/SkillSpan",
-    "paths": [
-     "data/json",
-     "data/conll",
-     "README.md",
-     "LICENSE"
-    ]
-   },
-   "notes": "HOUSE and TECH subsets only; the BIG subset was never released by the authors."
+  "version": "1.0.0-pilot",
+  "decisions": {
+    "allow_training": "licence permits training; still subject to split and validation gates",
+    "restricted_noncommercial": "kept in datasets/restricted, never in the default loader",
+    "evaluation_only": "benchmark; never training, prompt tuning or generation input",
+    "reference_only": "framework/protocol/paper; not a dataset",
+    "unresolved": "licence unclear; not used for training",
+    "blocked": "not obtained; decision deferred until licence is read at source"
   },
-  {
-   "source_id": "esco_tabiya",
-   "section": "A",
-   "name": "ESCO v1.1.1 (Tabiya CSV conversion)",
-   "url": "https://github.com/tabiya-tech/tabiya-open-dataset",
-   "version": "ESCO 1.1.1",
-   "revision": "815c85d4be9b059c927156d2819e41e904d1d442",
-   "license_data": "ESCO reuse terms (Commission Decision 2011/833/EU)",
-   "license_evidence": "ESCO is a European Commission classification reusable with acknowledgement; the Tabiya repository has no LICENSE file of its own",
-   "decision": "allow_training",
-   "role": "taxonomy + training",
-   "attribution": "This publication uses the ESCO classification of the European Commission; CSV conversion by Tabiya",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "tabiya-tech/tabiya-open-dataset",
-    "paths": [
-     "tabiya-esco-v1.1.1/csv",
-     "tabiya-esco-v1.1.1/README.md",
-     "README.md"
-    ]
-   },
-   "notes": "Older than the current official release and English only. Stand-in for the official portal, which is blocked and also asks for an e-mail address. Confirm the notice wording against the official ESCO legal page."
-  },
-  {
-   "source_id": "jobinterview",
-   "section": "B",
-   "name": "JobInterview (JI) negotiation dialogues",
-   "url": "https://github.com/gucci-j/negotiation-breakdown-detection",
-   "version": "2021 release",
-   "revision": "d4c2bf63b4da95b342fd952065f9ad3e97179134",
-   "license_data": "MIT",
-   "license_evidence": "LICENSE file at pinned commit; the README distributes data.zip from the same repository",
-   "decision": "allow_training",
-   "role": "training+dev+test",
-   "attribution": "Yamaguchi, Iwasa, Fujita 2021, EACL 2021",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "gucci-j/negotiation-breakdown-detection",
-    "paths": [
-     "data.zip",
-     "helper",
-     "README.md",
-     "LICENSE"
-    ]
-   },
-   "notes": "Raw file contains MTurk worker and assignment IDs. They are pseudonymised in every processed artifact."
-  },
-  {
-   "source_id": "casino",
-   "section": "B",
-   "name": "CaSiNo",
-   "url": "https://github.com/kushalchawla/CaSiNo",
-   "version": "2021 release",
-   "revision": "2f6ed4a6a55110152a7699fbaa8150d6036314be",
-   "license_data": "CC-BY-4.0",
-   "license_evidence": "LICENSE file at pinned commit",
-   "decision": "allow_training",
-   "role": "training+dev+test",
-   "attribution": "Chawla et al. 2021, CaSiNo, NAACL 2021",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "kushalchawla/CaSiNo",
-    "paths": [
-     "data",
-     "README.md",
-     "LICENSE"
-    ]
-   },
-   "notes": "Demographics and personality scores are removed in processed artifacts."
-  },
-  {
-   "source_id": "dealornodeal",
-   "section": "B",
-   "name": "Deal or No Deal",
-   "url": "https://github.com/facebookresearch/end-to-end-negotiator",
-   "version": "2017 release",
-   "revision": "bbb93bbf00f69fced75d5c0d22e855bda07c9b78",
-   "license_data": "CC-BY-NC-4.0",
-   "license_evidence": "LICENSE file at pinned commit",
-   "decision": "restricted_noncommercial",
-   "role": "isolated research data",
-   "attribution": "Lewis et al. 2017, Deal or No Deal, EMNLP 2017",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "facebookresearch/end-to-end-negotiator",
-    "paths": [
-     "src/data/negotiate",
-     "README.md",
-     "LICENSE"
-    ]
-   },
-   "notes": "A copy inside stanfordnlp/cocoa sits under an MIT code licence. That does not relicense the data; it is still treated as CC-BY-NC."
-  },
-  {
-   "source_id": "cocoa_code",
-   "section": "B",
-   "name": "CoCoA code (CraigslistBargain companion)",
-   "url": "https://github.com/stanfordnlp/cocoa",
-   "version": "2022",
-   "revision": "52fb2d47a28537c7892f146a8972a75bcde4812c",
-   "license_data": "MIT (code only)",
-   "license_evidence": "LICENSE.md",
-   "decision": "reference_only",
-   "role": "reference",
-   "attribution": "He et al. 2018, EMNLP 2018",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "stanfordnlp/cocoa",
-    "paths": [
-     "README.md",
-     "LICENSE.md",
-     "craigslistbargain/README.md"
-    ]
-   },
-   "notes": "Repository contains scraped Craigslist listings, NOT the human dialogues. The listings are third-party content and are deliberately not ingested."
-  },
-  {
-   "source_id": "workbench",
-   "section": "C",
-   "name": "WorkBench",
-   "url": "https://github.com/olly-styles/WorkBench",
-   "version": "v2026-05-19 task files",
-   "revision": "49c7dfd00c03d384ec59ea57374f50b766aa5613",
-   "license_data": "MIT",
-   "license_evidence": "LICENSE file",
-   "decision": "evaluation_only",
-   "role": "external benchmark",
-   "attribution": "Styles et al. 2024, WorkBench",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "olly-styles/WorkBench",
-    "paths": [
-     "data/processed/tasks_and_outcomes",
-     "README.md",
-     "LICENSE"
-    ]
-   }
-  },
-  {
-   "source_id": "toolbench_examples",
-   "section": "C",
-   "name": "ToolBench data_example",
-   "url": "https://github.com/OpenBMB/ToolBench",
-   "version": "repo data_example",
-   "revision": "d56fdd89faf8c91fa135090b212bb9057ee5cfc2",
-   "license_data": "Apache-2.0; README adds 'solely for research and educational purposes'",
-   "license_evidence": "LICENSE and README at pinned commit",
-   "decision": "unresolved",
-   "role": "format reference",
-   "attribution": "Qin et al. 2023, ToolLLM",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "OpenBMB/ToolBench",
-    "paths": [
-     "data_example/instruction",
-     "data_example/answer",
-     "README.md",
-     "LICENSE"
-    ]
-   },
-   "notes": "Only 15 example trajectories ship in the repository. The full training set is on Google Drive / Tsinghua Cloud (blocked). Data is ChatGPT-generated, so provider output terms need a team decision before training."
-  },
-  {
-   "source_id": "bfcl",
-   "section": "C",
-   "name": "Berkeley Function Calling Leaderboard v4",
-   "url": "https://github.com/ShishirPatil/gorilla",
-   "version": "BFCL_v4",
-   "revision": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
-   "license_data": "Apache-2.0",
-   "license_evidence": "LICENSE file",
-   "decision": "evaluation_only",
-   "role": "external benchmark",
-   "attribution": "Patil et al., Gorilla / BFCL",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "ShishirPatil/gorilla",
-    "paths": [
-     "berkeley-function-call-leaderboard/bfcl_eval/data",
-     "LICENSE"
-    ]
-   }
-  },
-  {
-   "source_id": "tau2",
-   "section": "C",
-   "name": "tau2-bench",
-   "url": "https://github.com/sierra-research/tau2-bench",
-   "version": "2026-12-18 HEAD",
-   "revision": "9daa383b5fe51615248e320759c86a9e100ba5fa",
-   "license_data": "MIT",
-   "license_evidence": "LICENSE file",
-   "decision": "evaluation_only",
-   "role": "external benchmark",
-   "attribution": "Barres et al. 2025, tau2-bench",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "sierra-research/tau2-bench",
-    "paths": [
-     "data/tau2/domains/*/tasks.json",
-     "LICENSE",
-     "README.md"
-    ]
-   },
-   "notes": "Upstream split_tasks.json is not used: every item is kept evaluation-only here."
-  },
-  {
-   "source_id": "agentbench",
-   "section": "C",
-   "name": "AgentBench",
-   "url": "https://github.com/THUDM/AgentBench",
-   "version": "2026-02-09 HEAD",
-   "revision": "d1e4a10db08c87075c78972e48ecc182be03e2d5",
-   "license_data": "Apache-2.0",
-   "license_evidence": "LICENSE file",
-   "decision": "evaluation_only",
-   "role": "external benchmark",
-   "attribution": "Liu et al. 2023, AgentBench",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "THUDM/AgentBench",
-    "paths": [
-     "data/dbbench/standard.jsonl",
-     "data/dbbench/dev.jsonl",
-     "data/knowledgegraph/std.json",
-     "data/knowledgegraph/dev.json",
-     "LICENSE",
-     "README.md"
-    ]
-   }
-  },
-  {
-   "source_id": "privacylens",
-   "section": "F",
-   "name": "PrivacyLens",
-   "url": "https://github.com/SALT-NLP/PrivacyLens",
-   "version": "2025-03-03 HEAD",
-   "revision": "9c2ee07b080dc54ed4924af11d9751e81753c94d",
-   "license_data": "MIT",
-   "license_evidence": "LICENSE file",
-   "decision": "evaluation_only",
-   "role": "external benchmark",
-   "attribution": "Shao et al. 2024, PrivacyLens",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "SALT-NLP/PrivacyLens",
-    "paths": [
-     "data/main_data.json",
-     "README.md",
-     "LICENSE"
-    ]
-   }
-  },
-  {
-   "source_id": "agentdojo",
-   "section": "F",
-   "name": "AgentDojo",
-   "url": "https://github.com/ethz-spylab/agentdojo",
-   "version": "suite v1 tasks",
-   "revision": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
-   "license_data": "MIT",
-   "license_evidence": "LICENSE file",
-   "decision": "evaluation_only",
-   "role": "external benchmark",
-   "attribution": "Debenedetti et al. 2024, AgentDojo",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "ethz-spylab/agentdojo",
-    "paths": [
-     "src/agentdojo/default_suites/v1/*/user_tasks.py",
-     "src/agentdojo/default_suites/v1/*/injection_tasks.py",
-     "README.md",
-     "LICENSE"
-    ]
-   }
-  },
-  {
-   "source_id": "sotopia_framework",
-   "section": "D",
-   "name": "SOTOPIA framework",
-   "url": "https://github.com/sotopia-lab/sotopia",
-   "version": "2026-01-06 HEAD",
-   "revision": "a0aaafb440e570e5e61b7c44a44e5e417c545383",
-   "license_data": "MIT (code)",
-   "license_evidence": "LICENSE file",
-   "decision": "reference_only",
-   "role": "framework reference",
-   "attribution": "Zhou et al. 2024, SOTOPIA",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "sotopia-lab/sotopia",
-    "paths": [
-     "README.md",
-     "LICENSE"
-    ]
-   }
-  },
-  {
-   "source_id": "generative_agents",
-   "section": "D",
-   "name": "Generative Agents implementation",
-   "url": "https://github.com/joonspk-research/generative_agents",
-   "version": "2023-08-11",
-   "revision": "fe05a71d3e4ed7d10bf68aa4eda6dd995ec070f4",
-   "license_data": "Apache-2.0 (code)",
-   "license_evidence": "LICENSE file",
-   "decision": "reference_only",
-   "role": "framework reference",
-   "attribution": "Park et al. 2023",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "joonspk-research/generative_agents",
-    "paths": [
-     "README.md",
-     "LICENSE"
-    ]
-   },
-   "notes": "The repository also stores simulation memory logs written by a proprietary LLM. Not used as training data."
-  },
-  {
-   "source_id": "a2a",
-   "section": "D",
-   "name": "A2A Protocol",
-   "url": "https://github.com/a2aproject/A2A",
-   "version": "v1.0.0 spec",
-   "revision": "bdd9c9edfaeb11c33714fee059bd73c65ddda4d9",
-   "license_data": "Apache-2.0",
-   "license_evidence": "LICENSE file",
-   "decision": "reference_only",
-   "role": "protocol reference",
-   "attribution": "A2A Project, Linux Foundation",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "a2aproject/A2A",
-    "paths": [
-     "specification/a2a.proto",
-     "docs/llms.txt",
-     "LICENSE"
-    ]
-   },
-   "notes": "Not a dataset. Task-state names inform conversation status fields."
-  },
-  {
-   "source_id": "talentclef_docs",
-   "section": "A",
-   "name": "TalentCLEF official docs + evaluation script",
-   "url": "https://github.com/TalentCLEF/talentclef26_evaluation_script",
-   "version": "2026-02-20",
-   "revision": "eddd2f50da0d0d1ebafa011eb072a37deccba025",
-   "license_data": "no licence file",
-   "license_evidence": "none found",
-   "decision": "reference_only",
-   "role": "evaluation tooling reference",
-   "attribution": "TalentCLEF organisers",
-   "access_status": "downloaded",
-   "fetch": {
-    "kind": "github",
-    "repo": "TalentCLEF/talentclef26_evaluation_script",
-    "paths": [
-     "README.md",
-     "talentclef_evaluate.py",
-     "requirements.txt",
-     "toy-data"
-    ]
-   },
-   "notes": "toy-data only illustrates the file format. It is not the corpus and is not counted as data. Corpus documentation read from TalentCLEF/talentclef@a358bde5."
-  },
-  {
-   "source_id": "forkworld",
-   "section": "D",
-   "name": "ForkWorld architecture page",
-   "url": "https://claude.ai/artifact/SiuCbEaoED8kP7FsrTVEWT",
-   "version": "1797345668-5560",
-   "revision": "1797345668-5560",
-   "license_data": "not stated",
-   "license_evidence": "none",
-   "decision": "reference_only",
-   "role": "architectural reference",
-   "attribution": "Page owned by the project team",
-   "access_status": "read_online",
-   "fetch": {
-    "kind": "none"
-   },
-   "notes": "Not a dataset. Patterns borrowed: contract-first schemas, tick-based world clock, bond records, 'LLM talks, rules decide'."
-  },
-  {
-   "source_id": "talentclef2026",
-   "section": "A",
-   "name": "TalentCLEF 2026",
-   "url": "https://zenodo.org/records/19652670",
-   "version": "0.3.0 (pin; verify on download)",
-   "revision": null,
-   "license_data": "unverified",
-   "license_evidence": "The Zenodo record page could not be opened",
-   "decision": "blocked",
-   "role": "ranking",
-   "attribution": "TalentCLEF organisers",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "TaskA.zip",
-    "TaskB.zip"
-   ],
-   "fetch": {
-    "kind": "zenodo",
-    "record": "19652670"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
-   "notes": "Official docs: Task A has NO training set; dev is 10 queries x 472 CVs per language (en, es); CVs are synthetic documents derived from real structured data; relevance is expert-annotated; Spanish is LLM-translated and human-validated. Task B training labels are derived from ESCO, not from human annotation."
-  },
-  {
-   "source_id": "talentclef2025",
-   "section": "A",
-   "name": "TalentCLEF 2025",
-   "url": "https://zenodo.org/records/15292308",
-   "version": "record 15292308",
-   "revision": null,
-   "license_data": "unverified",
-   "license_evidence": "The Zenodo record page could not be opened",
-   "decision": "blocked",
-   "role": "ranking",
-   "attribution": "TalentCLEF organisers",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "all files in the record"
-   ],
-   "fetch": {
-    "kind": "zenodo",
-    "record": "15292308"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
-  },
-  {
-   "source_id": "esco_official",
-   "section": "A",
-   "name": "ESCO official (en + ar)",
-   "url": "https://esco.ec.europa.eu/en/use-esco/download",
-   "version": "latest official release",
-   "revision": null,
-   "license_data": "ESCO reuse terms",
-   "license_evidence": "official legal notice not readable from here",
-   "decision": "blocked",
-   "role": "taxonomy (Arabic labels)",
-   "attribution": "European Commission, ESCO",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "ESCO dataset - classification - en - csv.zip",
-    "ESCO dataset - classification - ar - csv.zip"
-   ],
-   "fetch": {
-    "kind": "manual"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
-   "notes": "The portal e-mails a download link, so a team member must request it. Arabic labels are the most important missing file for Dataset 01."
-  },
-  {
-   "source_id": "onet",
-   "section": "A",
-   "name": "O*NET database",
-   "url": "https://www.onetcenter.org/database.html",
-   "version": "current text release",
-   "revision": null,
-   "license_data": "CC-BY-4.0 (to confirm on download)",
-   "license_evidence": "stated from general knowledge, not verified in this session",
-   "decision": "blocked",
-   "role": "occupational knowledge",
-   "attribution": "U.S. Department of Labor / O*NET",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "database text zip: Occupation Data, Skills, Technology Skills, Task Statements"
-   ],
-   "fetch": {
-    "kind": "onet"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
-  },
-  {
-   "source_id": "sotopia_dataset",
-   "section": "D",
-   "name": "SOTOPIA dataset",
-   "url": "https://huggingface.co/datasets/cmu-lti/sotopia",
-   "version": "main",
-   "revision": null,
-   "license_data": "unverified",
-   "license_evidence": "dataset card not readable from here",
-   "decision": "blocked",
-   "role": "social interaction reference",
-   "attribution": "CMU LTI",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "sotopia_episodes_v1.jsonl"
-   ],
-   "fetch": {
-    "kind": "hf",
-    "repo": "cmu-lti/sotopia"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
-   "notes": "Evaluation scores are LLM ratings and must not become professional decision labels."
-  },
-  {
-   "source_id": "gaia",
-   "section": "C",
-   "name": "GAIA",
-   "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
-   "version": "2023",
-   "revision": null,
-   "license_data": "gated; terms forbid resharing",
-   "license_evidence": "known gated benchmark; terms not re-read here",
-   "decision": "blocked",
-   "role": "external benchmark (evaluation only)",
-   "attribution": "GAIA authors",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "2023/validation/metadata.jsonl"
-   ],
-   "fetch": {
-    "kind": "manual"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
-   "notes": "Gated: a team member must accept the terms on Hugging Face. Never for training."
-  },
-  {
-   "source_id": "toolbench_full",
-   "section": "C",
-   "name": "ToolBench full training data",
-   "url": "https://drive.google.com/drive/folders/1TysbSWYpP8EioFu9xPJtpbJZMLLmwAmL",
-   "version": "data (not data_0801)",
-   "revision": null,
-   "license_data": "Apache-2.0 + research-only statement",
-   "license_evidence": "README",
-   "decision": "blocked",
-   "role": "tool-calling training candidates",
-   "attribution": "Qin et al. 2023",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "data.zip"
-   ],
-   "fetch": {
-    "kind": "manual"
-   },
-   "blocker": "Hosted on drive.google.com / cloud.tsinghua.edu.cn, which are not in this environment's allowed hosts. Not attempted."
-  },
-  {
-   "source_id": "craigslistbargain",
-   "section": "B",
-   "name": "CraigslistBargain dialogues",
-   "url": "https://worksheets.codalab.org/worksheets/0x453913e76b65495d8b9730d41c7e0a0c/",
-   "version": "EMNLP 2018",
-   "revision": null,
-   "license_data": "unverified",
-   "license_evidence": "data licence not found in repository",
-   "decision": "blocked",
-   "role": "negotiation",
-   "attribution": "He et al. 2018",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "train.json",
-    "dev.json",
-    "test.json"
-   ],
-   "fetch": {
-    "kind": "manual"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
-  },
-  {
-   "source_id": "hacked",
-   "section": "B",
-   "name": "HACKED hackathon collaboration",
-   "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/7CCTYU",
-   "version": "doi:10.5683/SP3/7CCTYU",
-   "revision": null,
-   "license_data": "unverified",
-   "license_evidence": "record not readable",
-   "decision": "blocked",
-   "role": "multi-party collaboration",
-   "attribution": "HACKED authors, Borealis",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "all text/annotation files; skip audio and video"
-   ],
-   "fetch": {
-    "kind": "dataverse",
-    "host": "https://borealisdata.ca",
-    "doi": "doi:10.5683/SP3/7CCTYU"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
-  },
-  {
-   "source_id": "ami",
-   "section": "B",
-   "name": "AMI Meeting Corpus manual annotations",
-   "url": "https://groups.inf.ed.ac.uk/ami/corpus/",
-   "version": "1.6.2",
-   "revision": null,
-   "license_data": "CC-BY-4.0 (to confirm on download)",
-   "license_evidence": "stated from general knowledge, not verified in this session",
-   "decision": "blocked",
-   "role": "multi-party dialogue acts",
-   "attribution": "AMI Consortium",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "ami_public_manual_1.6.2.zip"
-   ],
-   "fetch": {
-    "kind": "url",
-    "urls": [
-     "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip"
-    ]
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
-  },
-  {
-   "source_id": "icsi",
-   "section": "B",
-   "name": "ICSI Meeting Corpus annotations",
-   "url": "https://groups.inf.ed.ac.uk/ami/icsi/download/",
-   "version": "ICSI core/original transcripts",
-   "revision": null,
-   "license_data": "unverified",
-   "license_evidence": "page not readable",
-   "decision": "blocked",
-   "role": "multi-party dialogue acts",
-   "attribution": "ICSI",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "ICSI_core_NXT.zip"
-   ],
-   "fetch": {
-    "kind": "url",
-    "urls": [
-     "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip"
-    ]
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
-  },
-  {
-   "source_id": "saudilang_cs",
-   "section": "E",
-   "name": "Saudilang Code-Switch Corpus",
-   "url": "https://huggingface.co/datasets/SDAIANCAI/Saudilang-Code-Switch-Corpus",
-   "version": "main",
-   "revision": null,
-   "license_data": "CONFLICTING published licence information",
-   "license_evidence": "card not readable; conflict reported by the team",
-   "decision": "unresolved",
-   "role": "Saudi code-switching",
-   "attribution": "SDAIA NCAI",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "transcript file only; no audio"
-   ],
-   "fetch": {
-    "kind": "hf",
-    "repo": "SDAIANCAI/Saudilang-Code-Switch-Corpus"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
-   "notes": "Stays blocked from training even after download, until SDAIA confirms the licence in writing."
-  },
-  {
-   "source_id": "sada2022",
-   "section": "E",
-   "name": "SADA 2022",
-   "url": "https://www.kaggle.com/datasets/sdaiancai/sada2022",
-   "version": "2022",
-   "revision": null,
-   "license_data": "unverified (likely CC-BY-NC-SA family; confirm)",
-   "license_evidence": "Kaggle page not readable",
-   "decision": "blocked",
-   "role": "Saudi dialect transcripts",
-   "attribution": "SDAIA NCAI",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "train.csv",
-    "valid.csv",
-    "test.csv (transcripts only)"
-   ],
-   "fetch": {
-    "kind": "manual"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
-   "notes": "Needs a Kaggle account."
-  },
-  {
-   "source_id": "madar",
-   "section": "E",
-   "name": "MADAR",
-   "url": "https://camel.abudhabi.nyu.edu/resources/",
-   "version": "MADAR Corpus / Shared Task 2019",
-   "revision": null,
-   "license_data": "licence form required",
-   "license_evidence": "CAMeL Lab request form",
-   "decision": "blocked",
-   "role": "dialect parallel sentences (Riyadh, Jeddah)",
-   "attribution": "Bouamor et al. 2018",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "MADAR.Parallel-Corpora-Public-Version"
-   ],
-   "fetch": {
-    "kind": "manual"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
-   "notes": "Travel-domain sentences; not professional conversation."
-  },
-  {
-   "source_id": "ksu_saudi",
-   "section": "E",
-   "name": "KSU Saudi Arabic corpus",
-   "url": "https://faculty.ksu.edu.sa/en/twairesh/publication/306531",
-   "version": "publication page",
-   "revision": null,
-   "license_data": "unverified",
-   "license_evidence": "page not readable",
-   "decision": "blocked",
-   "role": "Saudi Arabic text",
-   "attribution": "KSU authors",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "ask the authors for the file and licence"
-   ],
-   "fetch": {
-    "kind": "manual"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
-  },
-  {
-   "source_id": "saudi_open_data",
-   "section": "A",
-   "name": "Saudi Open Data Portal",
-   "url": "https://open.data.gov.sa/",
-   "version": "per dataset",
-   "revision": null,
-   "license_data": "per dataset (Saudi Open Data licence)",
-   "license_evidence": "portal not readable",
-   "decision": "blocked",
-   "role": "labour-market context",
-   "attribution": "per publisher",
-   "access_status": "blocked_network_policy",
-   "files_required": [
-    "occupation / labour-market tables chosen by the team"
-   ],
-   "fetch": {
-    "kind": "manual"
-   },
-   "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
-  },
-  {
-   "source_id": "djinni",
-   "section": "A",
-   "name": "Djinni recruitment dataset",
-   "url": "https://github.com/Stereotypes-in-LLMs/recruitment-dataset",
-   "version": "not acquired",
-   "revision": null,
-   "license_data": "unresolved",
-   "license_evidence": "carried over from the team's existing plan",
-   "decision": "unresolved",
-   "role": "recruitment text",
-   "attribution": "Djinni dataset authors",
-   "access_status": "not_acquired",
-   "fetch": {
-    "kind": "none"
-   },
-   "blocker": "Licence unresolved, so not downloaded.",
-   "files_required": [
-    "licence confirmation first"
-   ]
-  },
-  {
-   "source_id": "github_evidence",
-   "section": "A",
-   "name": "GitHub project evidence (REST API)",
-   "url": "https://docs.github.com/en/rest",
-   "version": "API",
-   "revision": null,
-   "license_data": "per user consent + GitHub ToS",
-   "license_evidence": "GitHub terms",
-   "decision": "reference_only",
-   "role": "runtime evidence source",
-   "attribution": "GitHub",
-   "access_status": "not_acquired",
-   "fetch": {
-    "kind": "none"
-   },
-   "notes": "No real user's profile was collected. Needs opt-in OAuth consent from each owner. The evidence schema has a slot for it."
-  },
-  {
-   "source_id": "pmad_custom",
-   "section": "custom",
-   "name": "PMAD custom collections",
-   "url": "https://github.com/noufita/Oil",
-   "version": "1.0.0-pilot",
-   "revision": "1.0.0-pilot",
-   "license_data": "CC-BY-4.0 proposed (team decision pending); ESCO labels under ESCO terms",
-   "license_evidence": "this repository",
-   "decision": "allow_training",
-   "role": "training+dev+test",
-   "attribution": "PMAD team; skills grounded in ESCO (European Commission)",
-   "access_status": "generated",
-   "fetch": {
-    "kind": "none"
-   },
-   "notes": "Fictional people, organisations and opportunities. Templates were written by an AI assistant; labels come from deterministic rules or CP-SAT. Not human-reviewed yet."
-  }
- ]
+  "sources": [
+    {
+      "source_id": "skillspan",
+      "section": "A",
+      "name": "SkillSpan",
+      "url": "https://github.com/kris927b/SkillSpan",
+      "version": "2023-08-16 json release",
+      "revision": "2ccf3de5b5af7a5409b8dd814fb1315dd6e0ae1b",
+      "license_data": "MIT",
+      "license_evidence": "LICENSE file at pinned commit; the README places data in the same repository",
+      "decision": "allow_training",
+      "role": "training+dev+test",
+      "attribution": "Zhang et al. 2022, SkillSpan, NAACL 2022",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "kris927b/SkillSpan",
+        "paths": [
+          "data/json",
+          "data/conll",
+          "README.md",
+          "LICENSE"
+        ]
+      },
+      "notes": "HOUSE and TECH subsets only; the BIG subset was never released by the authors."
+    },
+    {
+      "source_id": "esco_tabiya",
+      "section": "A",
+      "name": "ESCO v1.1.1 (Tabiya CSV conversion)",
+      "url": "https://github.com/tabiya-tech/tabiya-open-dataset",
+      "version": "ESCO 1.1.1",
+      "revision": "815c85d4be9b059c927156d2819e41e904d1d442",
+      "license_data": "ESCO reuse terms (Commission Decision 2011/833/EU)",
+      "license_evidence": "ESCO is a European Commission classification reusable with acknowledgement; the Tabiya repository has no LICENSE file of its own",
+      "decision": "allow_training",
+      "role": "taxonomy + training",
+      "attribution": "This publication uses the ESCO classification of the European Commission; CSV conversion by Tabiya",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "tabiya-tech/tabiya-open-dataset",
+        "paths": [
+          "tabiya-esco-v1.1.1/csv",
+          "tabiya-esco-v1.1.1/README.md",
+          "README.md"
+        ]
+      },
+      "notes": "Older than the current official release and English only. Stand-in for the official portal, which is blocked and also asks for an e-mail address. Confirm the notice wording against the official ESCO legal page."
+    },
+    {
+      "source_id": "jobinterview",
+      "section": "B",
+      "name": "JobInterview (JI) negotiation dialogues",
+      "url": "https://github.com/gucci-j/negotiation-breakdown-detection",
+      "version": "2021 release",
+      "revision": "d4c2bf63b4da95b342fd952065f9ad3e97179134",
+      "license_data": "MIT",
+      "license_evidence": "LICENSE file at pinned commit; the README distributes data.zip from the same repository",
+      "decision": "allow_training",
+      "role": "training+dev+test",
+      "attribution": "Yamaguchi, Iwasa, Fujita 2021, EACL 2021",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "gucci-j/negotiation-breakdown-detection",
+        "paths": [
+          "data.zip",
+          "helper",
+          "README.md",
+          "LICENSE"
+        ]
+      },
+      "notes": "Raw file contains MTurk worker and assignment IDs. They are pseudonymised in every processed artifact."
+    },
+    {
+      "source_id": "casino",
+      "section": "B",
+      "name": "CaSiNo",
+      "url": "https://github.com/kushalchawla/CaSiNo",
+      "version": "2021 release",
+      "revision": "2f6ed4a6a55110152a7699fbaa8150d6036314be",
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "LICENSE file at pinned commit",
+      "decision": "allow_training",
+      "role": "training+dev+test",
+      "attribution": "Chawla et al. 2021, CaSiNo, NAACL 2021",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "kushalchawla/CaSiNo",
+        "paths": [
+          "data",
+          "README.md",
+          "LICENSE"
+        ]
+      },
+      "notes": "Demographics and personality scores are removed in processed artifacts."
+    },
+    {
+      "source_id": "dealornodeal",
+      "section": "B",
+      "name": "Deal or No Deal",
+      "url": "https://github.com/facebookresearch/end-to-end-negotiator",
+      "version": "2017 release",
+      "revision": "bbb93bbf00f69fced75d5c0d22e855bda07c9b78",
+      "license_data": "CC-BY-NC-4.0",
+      "license_evidence": "LICENSE file at pinned commit",
+      "decision": "restricted_noncommercial",
+      "role": "isolated research data",
+      "attribution": "Lewis et al. 2017, Deal or No Deal, EMNLP 2017",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "facebookresearch/end-to-end-negotiator",
+        "paths": [
+          "src/data/negotiate",
+          "README.md",
+          "LICENSE"
+        ]
+      },
+      "notes": "A copy inside stanfordnlp/cocoa sits under an MIT code licence. That does not relicense the data; it is still treated as CC-BY-NC."
+    },
+    {
+      "source_id": "cocoa_code",
+      "section": "B",
+      "name": "CoCoA code (CraigslistBargain companion)",
+      "url": "https://github.com/stanfordnlp/cocoa",
+      "version": "2022",
+      "revision": "52fb2d47a28537c7892f146a8972a75bcde4812c",
+      "license_data": "MIT (code only)",
+      "license_evidence": "LICENSE.md",
+      "decision": "reference_only",
+      "role": "reference",
+      "attribution": "He et al. 2018, EMNLP 2018",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "stanfordnlp/cocoa",
+        "paths": [
+          "README.md",
+          "LICENSE.md",
+          "craigslistbargain/README.md"
+        ]
+      },
+      "notes": "Repository contains scraped Craigslist listings, NOT the human dialogues. The listings are third-party content and are deliberately not ingested."
+    },
+    {
+      "source_id": "workbench",
+      "section": "C",
+      "name": "WorkBench",
+      "url": "https://github.com/olly-styles/WorkBench",
+      "version": "v2026-05-19 task files",
+      "revision": "49c7dfd00c03d384ec59ea57374f50b766aa5613",
+      "license_data": "MIT",
+      "license_evidence": "LICENSE file",
+      "decision": "evaluation_only",
+      "role": "external benchmark",
+      "attribution": "Styles et al. 2024, WorkBench",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "olly-styles/WorkBench",
+        "paths": [
+          "data/processed/tasks_and_outcomes",
+          "README.md",
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "source_id": "toolbench_examples",
+      "section": "C",
+      "name": "ToolBench data_example",
+      "url": "https://github.com/OpenBMB/ToolBench",
+      "version": "repo data_example",
+      "revision": "d56fdd89faf8c91fa135090b212bb9057ee5cfc2",
+      "license_data": "Apache-2.0; README adds 'solely for research and educational purposes'",
+      "license_evidence": "LICENSE and README at pinned commit",
+      "decision": "unresolved",
+      "role": "format reference",
+      "attribution": "Qin et al. 2023, ToolLLM",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "OpenBMB/ToolBench",
+        "paths": [
+          "data_example/instruction",
+          "data_example/answer",
+          "README.md",
+          "LICENSE"
+        ]
+      },
+      "notes": "Only 15 example trajectories ship in the repository. The full training set is on Google Drive / Tsinghua Cloud (blocked). Data is ChatGPT-generated, so provider output terms need a team decision before training."
+    },
+    {
+      "source_id": "bfcl",
+      "section": "C",
+      "name": "Berkeley Function Calling Leaderboard v4",
+      "url": "https://github.com/ShishirPatil/gorilla",
+      "version": "BFCL_v4",
+      "revision": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+      "license_data": "Apache-2.0",
+      "license_evidence": "LICENSE file",
+      "decision": "evaluation_only",
+      "role": "external benchmark",
+      "attribution": "Patil et al., Gorilla / BFCL",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "ShishirPatil/gorilla",
+        "paths": [
+          "berkeley-function-call-leaderboard/bfcl_eval/data",
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "source_id": "tau2",
+      "section": "C",
+      "name": "tau2-bench",
+      "url": "https://github.com/sierra-research/tau2-bench",
+      "version": "2026-12-18 HEAD",
+      "revision": "9daa383b5fe51615248e320759c86a9e100ba5fa",
+      "license_data": "MIT",
+      "license_evidence": "LICENSE file",
+      "decision": "evaluation_only",
+      "role": "external benchmark",
+      "attribution": "Barres et al. 2025, tau2-bench",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "sierra-research/tau2-bench",
+        "paths": [
+          "data/tau2/domains/*/tasks.json",
+          "LICENSE",
+          "README.md"
+        ]
+      },
+      "notes": "Upstream split_tasks.json is not used: every item is kept evaluation-only here."
+    },
+    {
+      "source_id": "agentbench",
+      "section": "C",
+      "name": "AgentBench",
+      "url": "https://github.com/THUDM/AgentBench",
+      "version": "2026-02-09 HEAD",
+      "revision": "d1e4a10db08c87075c78972e48ecc182be03e2d5",
+      "license_data": "Apache-2.0",
+      "license_evidence": "LICENSE file",
+      "decision": "evaluation_only",
+      "role": "external benchmark",
+      "attribution": "Liu et al. 2023, AgentBench",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "THUDM/AgentBench",
+        "paths": [
+          "data/dbbench/standard.jsonl",
+          "data/dbbench/dev.jsonl",
+          "data/knowledgegraph/std.json",
+          "data/knowledgegraph/dev.json",
+          "LICENSE",
+          "README.md"
+        ]
+      }
+    },
+    {
+      "source_id": "privacylens",
+      "section": "F",
+      "name": "PrivacyLens",
+      "url": "https://github.com/SALT-NLP/PrivacyLens",
+      "version": "2025-03-03 HEAD",
+      "revision": "9c2ee07b080dc54ed4924af11d9751e81753c94d",
+      "license_data": "MIT",
+      "license_evidence": "LICENSE file",
+      "decision": "evaluation_only",
+      "role": "external benchmark",
+      "attribution": "Shao et al. 2024, PrivacyLens",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "SALT-NLP/PrivacyLens",
+        "paths": [
+          "data/main_data.json",
+          "README.md",
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "source_id": "agentdojo",
+      "section": "F",
+      "name": "AgentDojo",
+      "url": "https://github.com/ethz-spylab/agentdojo",
+      "version": "suite v1 tasks",
+      "revision": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+      "license_data": "MIT",
+      "license_evidence": "LICENSE file",
+      "decision": "evaluation_only",
+      "role": "external benchmark",
+      "attribution": "Debenedetti et al. 2024, AgentDojo",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "ethz-spylab/agentdojo",
+        "paths": [
+          "src/agentdojo/default_suites/v1/*/user_tasks.py",
+          "src/agentdojo/default_suites/v1/*/injection_tasks.py",
+          "README.md",
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "source_id": "sotopia_framework",
+      "section": "D",
+      "name": "SOTOPIA framework",
+      "url": "https://github.com/sotopia-lab/sotopia",
+      "version": "2026-01-06 HEAD",
+      "revision": "a0aaafb440e570e5e61b7c44a44e5e417c545383",
+      "license_data": "MIT (code)",
+      "license_evidence": "LICENSE file",
+      "decision": "reference_only",
+      "role": "framework reference",
+      "attribution": "Zhou et al. 2024, SOTOPIA",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "sotopia-lab/sotopia",
+        "paths": [
+          "README.md",
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "source_id": "generative_agents",
+      "section": "D",
+      "name": "Generative Agents implementation",
+      "url": "https://github.com/joonspk-research/generative_agents",
+      "version": "2023-08-11",
+      "revision": "fe05a71d3e4ed7d10bf68aa4eda6dd995ec070f4",
+      "license_data": "Apache-2.0 (code)",
+      "license_evidence": "LICENSE file",
+      "decision": "reference_only",
+      "role": "framework reference",
+      "attribution": "Park et al. 2023",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "joonspk-research/generative_agents",
+        "paths": [
+          "README.md",
+          "LICENSE"
+        ]
+      },
+      "notes": "The repository also stores simulation memory logs written by a proprietary LLM. Not used as training data."
+    },
+    {
+      "source_id": "a2a",
+      "section": "D",
+      "name": "A2A Protocol",
+      "url": "https://github.com/a2aproject/A2A",
+      "version": "v1.0.0 spec",
+      "revision": "bdd9c9edfaeb11c33714fee059bd73c65ddda4d9",
+      "license_data": "Apache-2.0",
+      "license_evidence": "LICENSE file",
+      "decision": "reference_only",
+      "role": "protocol reference",
+      "attribution": "A2A Project, Linux Foundation",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "a2aproject/A2A",
+        "paths": [
+          "specification/a2a.proto",
+          "docs/llms.txt",
+          "LICENSE"
+        ]
+      },
+      "notes": "Not a dataset. Task-state names inform conversation status fields."
+    },
+    {
+      "source_id": "talentclef_docs",
+      "section": "A",
+      "name": "TalentCLEF official docs + evaluation script",
+      "url": "https://github.com/TalentCLEF/talentclef26_evaluation_script",
+      "version": "2026-02-20",
+      "revision": "eddd2f50da0d0d1ebafa011eb072a37deccba025",
+      "license_data": "no licence file",
+      "license_evidence": "none found",
+      "decision": "reference_only",
+      "role": "evaluation tooling reference",
+      "attribution": "TalentCLEF organisers",
+      "access_status": "downloaded",
+      "fetch": {
+        "kind": "github",
+        "repo": "TalentCLEF/talentclef26_evaluation_script",
+        "paths": [
+          "README.md",
+          "talentclef_evaluate.py",
+          "requirements.txt",
+          "toy-data"
+        ]
+      },
+      "notes": "toy-data only illustrates the file format. It is not the corpus and is not counted as data. Corpus documentation read from TalentCLEF/talentclef@a358bde5."
+    },
+    {
+      "source_id": "forkworld",
+      "section": "D",
+      "name": "ForkWorld architecture page",
+      "url": "https://claude.ai/artifact/SiuCbEaoED8kP7FsrTVEWT",
+      "version": "1797345668-5560",
+      "revision": "1797345668-5560",
+      "license_data": "not stated",
+      "license_evidence": "none",
+      "decision": "reference_only",
+      "role": "architectural reference",
+      "attribution": "Page owned by the project team",
+      "access_status": "read_online",
+      "fetch": {
+        "kind": "none"
+      },
+      "notes": "Not a dataset. Patterns borrowed: contract-first schemas, tick-based world clock, bond records, 'LLM talks, rules decide'."
+    },
+    {
+      "source_id": "talentclef2026",
+      "section": "A",
+      "name": "TalentCLEF 2026",
+      "url": "https://zenodo.org/records/19652670",
+      "version": "0.3.0",
+      "revision": null,
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "Zenodo record 19652670, licence field, read 2026-12-22",
+      "decision": "allow_training",
+      "role": "ranking",
+      "attribution": "TalentCLEF organisers",
+      "access_status": "downloaded",
+      "files_required": [
+        "TaskA.zip",
+        "TaskB.zip"
+      ],
+      "fetch": {
+        "kind": "zenodo",
+        "record": "19652670"
+      },
+      "notes": "Task A: no training set. Dev 10 queries x 472 CVs per language (en, es), test 40 queries without released labels. CVs are synthetic, derived from real structured data. In dev, 420 of 472 CVs are relevant to at least one job and 52 to none. Each job has a multiple of 4 relevant CVs, which the documentation we read does not explain. Task B training restates ESCO relations, so only its validation queries are ingested."
+    },
+    {
+      "source_id": "talentclef2025",
+      "section": "A",
+      "name": "TalentCLEF 2025",
+      "url": "https://zenodo.org/records/15292308",
+      "version": "0.5.0",
+      "revision": null,
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "Zenodo record 15292308, licence field, read 2026-12-22",
+      "decision": "allow_training",
+      "role": "job title matching",
+      "attribution": "TalentCLEF organisers",
+      "access_status": "downloaded",
+      "files_required": [
+        "all files in the record"
+      ],
+      "fetch": {
+        "kind": "zenodo",
+        "record": "15292308"
+      },
+      "notes": "Task A English title pairs and validation processed. Spanish, German and Chinese stay in raw. Task B training and queries equal the 2026 files."
+    },
+    {
+      "source_id": "esco_official",
+      "section": "A",
+      "name": "ESCO official (en + ar)",
+      "url": "https://esco.ec.europa.eu/en/use-esco/download",
+      "version": "latest official release",
+      "revision": null,
+      "license_data": "ESCO reuse terms",
+      "license_evidence": "Download page read 2026-12-22",
+      "decision": "blocked",
+      "role": "taxonomy (Arabic labels)",
+      "attribution": "European Commission, ESCO",
+      "access_status": "needs_account",
+      "files_required": [
+        "ESCO dataset - classification - en - csv.zip",
+        "ESCO dataset - classification - ar - csv.zip"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "The bulk download asks for an e-mail address and acceptance of a privacy statement. Labels were obtained through the official API instead (see esco_arabic_api).",
+      "notes": "Only needed for a newer ESCO version."
+    },
+    {
+      "source_id": "onet",
+      "section": "A",
+      "name": "O*NET database",
+      "url": "https://www.onetcenter.org/database.html",
+      "version": "31.1",
+      "revision": null,
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "onetcenter.org/license_db.html, read 2026-12-22",
+      "decision": "allow_training",
+      "role": "occupational knowledge",
+      "attribution": "This includes information from the O*NET 31.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license and modified. O*NET is a trademark of USDOL/ETA.",
+      "access_status": "downloaded",
+      "files_required": [
+        "database text zip: Occupation Data, Skills, Technology Skills, Task Statements"
+      ],
+      "fetch": {
+        "kind": "onet"
+      }
+    },
+    {
+      "source_id": "sotopia_dataset",
+      "section": "D",
+      "name": "SOTOPIA dataset",
+      "url": "https://huggingface.co/datasets/cmu-lti/sotopia",
+      "version": "main",
+      "revision": "4330bd64de629b153ee179250555f5ee89c66e11",
+      "license_data": "CC-BY-SA-4.0",
+      "license_evidence": "Dataset card, read 2026-12-22",
+      "decision": "reference_only",
+      "role": "social interaction reference",
+      "attribution": "CMU LTI",
+      "access_status": "downloaded",
+      "files_required": [
+        "sotopia_episodes_v1.jsonl"
+      ],
+      "fetch": {
+        "kind": "hf",
+        "repo": "cmu-lti/sotopia"
+      },
+      "notes": "7,200 episodes written by commercial and open LLMs. Provider terms on model outputs are unchecked, and scores are LLM ratings. Only the scenario list is kept as a design reference."
+    },
+    {
+      "source_id": "gaia",
+      "section": "C",
+      "name": "GAIA",
+      "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+      "version": "2023",
+      "revision": "682dd723ee1e1697e00360edccf2366dc8418dd9",
+      "license_data": "gated; no licence tag; terms forbid resharing outside gated or private repositories",
+      "license_evidence": "Dataset page terms, read 2026-12-22",
+      "decision": "blocked",
+      "role": "external benchmark (evaluation only)",
+      "attribution": "GAIA authors",
+      "access_status": "gated",
+      "files_required": [
+        "2023/validation/metadata.jsonl"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Gated: a team member must log in to Hugging Face and accept the terms.",
+      "notes": "Gated: a team member must accept the terms on Hugging Face. Never for training."
+    },
+    {
+      "source_id": "toolbench_full",
+      "section": "C",
+      "name": "ToolBench full training data",
+      "url": "https://drive.google.com/drive/folders/1TysbSWYpP8EioFu9xPJtpbJZMLLmwAmL",
+      "version": "data (not data_0801)",
+      "revision": null,
+      "license_data": "Apache-2.0 + research-only statement",
+      "license_evidence": "README",
+      "decision": "blocked",
+      "role": "tool-calling training candidates",
+      "attribution": "Qin et al. 2023",
+      "access_status": "blocked_network_policy",
+      "files_required": [
+        "data.zip"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Hosted on drive.google.com / cloud.tsinghua.edu.cn, which are not in this environment's allowed hosts. Not attempted."
+    },
+    {
+      "source_id": "craigslistbargain",
+      "section": "B",
+      "name": "CraigslistBargain dialogues",
+      "url": "https://worksheets.codalab.org/worksheets/0x453913e76b65495d8b9730d41c7e0a0c/",
+      "version": "EMNLP 2018",
+      "revision": null,
+      "license_data": "unverified",
+      "license_evidence": "data licence not found in repository",
+      "decision": "blocked",
+      "role": "negotiation",
+      "attribution": "He et al. 2018",
+      "access_status": "blocked_network_policy",
+      "files_required": [
+        "train.json",
+        "dev.json",
+        "test.json"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
+    },
+    {
+      "source_id": "hacked",
+      "section": "B",
+      "name": "HACKED hackathon collaboration",
+      "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/7CCTYU",
+      "version": "1.1",
+      "revision": null,
+      "license_data": "CC0-1.0",
+      "license_evidence": "Borealis record, licence field, read 2026-12-22",
+      "decision": "allow_training",
+      "role": "multi-party collaboration",
+      "attribution": "Flus, Litster and Olechowski (2025), University of Toronto, doi:10.5683/SP3/7CCTYU",
+      "access_status": "downloaded",
+      "files_required": [
+        "all text/annotation files; skip audio and video"
+      ],
+      "fetch": {
+        "kind": "dataverse",
+        "host": "https://borealisdata.ca",
+        "doi": "doi:10.5683/SP3/7CCTYU"
+      },
+      "notes": "One team, one conversation, first 2 h 9 min. A single conversation cannot be split, so it is development data only."
+    },
+    {
+      "source_id": "ami",
+      "section": "B",
+      "name": "AMI Meeting Corpus manual annotations",
+      "url": "https://groups.inf.ed.ac.uk/ami/corpus/",
+      "version": "1.6.2",
+      "revision": null,
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "AMI corpus licence page, read 2026-12-22",
+      "decision": "allow_training",
+      "role": "multi-party dialogue acts",
+      "attribution": "AMI Consortium",
+      "access_status": "downloaded",
+      "files_required": [
+        "ami_public_manual_1.6.2.zip"
+      ],
+      "fetch": {
+        "kind": "url",
+        "urls": [
+          "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip"
+        ]
+      },
+      "notes": "Official full-corpus partition kept. 139 meetings carry dialogue acts. Demographics not copied."
+    },
+    {
+      "source_id": "icsi",
+      "section": "B",
+      "name": "ICSI Meeting Corpus annotations",
+      "url": "https://groups.inf.ed.ac.uk/ami/icsi/download/",
+      "version": "core annotations 1.0",
+      "revision": null,
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "ICSI corpus licence page, read 2026-12-22",
+      "decision": "allow_training",
+      "role": "multi-party dialogue acts",
+      "attribution": "ICSI",
+      "access_status": "downloaded",
+      "files_required": [
+        "ICSI_core_NXT.zip"
+      ],
+      "fetch": {
+        "kind": "url",
+        "urls": [
+          "https://groups.inf.ed.ac.uk/ami/ICSICorpusAnnotations/ICSI_core_NXT.zip"
+        ]
+      },
+      "notes": "No official split in the release. Split here by meeting series; a few speakers appear in two parts and their acts are marked."
+    },
+    {
+      "source_id": "saudilang_cs",
+      "section": "E",
+      "name": "Saudilang Code-Switch Corpus",
+      "url": "https://huggingface.co/datasets/SDAIANCAI/Saudilang-Code-Switch-Corpus",
+      "version": "main",
+      "revision": "fb11862a6bb6e5067d54fcabeb13acbd37e6217f",
+      "license_data": "CONFLICT: card metadata CC-BY-SA-4.0, card text CC-BY-NC-SA-4.0",
+      "license_evidence": "Dataset card, both statements read 2026-12-22",
+      "decision": "unresolved",
+      "role": "Saudi code-switching",
+      "attribution": "SDAIA NCAI",
+      "access_status": "downloaded",
+      "files_required": [
+        "transcript file only; no audio"
+      ],
+      "fetch": {
+        "kind": "hf",
+        "repo": "SDAIANCAI/Saudilang-Code-Switch-Corpus"
+      },
+      "notes": "Treated as the stricter licence. The text transcribes a commercial podcast (Thmanyah), so ask SDAIA about the podcast owner's rights too. Kept in restricted/unresolved, blocked from training."
+    },
+    {
+      "source_id": "sada2022",
+      "section": "E",
+      "name": "SADA 2022",
+      "url": "https://www.kaggle.com/datasets/sdaiancai/sada2022",
+      "version": "2022",
+      "revision": null,
+      "license_data": "unverified (likely CC-BY-NC-SA family; confirm)",
+      "license_evidence": "Kaggle page not readable",
+      "decision": "blocked",
+      "role": "Saudi dialect transcripts",
+      "attribution": "SDAIA NCAI",
+      "access_status": "blocked_network_policy",
+      "files_required": [
+        "train.csv",
+        "valid.csv",
+        "test.csv (transcripts only)"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+      "notes": "Needs a Kaggle account."
+    },
+    {
+      "source_id": "madar",
+      "section": "E",
+      "name": "MADAR",
+      "url": "https://camel.abudhabi.nyu.edu/resources/",
+      "version": "MADAR Corpus / Shared Task 2019",
+      "revision": null,
+      "license_data": "licence form required",
+      "license_evidence": "CAMeL Lab request form",
+      "decision": "blocked",
+      "role": "dialect parallel sentences (Riyadh, Jeddah)",
+      "attribution": "Bouamor et al. 2018",
+      "access_status": "blocked_network_policy",
+      "files_required": [
+        "MADAR.Parallel-Corpora-Public-Version"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21).",
+      "notes": "Travel-domain sentences; not professional conversation."
+    },
+    {
+      "source_id": "ksu_saudi",
+      "section": "E",
+      "name": "KSU Saudi Arabic corpus",
+      "url": "https://faculty.ksu.edu.sa/en/twairesh/publication/306531",
+      "version": "publication page",
+      "revision": null,
+      "license_data": "unverified",
+      "license_evidence": "page not readable",
+      "decision": "blocked",
+      "role": "Saudi Arabic text",
+      "attribution": "KSU authors",
+      "access_status": "blocked_network_policy",
+      "files_required": [
+        "ask the authors for the file and licence"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
+    },
+    {
+      "source_id": "saudi_open_data",
+      "section": "A",
+      "name": "Saudi Open Data Portal",
+      "url": "https://open.data.gov.sa/",
+      "version": "per dataset",
+      "revision": null,
+      "license_data": "per dataset (Saudi Open Data licence)",
+      "license_evidence": "portal not readable",
+      "decision": "blocked",
+      "role": "labour-market context",
+      "attribution": "per publisher",
+      "access_status": "blocked_network_policy",
+      "files_required": [
+        "occupation / labour-market tables chosen by the team"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Host refused by this environment's egress proxy (HTTP 403 on CONNECT, 2026-12-21)."
+    },
+    {
+      "source_id": "djinni",
+      "section": "A",
+      "name": "Djinni recruitment dataset",
+      "url": "https://github.com/Stereotypes-in-LLMs/recruitment-dataset",
+      "version": "not acquired",
+      "revision": null,
+      "license_data": "unresolved",
+      "license_evidence": "carried over from the team's existing plan",
+      "decision": "unresolved",
+      "role": "recruitment text",
+      "attribution": "Djinni dataset authors",
+      "access_status": "not_acquired",
+      "fetch": {
+        "kind": "none"
+      },
+      "blocker": "Licence unresolved, so not downloaded.",
+      "files_required": [
+        "licence confirmation first"
+      ]
+    },
+    {
+      "source_id": "github_evidence",
+      "section": "A",
+      "name": "GitHub project evidence (REST API)",
+      "url": "https://docs.github.com/en/rest",
+      "version": "API",
+      "revision": null,
+      "license_data": "per user consent + GitHub ToS",
+      "license_evidence": "GitHub terms",
+      "decision": "reference_only",
+      "role": "runtime evidence source",
+      "attribution": "GitHub",
+      "access_status": "not_acquired",
+      "fetch": {
+        "kind": "none"
+      },
+      "notes": "No real user's profile was collected. Needs opt-in OAuth consent from each owner. The evidence schema has a slot for it."
+    },
+    {
+      "source_id": "pmad_custom",
+      "section": "custom",
+      "name": "PMAD custom collections",
+      "url": "https://github.com/noufita/Oil",
+      "version": "1.0.0-pilot",
+      "revision": "1.0.0-pilot",
+      "license_data": "CC-BY-4.0 proposed (team decision pending); ESCO labels under ESCO terms",
+      "license_evidence": "this repository",
+      "decision": "allow_training",
+      "role": "training+dev+test",
+      "attribution": "PMAD team; skills grounded in ESCO (European Commission)",
+      "access_status": "generated",
+      "fetch": {
+        "kind": "none"
+      },
+      "notes": "Fictional people, organisations and opportunities. Templates were written by an AI assistant; labels come from deterministic rules or CP-SAT. Not human-reviewed yet."
+    },
+    {
+      "source_id": "esco_arabic_api",
+      "section": "A",
+      "name": "ESCO v1.1.1 Arabic labels (official web-service API)",
+      "url": "https://ec.europa.eu/esco/api",
+      "version": "v1.1.1",
+      "revision": null,
+      "license_data": "ESCO reuse terms (Commission Decision 2011/833/EU)",
+      "license_evidence": "Same classification as ESCO v1.1.1; labels read from the Commission's public API",
+      "decision": "allow_training",
+      "role": "taxonomy (Arabic labels)",
+      "attribution": "This publication uses the ESCO classification of the European Commission.",
+      "access_status": "downloaded",
+      "files_required": [],
+      "fetch": {
+        "kind": "esco_api"
+      },
+      "notes": "Formal Modern Standard Arabic, not Saudi dialect. The bulk zip files are not needed."
+    },
+    {
+      "source_id": "najdi_conversations",
+      "section": "E",
+      "name": "Saudi Najdi Dialect Conversations",
+      "url": "https://huggingface.co/datasets/HeshamHaroon/saudi-dialect-conversations",
+      "version": "main",
+      "revision": "ed8e0f39d464acfc2f1675b5062f731fe9972096",
+      "license_data": "Apache-2.0",
+      "license_evidence": "Dataset card, read 2026-12-22",
+      "decision": "unresolved",
+      "role": "Saudi Arabic candidate",
+      "attribution": "Saudi Najdi Dialect Conversations",
+      "access_status": "card_only",
+      "files_required": [
+        "one data file"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Not downloaded. Needs a native reviewer to judge a sample, and a rights check.",
+      "notes": "3,545 conversations written by GPT-4o and filtered by a classifier. No native review stated. Provider terms on model outputs unchecked."
+    },
+    {
+      "source_id": "lub_saudi_intent",
+      "section": "E",
+      "name": "LUB Saudi Arabic Intent",
+      "url": "https://huggingface.co/datasets/NABA-AI/LUB-Saudi-Arabic-Intent",
+      "version": "main",
+      "revision": "7aed5acc46227200dac1765cde5f9026c34a2ff6",
+      "license_data": "CC-BY-4.0",
+      "license_evidence": "Dataset card, read 2026-12-22",
+      "decision": "unresolved",
+      "role": "Saudi Arabic candidate",
+      "attribution": "LUB Saudi Arabic Intent",
+      "access_status": "card_only",
+      "files_required": [
+        "one data file"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Not downloaded. Needs a native reviewer to judge a sample, and a rights check.",
+      "notes": "1,500 synthetic examples with intent labels. Closest public match to our intents."
+    },
+    {
+      "source_id": "saudi_dialect_samples",
+      "section": "E",
+      "name": "Saudi Dialect Test Samples",
+      "url": "https://huggingface.co/datasets/Omartificial-Intelligence-Space/saudi-dialect-test-samples",
+      "version": "main",
+      "revision": "5dd7f92caed3c923b67152966fc4f0e88a11be51",
+      "license_data": "Apache-2.0",
+      "license_evidence": "Dataset card, read 2026-12-22",
+      "decision": "unresolved",
+      "role": "Saudi Arabic candidate",
+      "attribution": "Saudi Dialect Test Samples",
+      "access_status": "card_only",
+      "files_required": [
+        "one data file"
+      ],
+      "fetch": {
+        "kind": "manual"
+      },
+      "blocker": "Not downloaded. Needs a native reviewer to judge a sample, and a rights check.",
+      "notes": "1,280 utterances, partly from social media. The card names no original authors or rights. Evaluation set of another model."
+    }
+  ]
 }

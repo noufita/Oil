@@ -7,7 +7,9 @@ Data for training and testing agents that represent people in recruitment and ha
 | Kind of data | Where | How far to trust it |
 |---|---|---|
 | **Real human data** | SkillSpan, JobInterview, CaSiNo | Expert or logged labels. Negotiation shows what people did, not what was best |
-| **Official taxonomy** | ESCO 1.1.1 pairs and relations | Edited by the European Commission. English only |
+| **Human meetings** | AMI, ICSI, HACKED | Human-labelled dialogue acts (AMI, ICSI) and themes (HACKED). HACKED is one real hackathon team |
+| **Shared-task data** | TalentCLEF 2025 and 2026 | CVs are synthetic, derived from real data. Task A is development only |
+| **Official taxonomy** | ESCO 1.1.1 (English, Arabic), O*NET 31.1 | Edited by the European Commission and the U.S. Department of Labor. The Arabic is formal, not dialect |
 | **Synthetic, rule labels** | Profiles, opportunities, relevance, mandates, tools, memory, scenarios | Correct under stated rules. No human has reviewed it |
 | **Synthetic, optimiser labels** | Teams, multi-party instances | Mathematically checked. Not a human preference |
 | **Executed trajectories** | 240 runs of two scripted policies | Real simulator logs. **No language model was run** |
@@ -42,4 +44,4 @@ python scripts/run_pipeline.py --download
 
 ## Attribution
 
-See `DATASET_LICENSES.md`. This publication uses the ESCO classification of the European Commission. Please cite Zhang et al. 2022 (SkillSpan), Yamaguchi et al. 2021 (JobInterview) and Chawla et al. 2021 (CaSiNo).
+See `DATASET_LICENSES.md`. This publication uses the ESCO classification of the European Commission. This includes information from the O*NET 31.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license and modified. O*NET is a trademark of USDOL/ETA. AMI and ICSI corpora are CC BY 4.0. Please cite Flus et al. 2025 (HACKED), the TalentCLEF organisers, Zhang et al. 2022 (SkillSpan), Yamaguchi et al. 2021 (JobInterview) and Chawla et al. 2021 (CaSiNo).

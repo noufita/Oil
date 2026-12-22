@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-pilot",
   "summary": {
-    "PASS": 28,
-    "REPORT": 4,
+    "PASS": 32,
+    "REPORT": 6,
     "PENDING": 4
   },
   "checks": [
@@ -10,8 +10,8 @@
       "check": "schema_and_required_fields",
       "status": "PASS",
       "detail": {
-        "files": 19,
-        "records": 108041,
+        "files": 28,
+        "records": 154478,
         "errors": {}
       }
     },
@@ -21,9 +21,16 @@
       "detail": {
         "records_by_source": {
           "pmad_custom": 3157,
+          "esco_arabic_api": 13821,
           "esco_tabiya": 88113,
           "skillspan": 11806,
+          "onet": 1016,
+          "talentclef2025": 28985,
+          "talentclef2026": 2400,
+          "ami": 139,
           "casino": 1030,
+          "hacked": 1,
+          "icsi": 75,
           "jobinterview": 3935
         },
         "violations": []
@@ -33,7 +40,7 @@
       "check": "record_ids_unique",
       "status": "PASS",
       "detail": {
-        "records": 108041,
+        "records": 154478,
         "duplicates": []
       }
     },
@@ -41,7 +48,7 @@
       "check": "raw_files_unchanged",
       "status": "PASS",
       "detail": {
-        "files": 234,
+        "files": 261,
         "changed": [],
         "missing": []
       }
@@ -52,6 +59,22 @@
       "detail": {
         "references_checked": 21326,
         "broken": []
+      }
+    },
+    {
+      "check": "icsi_speakers_in_two_splits",
+      "status": "REPORT",
+      "detail": {
+        "speakers": 52,
+        "shared": 4,
+        "marked_acts": 16368
+      }
+    },
+    {
+      "check": "title_pairs_disjoint_from_official_validation",
+      "status": "PASS",
+      "detail": {
+        "violations": 0
       }
     },
     {
@@ -66,8 +89,12 @@
           "conversation": 4965,
           "message_template": 48,
           "scenario_family": 30,
-          "skill_concept": 13310,
+          "skill_concept": 13858,
           "isco_unit_group": 426,
+          "soc_minor_group": 98,
+          "talentclef_translation_pair": 1996,
+          "meeting": 214,
+          "ami_person": 144,
           "posting": 263
         },
         "groups_in_two_splits": {
@@ -80,6 +107,10 @@
           "scenario_family": 0,
           "skill_concept": 0,
           "isco_unit_group": 0,
+          "soc_minor_group": 0,
+          "talentclef_translation_pair": 0,
+          "meeting": 0,
+          "ami_person": 0,
           "posting": 0
         }
       }
@@ -232,6 +263,39 @@
       }
     },
     {
+      "check": "talentclef_judgements_point_to_documents",
+      "status": "PASS",
+      "detail": {
+        "violations": []
+      }
+    },
+    {
+      "check": "talentclef_taskA_relevance_pattern",
+      "status": "REPORT",
+      "detail": {
+        "dev_cvs": 472,
+        "relevant_to_exactly_one_query": 372,
+        "relevant_counts_all_multiples_of_4": true,
+        "cvs_relevant_to_no_query": 52,
+        "note": "Ask the organisers why counts are multiples of 4."
+      }
+    },
+    {
+      "check": "meeting_acts_ordered_with_valid_replies",
+      "status": "PASS",
+      "detail": {
+        "acts": 222853,
+        "violations": 0
+      }
+    },
+    {
+      "check": "arabic_labels_contain_arabic",
+      "status": "PASS",
+      "detail": {
+        "pairs": 13821
+      }
+    },
+    {
       "check": "privacy_no_worker_ids_or_contacts",
       "status": "PASS",
       "detail": {
@@ -368,7 +432,7 @@
       "check": "benchmark_contamination",
       "status": "PASS",
       "detail": {
-        "benchmark_items": 9278,
+        "benchmark_items": 10276,
         "training_texts": 4672,
         "near": {},
         "exact": []

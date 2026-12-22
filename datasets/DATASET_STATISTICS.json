@@ -30,6 +30,32 @@
         "unsupported_claim": 55
       }
     },
+    "esco_arabic_skill_normalization": {
+      "file": "processed/D01_professional_identity_and_skills/esco_arabic_skill_normalization.jsonl.gz",
+      "collection": "D01",
+      "source": "esco_arabic_api",
+      "records": 13821,
+      "by_split": {
+        "train": 11054,
+        "test": 1383,
+        "dev": 1384
+      },
+      "usable_train": 10948,
+      "usable_dev": 1368,
+      "usable_test": 1367,
+      "excluded_reasons": {
+        "ambiguous_label": 138
+      },
+      "data_origin": "real_world_taxonomy",
+      "annotation_method": {
+        "official_taxonomy_editors": 13821
+      },
+      "language": {
+        "ar": 13821
+      },
+      "bytes": 1238682,
+      "approx_tokens_uncompressed": 3560883
+    },
     "esco_skill_normalization": {
       "file": "processed/D01_professional_identity_and_skills/esco_skill_normalization.jsonl.gz",
       "collection": "D01",
@@ -109,6 +135,30 @@
         "job": 68,
         "hackathon": 40
       }
+    },
+    "onet_occupations": {
+      "file": "processed/D02_opportunities_and_requirements/onet_occupations.jsonl.gz",
+      "collection": "D02",
+      "source": "onet",
+      "records": 1016,
+      "by_split": {
+        "test": 43,
+        "train": 850,
+        "dev": 123
+      },
+      "usable_train": 850,
+      "usable_dev": 123,
+      "usable_test": 43,
+      "excluded_reasons": {},
+      "data_origin": "real_world_taxonomy",
+      "annotation_method": {
+        "official_occupational_survey": 1016
+      },
+      "language": {
+        "en": 1016
+      },
+      "bytes": 1367117,
+      "approx_tokens_uncompressed": 2410893
     },
     "skillspan_postings": {
       "file": "processed/D02_opportunities_and_requirements/skillspan_postings.jsonl.gz",
@@ -197,6 +247,111 @@
       "bytes": 2947159,
       "approx_tokens_uncompressed": 2491952
     },
+    "talentclef2025_title_matching": {
+      "file": "processed/D03_recruitment_matching/talentclef2025_title_matching.jsonl.gz",
+      "collection": "D03",
+      "source": "talentclef2025",
+      "records": 28985,
+      "by_split": {
+        "train": 28880,
+        "dev": 105
+      },
+      "usable_train": 27439,
+      "usable_dev": 105,
+      "usable_test": 0,
+      "excluded_reasons": {
+        "title_also_in_official_validation": 1441
+      },
+      "data_origin": "real_world_taxonomy",
+      "annotation_method": {
+        "official_taxonomy_synonyms": 28880,
+        "official_relevance_judgements_as_released": 105
+      },
+      "language": {
+        "en": 28985
+      },
+      "bytes": 847578,
+      "approx_tokens_uncompressed": 5471032
+    },
+    "talentclef2026_taskA_documents": {
+      "file": "processed/D03_recruitment_matching/talentclef2026_taskA_documents.jsonl.gz",
+      "collection": "D03",
+      "source": "talentclef2026",
+      "records": 1996,
+      "by_split": {
+        "dev": 964,
+        "test": 1032
+      },
+      "usable_train": 0,
+      "usable_dev": 964,
+      "usable_test": 1032,
+      "excluded_reasons": {},
+      "data_origin": "real_world_derived_synthetic",
+      "annotation_method": {
+        "none (document)": 1996
+      },
+      "language": {
+        "en": 998,
+        "es": 998
+      },
+      "bytes": 2172929,
+      "approx_tokens_uncompressed": 2256332,
+      "class_distribution": {
+        "cv:en": 948,
+        "cv:es": 948,
+        "job:en": 50,
+        "job:es": 50
+      }
+    },
+    "talentclef2026_taskA_queries": {
+      "file": "processed/D03_recruitment_matching/talentclef2026_taskA_queries.jsonl",
+      "collection": "D03",
+      "source": "talentclef2026",
+      "records": 100,
+      "by_split": {
+        "dev": 20,
+        "test": 80
+      },
+      "usable_train": 0,
+      "usable_dev": 20,
+      "usable_test": 0,
+      "excluded_reasons": {
+        "official_test_labels_not_released": 80
+      },
+      "data_origin": "real_world_derived_synthetic",
+      "annotation_method": {
+        "official_relevance_judgements_as_released": 20,
+        "labels_not_released": 80
+      },
+      "language": {
+        "en": 50,
+        "es": 50
+      },
+      "bytes": 95006,
+      "approx_tokens_uncompressed": 23726
+    },
+    "talentclef2026_taskB_validation": {
+      "file": "processed/D03_recruitment_matching/talentclef2026_taskB_validation.jsonl.gz",
+      "collection": "D03",
+      "source": "talentclef2026",
+      "records": 304,
+      "by_split": {
+        "dev": 304
+      },
+      "usable_train": 0,
+      "usable_dev": 304,
+      "usable_test": 0,
+      "excluded_reasons": {},
+      "data_origin": "real_world_taxonomy",
+      "annotation_method": {
+        "official_graded_relevance": 304
+      },
+      "language": {
+        "en": 304
+      },
+      "bytes": 894317,
+      "approx_tokens_uncompressed": 700704
+    },
     "team_formation": {
       "file": "processed/D04_team_formation/team_formation.jsonl",
       "collection": "D04",
@@ -282,6 +437,30 @@
       "bytes": 430460,
       "approx_tokens_uncompressed": 107551
     },
+    "ami_meetings": {
+      "file": "processed/D06_communication_and_negotiation/ami_meetings.jsonl.gz",
+      "collection": "D06",
+      "source": "ami",
+      "records": 139,
+      "by_split": {
+        "train": 98,
+        "dev": 21,
+        "test": 20
+      },
+      "usable_train": 98,
+      "usable_dev": 21,
+      "usable_test": 20,
+      "excluded_reasons": {},
+      "data_origin": "real_human_data",
+      "annotation_method": {
+        "human_dialogue_act_annotation": 139
+      },
+      "language": {
+        "en": 139
+      },
+      "bytes": 2834635,
+      "approx_tokens_uncompressed": 6643447
+    },
     "casino": {
       "file": "processed/D06_communication_and_negotiation/casino.jsonl.gz",
       "collection": "D06",
@@ -348,6 +527,52 @@
         "rejection": 10,
         "clarification": 7
       }
+    },
+    "hacked_hackathon": {
+      "file": "processed/D06_communication_and_negotiation/hacked_hackathon.jsonl.gz",
+      "collection": "D06",
+      "source": "hacked",
+      "records": 1,
+      "by_split": {
+        "dev": 1
+      },
+      "usable_train": 0,
+      "usable_dev": 1,
+      "usable_test": 0,
+      "excluded_reasons": {},
+      "data_origin": "real_human_data",
+      "annotation_method": {
+        "human_qualitative_coding": 1
+      },
+      "language": {
+        "en": 1
+      },
+      "bytes": 44152,
+      "approx_tokens_uncompressed": 70335
+    },
+    "icsi_meetings": {
+      "file": "processed/D06_communication_and_negotiation/icsi_meetings.jsonl.gz",
+      "collection": "D06",
+      "source": "icsi",
+      "records": 75,
+      "by_split": {
+        "train": 37,
+        "test": 15,
+        "dev": 23
+      },
+      "usable_train": 37,
+      "usable_dev": 23,
+      "usable_test": 15,
+      "excluded_reasons": {},
+      "data_origin": "real_human_data",
+      "annotation_method": {
+        "human_dialogue_act_annotation": 75
+      },
+      "language": {
+        "en": 75
+      },
+      "bytes": 3036566,
+      "approx_tokens_uncompressed": 6943442
     },
     "jobinterview": {
       "file": "processed/D06_communication_and_negotiation/jobinterview.jsonl.gz",
@@ -578,10 +803,10 @@
   "evaluation": {
     "internal": {
       "skill_extraction": {
-        "items": 11984,
+        "items": 13351,
         "by_origin": {
           "real_human_data": 3569,
-          "real_world_taxonomy": 8415
+          "real_world_taxonomy": 9782
         },
         "status": "ready_for_pilot_use"
       },
@@ -645,9 +870,10 @@
         "status": "ready_for_pilot_use"
       },
       "communication": {
-        "items": 42,
+        "items": 77,
         "by_origin": {
-          "model_authored_template": 42
+          "model_authored_template": 42,
+          "real_human_data": 35
         },
         "status": "ready_for_pilot_use"
       },
@@ -756,6 +982,13 @@
           "literature": 87
         }
       },
+      "talentclef2026": {
+        "items": 998,
+        "categories": {
+          "development": 482,
+          "test": 516
+        }
+      },
       "agentdojo": {
         "items": 113,
         "categories": {
@@ -784,6 +1017,10 @@
       "esco_normalization": {
         "train": 66973,
         "dev": 8476
+      },
+      "esco_normalization_arabic": {
+        "train": 10948,
+        "dev": 1368
       }
     },
     "opportunity_extraction": {
@@ -808,6 +1045,52 @@
       "esco_occupation_skill": {
         "train": 2326,
         "dev": 388
+      },
+      "talentclef2026_taskA_en": {
+        "train": 0,
+        "dev": 472,
+        "dev_queries": 10
+      },
+      "talentclef2026_taskA_es": {
+        "train": 0,
+        "dev": 472,
+        "dev_queries": 10
+      },
+      "talentclef2025_job_titles": {
+        "train": 27439,
+        "dev": 105
+      }
+    },
+    "dialogue_act_classification": {
+      "ami": {
+        "train": 77595,
+        "dev": 17305,
+        "train_professional_acts": {
+          "none": 64765,
+          "proposal": 6607,
+          "question": 2907,
+          "request_for_opinion": 1639,
+          "offer": 1031,
+          "request_for_proposal": 517,
+          "clarification_request": 129
+        }
+      },
+      "icsi": {
+        "train": 61350,
+        "dev": 29318,
+        "train_professional_acts": {
+          "none": 53032,
+          "acceptance": 3496,
+          "proposal": 1986,
+          "understanding_check": 1130,
+          "rejection": 507,
+          "command": 418,
+          "commitment": 225,
+          "non_committal": 182,
+          "partial_acceptance": 160,
+          "partial_rejection": 109,
+          "repetition_request": 105
+        }
       }
     },
     "negotiation_action_prediction": {
@@ -933,6 +1216,129 @@
         "perspectives:test": 1052,
         "scenario_groups": 2284,
         "scenario_groups_crossing_official_splits": 0
+      }
+    },
+    "external": {
+      "talentclef": {
+        "taskA_development_en": {
+          "cv": 472,
+          "job": 10
+        },
+        "taskA_development_es": {
+          "cv": 472,
+          "job": 10
+        },
+        "taskA_test_en": {
+          "cv": 476,
+          "job": 40
+        },
+        "taskA_test_es": {
+          "cv": 476,
+          "job": 40
+        },
+        "taskB": {
+          "train_pairs": 114686,
+          "train_pairs_already_in_esco_v1_1_1": 108716,
+          "validation_queries": 304,
+          "validation_titles_also_esco_train_titles": 8,
+          "test_queries_unlabelled": 1139
+        },
+        "titles_2025": {
+          "train": 28880,
+          "train_blocked_overlap": 1441,
+          "validation_queries": 105,
+          "validation_corpus": 2619
+        }
+      },
+      "onet": {
+        "occupations": 1016,
+        "with_tasks": 923,
+        "with_software": 923,
+        "task_statements": 18838,
+        "software_links": 31821
+      },
+      "esco_arabic": {
+        "concepts": {
+          "occupation": 3007,
+          "skill": 13896
+        },
+        "with_arabic_label": {
+          "occupation": 3007,
+          "skill": 13896
+        },
+        "with_arabic_alternatives": 87,
+        "skill_pairs": 13821,
+        "ambiguous": 138
+      },
+      "ami": {
+        "meetings": 139,
+        "acts": 110769,
+        "dropped": {
+          "no_words": 7118,
+          "untyped": 28,
+          "incomplete_pair": 2192,
+          "pair_without_text": 3,
+          "pair_links_act_to_itself": 11
+        },
+        "pair_order": {
+          "target_later": 24346,
+          "source_later": 494
+        },
+        "by_split": {
+          "train": 98,
+          "dev": 21,
+          "test": 20
+        }
+      },
+      "icsi": {
+        "meetings": 75,
+        "acts": 111178,
+        "dropped": {
+          "no_words": 321,
+          "untyped": 1
+        },
+        "speakers": {
+          "train": 33,
+          "test": 13,
+          "dev": 10
+        },
+        "speakers_shared": {
+          "train_dev": 3,
+          "train_test": 1,
+          "dev_test": 0
+        },
+        "acts_by_shared_speakers": 16368,
+        "by_split": {
+          "train": 37,
+          "test": 15,
+          "dev": 23
+        }
+      },
+      "hacked": {
+        "segments": 906,
+        "coded": 243,
+        "themes": {
+          "Project": 97,
+          "Team process": 36,
+          "Hackathon features": 29,
+          "Team dynamics": 27,
+          "Self-awareness": 26,
+          "Design process": 21,
+          "Team goal": 19,
+          "Alignment of goals": 18,
+          "Individual goal": 12,
+          "Clarification": 8
+        }
+      },
+      "sotopia": {
+        "scenarios": 90,
+        "episodes": 7200
+      },
+      "saudilang": {
+        "segments": 3296,
+        "code_switched": 1517,
+        "episodes": 3,
+        "speakers": 4
       }
     }
   }

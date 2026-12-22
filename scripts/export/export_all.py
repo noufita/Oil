@@ -91,13 +91,27 @@ def ranking():
     save("recruitment_ranking", "esco_occupation_skill", ((sp, tag(r, query_id=r["query_id"], query=r["query"], aliases=r["query_aliases"], essential=r["essential_skill_ids"], optional=r["optional_skill_ids"])) for sp, r in rows("D03/esco_occupation_skill_relevance.jsonl.gz")), gz=True)
 
 
+def talentclef():
+    d = OUT / "recruitment_ranking"; st = STATS["recruitment_ranking"]  # development only: Task A has no training set
+    for lang in ("en", "es"):
+        D = [r for _, r in rows("D03/talentclef2026_taskA_documents.jsonl.gz", lambda r: r["language"] == lang)]; Q = [r for _, r in rows("D03/talentclef2026_taskA_queries.jsonl", lambda r: r["language"] == lang)]
+        for k, n in (("job", "queries"), ("cv", "corpus")): write_jsonl(d / f"talentclef2026_taskA_{lang}.dev.{n}.jsonl.gz", [tag(r, id=r["official_id"], text=r["text"]) for r in D if r["document_type"] == k])
+        (d / f"talentclef2026_taskA_{lang}.dev.qrels.tsv").write_text("".join(f"{q['official_query_id']}\t0\t{x}\t1\n" for q in Q for x in q["relevant_document_ids"])); st[f"talentclef2026_taskA_{lang}"] = dict(train=0, dev=sum(len(q["relevant_document_ids"]) for q in Q), dev_queries=len(Q))
+    write_jsonl(d / "talentclef2026_taskB.dev.jsonl.gz", [tag(r, query_id=r["official_query_id"], query=r["query"], graded_skill_ids=r["graded_skill_ids"]) for _, r in rows("D03/talentclef2026_taskB_validation.jsonl.gz")])
+    save("recruitment_ranking", "talentclef2025_job_titles", ((sp, tag(r, title=r["title"], matching_titles=r["matching_titles"])) for sp, r in rows("D03/talentclef2025_title_matching.jsonl.gz")), gz=True)
+
+
 def main():
     save("skill_extraction", "skillspan_bio", ((sp, tag(r, tokens=r["tokens"], tags_skill=r["tags_skill"], tags_knowledge=r["tags_knowledge"])) for sp, r in rows("D01/skillspan_sentences.jsonl.gz")), gz=True)
     save("skill_extraction", "custom_cv_offsets", ((sp, tag(r, text=r["cv_text"], entities=r["skill_mentions"])) for sp, r in rows("D01/custom_profiles.jsonl")))
     save("skill_extraction", "esco_normalization", ((sp, tag(r, mention=r["mention"], skill_id=r["skill_id"], skill_label=r["skill_label"])) for sp, r in rows("D01/esco_skill_normalization.jsonl.gz")), gz=True)
     save("opportunity_extraction", "custom_structured", ((sp, tag(r, text=r["text"], target=r["labels"])) for sp, r in rows("D02/custom_opportunities.jsonl")))
     save("opportunity_extraction", "skillspan_posting_skills", ((sp, tag(r, text=r["text"], target=r["labels"])) for sp, r in rows("D02/skillspan_postings.jsonl.gz")), gz=True)
-    ranking()
+    save("skill_extraction", "esco_normalization_arabic", ((sp, tag(r, mention=r["mention"], skill_id=r["skill_id"], skill_label=r["skill_label"])) for sp, r in rows("D01/esco_arabic_skill_normalization.jsonl.gz")), gz=True)
+    ranking(); talentclef()
+    for n, act in (("ami", "act"), ("icsi", "act")):
+        b = save("dialogue_act_classification", n, ((sp, tag(r, conversation_id=r["conversation_id"], i=a["i"], speaker=a["speaker"], text=a["text"], label=a[act], professional_act=a["professional_act"], reply_to=a["reply_to"], reply_type=a["reply_type"], **({"speaker_in_train": a["speaker_in_train"]} if sp != "train" and "speaker_in_train" in a else {}))) for sp, r in rows(f"D06/{n}_meetings.jsonl.gz") for a in r["acts"]), gz=True)
+        STATS["dialogue_act_classification"][n]["train_professional_acts"] = dict(Counter(x["professional_act"] or "none" for x in b["train"]).most_common())
     b = save("negotiation_action_prediction", "observed_next_act", negotiation(), gz=True); STATS["negotiation_action_prediction"]["train_label_counts"] = dict(Counter(x["label"] for x in b["train"]))
     b = save("agent_action_selection", "mandate_and_scenarios", action_selection()); STATS["agent_action_selection"]["train_label_counts"] = dict(Counter(x["label"] for x in b["train"]))
     b = save("central_llm_sft", "chat", sft()); STATS["central_llm_sft"]["train_task_counts"] = dict(Counter(x["task"] for x in b["train"]))

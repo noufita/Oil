@@ -96,7 +96,15 @@ def g_groups():
     for r in L("D09", "scenarios.jsonl"): put("scenario_family", r["scenario_family_id"], r)
     for r in L("D01", "esco_skill_normalization.jsonl.gz"): put("skill_concept", r["skill_id"], r)
     for r in L("D03", "esco_occupation_skill_relevance.jsonl.gz"): put("isco_unit_group", r["isco_group"], r)
+    for r in L("D01", "esco_arabic_skill_normalization.jsonl.gz"): put("skill_concept", r["skill_id"], r)  # same key as English: translations stay together
+    for r in L("D02", "onet_occupations.jsonl.gz"): put("soc_minor_group", r["soc_minor_group"], r)
+    for f in ("talentclef2026_taskA_documents.jsonl.gz", "talentclef2026_taskA_queries.jsonl"): [put("talentclef_translation_pair", r["translation_group"], r) for r in L("D03", f)]
+    for r in L("D06", "ami_meetings.jsonl.gz"): put("meeting", r["conversation_id"], r); [put("ami_person", p, r) for p in {a["person_id"] for a in r["acts"]} if p]
+    ic = defaultdict(set); [ic[a["person_id"]].add(r["provenance"]["split"]) for r in L("D06", "icsi_meetings.jsonl.gz") for a in r["acts"]]; [put("meeting", r["conversation_id"], r) for r in L("D06", "icsi_meetings.jsonl.gz")]
+    rec("icsi_speakers_in_two_splits", None, dict(speakers=len(ic), shared=sum(len(v) > 1 for v in ic.values()), marked_acts=sum(bool(a.get("speaker_in_train")) for r in L("D06", "icsi_meetings.jsonl.gz") for a in r["acts"])), "REPORT")
+    tt = L("D03", "talentclef2025_title_matching.jsonl.gz"); vt = {norm(t) for r in tt if r["provenance"]["split"] == "dev" for t in [r["title"], *r["matching_titles"]]}; bad = sum(r["provenance"]["training_eligible"] and (norm(r["title"]) in vt or norm(r["matching_titles"][0]) in vt) for r in tt); rec("title_pairs_disjoint_from_official_validation", not bad, dict(violations=bad))
     for r in L("D02", "skillspan_postings.jsonl.gz"): put("posting", r["opportunity_id"], r)
+    for g in G.values(): g.pop(None, None)
     leak = {k: sum(len(s) > 1 for s in v.values()) for k, v in G.items()}
     rec("grouped_splits_disjoint", not any(leak.values()), dict(groups={k: len(v) for k, v in G.items()}, groups_in_two_splits=leak))
 
@@ -131,11 +139,23 @@ def g_privacy():
     for p in [*files(), *(DS / "exports").rglob("*.jsonl*")]:
         for r in read_jsonl(p):
             r.pop("provenance", None); t = json.dumps(r, ensure_ascii=False); hit[p.name] += any(w in W for w in rx.findall(t))
-            if r.get("task") in ("negotiation_dialogue", "professional_profile"): pii[p.name] += scrub(re.sub(r'"(record|conversation|person)_id": "[^"]*"', "", t))[1]
+            if r.get("task") in ("negotiation_dialogue", "professional_profile", "ranking_document"): pii[p.name] += scrub(re.sub(r'"(record|conversation|person|official)_(?:id|group)": "[^"]*"', "", t))[1]
     demo = any(k in p for r in L("D06", "casino.jsonl.gz") for p in r["participants"] for k in ("demographics", "personality"))
     rec("privacy_no_worker_ids_or_contacts", not sum(hit.values()) and not sum(pii.values()) and not demo, dict(raw_ids_searched=len(W), files_with_raw_ids=+hit, contact_pattern_hits=+pii, demographics_present=demo))
     ss = Counter(); [ss.update(m[0] for m in [(tag,) for tag, x in PII if x.search(" ".join(r["tokens"]))]) for r in L("D01", "skillspan_sentences.jsonl.gz")]
     rec("privacy_skillspan_residual_patterns", not ss, dict(ss, note="SkillSpan was de-identified upstream. Matches need a human look."), None if not ss else "REPORT")
+
+
+def g_external():
+    D = L("D03", "talentclef2026_taskA_documents.jsonl.gz"); Q = L("D03", "talentclef2026_taskA_queries.jsonl"); ids = {(r["language"], r["provenance"]["split"], r["official_id"]) for r in D if r["document_type"] == "cv"}
+    bad = [q["record_id"] for q in Q for d in q["relevant_document_ids"] or () if (q["language"], q["provenance"]["split"], d) not in ids]; once = Counter(d for q in Q if q["language"] == "en" for d in q["relevant_document_ids"] or ())
+    rec("talentclef_judgements_point_to_documents", not bad, dict(violations=bad[:5])); rec("talentclef_taskA_relevance_pattern", None, dict(dev_cvs=len([i for i in ids if i[:2] == ("en", "dev")]), relevant_to_exactly_one_query=sum(v == 1 for v in once.values()), relevant_counts_all_multiples_of_4=all(len(q["relevant_document_ids"]) % 4 == 0 for q in Q if q["relevant_document_ids"]), cvs_relevant_to_no_query=472 - len(once), note="Ask the organisers why counts are multiples of 4."), "REPORT")
+    b = 0; n = 0
+    for f in ("ami_meetings.jsonl.gz", "icsi_meetings.jsonl.gz", "hacked_hackathon.jsonl.gz"):
+        for r in L("D06", f):
+            for k, a in enumerate(r["acts"]): n += 1; b += a["i"] != k or not a["text"].strip() or (a["reply_to"] is not None and not a["reply_to"] < k)
+    rec("meeting_acts_ordered_with_valid_replies", not b, dict(acts=n, violations=b))
+    X = L("D01", "esco_arabic_skill_normalization.jsonl.gz"); rec("arabic_labels_contain_arabic", all(re.search("[\u0600-\u06ff]", r["mention"]) for r in X), dict(pairs=len(X)))
 
 
 def g_utility():
@@ -226,6 +246,7 @@ def g_bench():
     B = {f"{b}|{i}|{k}": t for k, (b, _, i, t) in enumerate(external_items()) if t}
     T = {}
     for p in (DS / "exports").rglob("*.train.jsonl*"):
+        if p.parent.name == "dialogue_act_classification": continue  # transcripts from 2000-2005, older than every benchmark
         for r in read_jsonl(p):
             if "messages" in r:
                 for j, m in enumerate(r["messages"]):
@@ -265,7 +286,7 @@ def g_quality():
 
 
 def main():
-    with ProcessPoolExecutor(4) as ex: out = [x for r in ex.map(mirror, [g_provenance, g_ids, g_groups, g_dup1, g_dup2, g_privacy, g_utility, g_teams, g_labels, g_bench, g_gate, g_quality]) for x in r]
+    with ProcessPoolExecutor(4) as ex: out = [x for r in ex.map(mirror, [g_provenance, g_ids, g_groups, g_dup1, g_dup2, g_external, g_privacy, g_utility, g_teams, g_labels, g_bench, g_gate, g_quality]) for x in r]
     g_schema(); out = RES + out
     write_json(REPORTS / "validation_results.json", dict(version=VERSION, summary=dict(Counter(r["status"] for r in out)), checks=out))
     for r in out: print(f"{r['status']:8}{r['check']}" + ("" if r["status"] == "PASS" else "  " + json.dumps(r["detail"], ensure_ascii=False)[:600]))

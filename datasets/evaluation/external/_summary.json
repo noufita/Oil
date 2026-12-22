@@ -62,6 +62,13 @@
       "literature": 87
     }
   },
+  "talentclef2026": {
+    "items": 998,
+    "categories": {
+      "development": 482,
+      "test": 516
+    }
+  },
   "agentdojo": {
     "items": 113,
     "categories": {

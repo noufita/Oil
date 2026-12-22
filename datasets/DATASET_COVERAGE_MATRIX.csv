@@ -1,13 +1,14 @@
 capability,human_or_taxonomy_train,synthetic_train,dev,test,independent_human_labels,main_gap
 skill_extraction,3705,142,2503,3627,yes,English only; no BIG subset
-skill_normalization,66973,0,8476,8415,no,English only; Arabic ESCO blocked
-opportunity_understanding,97,64,50,87,yes,Human labels cover skills only
-recruitment_ranking,2326,517,524,422,no,No independent human relevance; TalentCLEF blocked
-team_formation,0,48,16,16,no,No observed human team choices; HACKED blocked
+skill_normalization,77921,0,9844,9782,no,"Arabic labels are formal, not dialect"
+opportunity_understanding,947,64,173,130,yes,Human labels cover skills only
+recruitment_ranking,29765,517,953,422,no,No candidate-job training labels from people; TalentCLEF Task A is development only and in English and Spanish
+team_formation,0,48,16,16,no,No observed human team choices beyond one hackathon transcript
 personal_alignment,0,304,94,94,no,Rule labels; needs human agreement check
 two_party_negotiation,2551,0,180,304,yes,Human but not optimal; not professional teams
-multi_party_negotiation,0,36,12,12,no,Instances without dialogue; AMI/ICSI/HACKED blocked
+multi_party_negotiation,0,36,12,12,no,Instances have payoffs but no dialogue; meetings have dialogue but no payoffs
 communication_acts,0,81,39,42,no,48 templates; needs human-written messages
+human_meeting_dialogue,135,0,45,35,yes,"Rows are whole meetings. Design and research meetings, not hiring; one real hackathon"
 tool_calling_and_planning,0,224,70,70,no,"Rule labels, 12 situation classes; ToolBench blocked"
 memory,0,72,24,24,no,"Six case types, short histories"
 autonomous_behavior,0,80,20,20,no,Scripted policies only

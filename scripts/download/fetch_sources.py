@@ -4,7 +4,7 @@
   python scripts/download/fetch_sources.py ami onet   # selected sources
 Never overwrites an existing raw directory. Blocked hosts are recorded in reports/access_log.json, not worked around.
 """
-import datetime, glob, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
+import datetime, glob, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -20,6 +20,14 @@ def get(url, dest=None, timeout=120):
             return r.read()
         with open(dest, "wb") as f:
             shutil.copyfileobj(r, f)
+
+
+def retry(url, dest):
+    for i in range(4):
+        try: return get(url, dest)
+        except OSError:
+            if i == 3: raise
+            time.sleep(3 * 2 ** i)
 
 
 def github(s, out):
@@ -41,7 +49,7 @@ def zenodo(s, out):
     print(s["source_id"], "version", rec["metadata"].get("version"), "licence", rec["metadata"].get("license"))
     for f in rec["files"]:
         if not TEXT_ONLY.search(f["key"]):
-            get(f["links"]["self"], out / Path(f["key"]).name)
+            retry(f["links"]["self"], out / Path(f["key"]).name)
 
 
 def hf(s, out):
@@ -68,10 +76,11 @@ def dataverse(s, out):
 def onet(s, out):
     page = get("https://www.onetcenter.org/database.html").decode("utf-8", "replace")
     (out / "database.html").write_text(page)
-    zips = sorted(set(re.findall(r'href="(/dl_files/database/db_[\d_]+_text\.zip)"', page)))
+    zips = sorted(set(re.findall(r"/dl_files/database/db_[\d_]+_(?:text|tsv|csv|excel)\.zip", page)))
+    zips.sort(key=lambda z: z.endswith("_excel.zip"))   # plain text first
     if not zips:
-        raise RuntimeError("no text-format zip link found on the O*NET database page")
-    get("https://www.onetcenter.org" + zips[-1], out / Path(zips[-1]).name)
+        raise RuntimeError("no database zip link found on the O*NET database page")
+    get("https://www.onetcenter.org" + zips[0], out / Path(zips[0]).name)
 
 
 def url(s, out):
@@ -106,6 +115,7 @@ def run(s):
 def main():
     want = set(sys.argv[1:])
     srcs = [s for s in registry().values() if not want or s["source_id"] in want]
+    if "--checksums-only" in want: srcs = []
     with ThreadPoolExecutor(4) as ex:
         res = list(ex.map(run, srcs))
     for r in res:
