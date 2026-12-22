@@ -1,10 +1,10 @@
 """Individual model performance on single-step tasks (dev rows only), with non-learned baselines beside the untrained model.
 
-skill_spans     SkillSpan dev, human expert spans, 120 seeded sentences   baseline: ESCO dictionary match
+skill_spans     SkillSpan dev, human expert spans, 80 seeded sentences   baseline: ESCO dictionary match
 relevance       custom dev pairs, labels made by rules (0-3)              baselines: TF-IDF, requirement word overlap
 owner_identity  questions about an owner answered from the owner's record  baseline: always "confirmed"
 memory          D08 dev cases, labels made by rules                        baseline: newest matching record
-talentclef      BM25 over 472 real-format CVs, 10 English dev queries; the model re-scores the top 10 per query"""
+talentclef      BM25 over 472 real-format CVs, 10 English dev queries. Scripted only: BM25 leaves the top 10 almost saturated, so model re-scoring could not show a gain"""
 import json, math, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -25,7 +25,7 @@ def spans(tags):
 
 
 def skill_rows():
-    R = read_jsonl(DS / "exports/skill_extraction/skillspan_bio.dev.jsonl.gz"); r = rng("exp_skill"); r.shuffle(R); return R[:120]
+    R = read_jsonl(DS / "exports/skill_extraction/skillspan_bio.dev.jsonl.gz"); r = rng("exp_skill"); r.shuffle(R); return R[:80]
 
 
 def locate(toks, phrase):
@@ -82,8 +82,8 @@ Answer in JSON: status, reply (one or two sentences to the person who asked). Th
 
 
 def identity_rows():
-    """Five questions per owner, 32 dev owners. Expected status follows from the structured record."""
-    P = [p for p in dev("D01", "custom_profiles.jsonl") if p["variant"] == "anchor"]; every = {s["label"] for p in P for s in p["skills"]}; out = []
+    """Up to five questions per owner, 16 dev owners. Expected status follows from the structured record."""
+    P = [p for p in dev("D01", "custom_profiles.jsonl") if p["variant"] == "anchor"][:16]; every = {s["label"] for p in P for s in p["skills"]}; out = []
     for p in P:
         r = rng("identity", p["profile_id"]); by = defaultdict(list); has = " ".join([*(s["label"] for s in p["skills"]), p["cv_text"]]).lower()
         for s in p["skills"]:

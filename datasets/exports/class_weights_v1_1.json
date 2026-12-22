@@ -1,0 +1,23 @@
+{
+  "rule": "n / (classes x count), at most 20",
+  "weights": {
+    "observed_next_act_v1_1": {
+      "message": 0.25,
+      "offer": 1.54,
+      "accept": 3.067,
+      "reject": 20,
+      "walk_away": 20
+    },
+    "offer_response_v1_1": {
+      "accept": 0.454,
+      "keep_talking": 0.554,
+      "counter_offer": 1.246,
+      "reject": 5.509,
+      "walk_away": 20
+    },
+    "breakdown_v1_1": {
+      "agreement": 0.521,
+      "breakdown": 12.649
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "dev_counts": {
+    "keep_talking": 87,
+    "counter_offer": 38,
+    "accept": 170,
+    "reject": 33,
+    "walk_away": 3
+  },
+  "train_counts": {
+    "keep_talking": 1134,
+    "accept": 1384,
+    "counter_offer": 504,
+    "reject": 114,
+    "walk_away": 4
+  },
+  "majority": {
+    "accuracy": 0.514,
+    "macro_f1": 0.136,
+    "recall": {
+      "accept": 1.0,
+      "keep_talking": 0.0,
+      "counter_offer": 0.0,
+      "reject": 0.0,
+      "walk_away": 0.0
+    },
+    "precision": {
+      "accept": 0.514,
+      "keep_talking": 0.0,
+      "counter_offer": 0.0,
+      "reject": 0.0,
+      "walk_away": 0.0
+    }
+  },
+  "linear_unweighted": {
+    "accuracy": 0.647,
+    "macro_f1": 0.379,
+    "recall": {
+      "accept": 0.841,
+      "keep_talking": 0.678,
+      "counter_offer": 0.079,
+      "reject": 0.273,
+      "walk_away": 0.0
+    },
+    "precision": {
+      "accept": 0.704,
+      "keep_talking": 0.546,
+      "counter_offer": 0.429,
+      "reject": 0.692,
+      "walk_away": 0.0
+    },
+    "reject_on_casino_only": {
+      "rows": 159,
+      "rejections": 33,
+      "found": 9,
+      "false_alarms": 4
+    }
+  },
+  "linear_class_weighted": {
+    "accuracy": 0.628,
+    "macro_f1": 0.472,
+    "recall": {
+      "accept": 0.7,
+      "keep_talking": 0.471,
+      "counter_offer": 0.553,
+      "reject": 0.818,
+      "walk_away": 0.0
+    },
+    "precision": {
+      "accept": 0.856,
+      "keep_talking": 0.547,
+      "counter_offer": 0.292,
+      "reject": 0.614,
+      "walk_away": 0.0
+    },
+    "reject_on_casino_only": {
+      "rows": 159,
+      "rejections": 33,
+      "found": 27,
+      "false_alarms": 17
+    }
+  },
+  "casino_person_overlap": {
+    "train_rows_each": 174,
+    "dev_rows": 144,
+    "macro_f1_clean": [
+      0.755,
+      0.0
+    ],
+    "macro_f1_overlapping": [
+      0.809,
+      0.013
+    ],
+    "note": "accept vs not, 20 resamples (mean, sd)"
+  },
+  "breakdown": {
+    "train_breakdowns": 67,
+    "dev_breakdowns": 6,
+    "dev_dialogues": 198,
+    "average_precision": 0.408,
+    "chance": 0.03,
+    "found_in_top_20": 4
+  }
+}

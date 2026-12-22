@@ -1,0 +1,92 @@
+{
+  "casino_participants": {
+    "people": 846,
+    "dialogues": {
+      "test": 165,
+      "dev": 128,
+      "train": 737
+    },
+    "held_out_dialogues_with_a_train_person": {
+      "dev": 114,
+      "test": 141
+    }
+  },
+  "negotiation": {
+    "observed_next_act_v1_1": {
+      "train": {
+        "rows": 24962,
+        "labels": {
+          "message": 19963,
+          "offer": 3241,
+          "accept": 1628,
+          "reject": 114,
+          "walk_away": 16
+        },
+        "rows_with_person_overlap": 7482
+      },
+      "dev": {
+        "rows": 2718,
+        "labels": {
+          "message": 2154,
+          "offer": 334,
+          "accept": 192,
+          "reject": 33,
+          "walk_away": 5
+        },
+        "rows_with_person_overlap": 1537
+      },
+      "dev_rows_dropped_as_seen_in_train": 22
+    },
+    "offer_response_v1_1": {
+      "train": {
+        "rows": 3140,
+        "labels": {
+          "accept": 1384,
+          "keep_talking": 1134,
+          "counter_offer": 504,
+          "reject": 114,
+          "walk_away": 4
+        },
+        "rows_with_person_overlap": 665
+      },
+      "dev": {
+        "rows": 331,
+        "labels": {
+          "accept": 170,
+          "keep_talking": 87,
+          "counter_offer": 38,
+          "reject": 33,
+          "walk_away": 3
+        },
+        "rows_with_person_overlap": 144
+      },
+      "dev_rows_dropped_as_seen_in_train": 0
+    },
+    "breakdown_v1_1": {
+      "train": {
+        "rows": 1695,
+        "labels": {
+          "agreement": 1628,
+          "breakdown": 67
+        },
+        "rows_with_person_overlap": 588
+      },
+      "dev": {
+        "rows": 198,
+        "labels": {
+          "agreement": 192,
+          "breakdown": 6
+        },
+        "rows_with_person_overlap": 114
+      },
+      "dev_rows_dropped_as_seen_in_train": 0
+    }
+  },
+  "icsi_speaker_disjoint_dev": {
+    "rows": 13076,
+    "removed": 16242,
+    "rejection_rows": 178
+  },
+  "instructs_agent_removed_train": 10,
+  "instructs_agent_removed_dev": 0
+}

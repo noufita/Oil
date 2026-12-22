@@ -8,13 +8,18 @@ import sys, warnings
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import DS, read_jsonl, registry
-TASKS = {"skill_extraction", "opportunity_extraction", "recruitment_ranking", "negotiation_action_prediction", "agent_action_selection", "central_llm_sft"}
+TASKS = {"skill_extraction", "opportunity_extraction", "recruitment_ranking", "negotiation_action_prediction", "agent_action_selection", "central_llm_sft", "dialogue_act_classification"}
+# V1 files stay loadable. The newer file fixes the problem named here.
+SUPERSEDED = {("negotiation_action_prediction", "observed_next_act"): "observed_next_act_v1_1 (acceptance was placed too early in 338 training dialogues)",
+              ("dialogue_act_classification", "icsi", "dev"): "icsi_speaker_disjoint (three dev speakers also appear in train)",
+              ("agent_action_selection", "mandate_and_scenarios"): "mandate_and_scenarios_v1_1 (one input field gave the answer away)"}
 
 
 def load(task, name, split, include_pilot=False):
     if split not in ("train", "dev"): raise PermissionError("Only train and dev load here. Test items are listed in datasets/evaluation/suites.")
     if task not in TASKS: raise PermissionError(f"{task!r} is not a training task.")
-    base = DS / "exports" / task
+    base = DS / "exports" / task; newer = SUPERSEDED.get((task, name)) or SUPERSEDED.get((task, name, split))
+    if newer: warnings.warn(f"{task}/{name} is superseded by {newer}.")
     p = next((x for x in (base / f"{name}.{split}.jsonl", base / f"{name}.{split}.jsonl.gz") if x.exists()), None)
     if p is None or p.resolve().parent != base.resolve(): raise FileNotFoundError(f"{task}/{name}.{split}")
     reg, out, held = registry(), [], 0

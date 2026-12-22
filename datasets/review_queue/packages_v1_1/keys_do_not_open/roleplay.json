@@ -1,0 +1,82 @@
+{
+  "S01": {
+    "instance": "mpneg_418dd0dffa2f",
+    "n": 3,
+    "agreement_possible": false
+  },
+  "S02": {
+    "instance": "mpneg_5e48c11768cb",
+    "n": 4,
+    "agreement_possible": false
+  },
+  "S03": {
+    "instance": "mpneg_aaca4c9adb93",
+    "n": 3,
+    "agreement_possible": true
+  },
+  "S04": {
+    "instance": "mpneg_0674ce029ebb",
+    "n": 3,
+    "agreement_possible": true
+  },
+  "S05": {
+    "instance": "mpneg_5d21e75cb606",
+    "n": 3,
+    "agreement_possible": true
+  },
+  "S06": {
+    "instance": "mpneg_89383b955333",
+    "n": 3,
+    "agreement_possible": false
+  },
+  "S07": {
+    "instance": "mpneg_69ef03b5c6f4",
+    "n": 4,
+    "agreement_possible": false
+  },
+  "S08": {
+    "instance": "mpneg_39c00d7f6c47",
+    "n": 3,
+    "agreement_possible": true
+  },
+  "S09": {
+    "instance": "mpneg_402e2e33d278",
+    "n": 4,
+    "agreement_possible": false
+  },
+  "S10": {
+    "instance": "mpneg_006df97946d2",
+    "n": 3,
+    "agreement_possible": true
+  },
+  "S11": {
+    "instance": "mpneg_9fc5fbe55717",
+    "n": 3,
+    "agreement_possible": false
+  },
+  "S12": {
+    "instance": "mpneg_c50e57ca37a4",
+    "n": 3,
+    "agreement_possible": true
+  },
+  "S13": {
+    "instance": "mpneg_32babcc385bd",
+    "n": 4,
+    "agreement_possible": false
+  },
+  "S14": {
+    "instance": "mpneg_973b36391693",
+    "n": 4,
+    "agreement_possible": false
+  },
+  "S15": {
+    "instance": "mpneg_4e545ca4791d",
+    "n": 3,
+    "agreement_possible": true
+  },
+  "S16": {
+    "instance": "mpneg_ae429a6a1d64",
+    "n": 3,
+    "agreement_possible": true
+  }
+}

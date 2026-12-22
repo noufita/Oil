@@ -1,0 +1,372 @@
+{
+  "result": "PASS",
+  "violations": [],
+  "people": {
+    "ami_meetings": {
+      "people": 144,
+      "in_two_splits": 0
+    },
+    "icsi_meetings": {
+      "people": 52,
+      "in_two_splits": 4
+    },
+    "jobinterview": {
+      "people": 517,
+      "in_two_splits": 0
+    },
+    "casino": {
+      "people": 846,
+      "dialogues": {
+        "test": 165,
+        "dev": 128,
+        "train": 737
+      },
+      "held_out_dialogues_with_a_train_person": {
+        "dev": 114,
+        "test": 141
+      }
+    }
+  },
+  "exports": {
+    "agent_action_selection/mandate_and_scenarios": {
+      "rows": {
+        "dev": 129,
+        "train": 484
+      },
+      "sources": [
+        {
+          "source": "pmad_custom",
+          "licence": "CC-BY-4.0 proposed (team decision pending); ESCO labels under ESCO terms",
+          "tier": "pilot",
+          "rows": 613
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0,
+      "answer_field_in_input": "instructs_agent"
+    },
+    "agent_action_selection/mandate_and_scenarios_v1_1": {
+      "rows": {
+        "dev": 129,
+        "train": 484
+      },
+      "sources": [
+        {
+          "source": "pmad_custom",
+          "licence": "CC-BY-4.0 proposed (team decision pending); ESCO labels under ESCO terms",
+          "tier": "pilot",
+          "rows": 613
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    },
+    "central_llm_sft/chat": {
+      "rows": {
+        "dev": 210,
+        "train": 664
+      },
+      "sources": [
+        {
+          "source": "pmad_custom",
+          "licence": "CC-BY-4.0 proposed (team decision pending); ESCO labels under ESCO terms",
+          "tier": "pilot",
+          "rows": 874
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    },
+    "dialogue_act_classification/ami": {
+      "rows": {
+        "dev": 17305,
+        "train": 77595
+      },
+      "sources": [
+        {
+          "source": "ami",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 94900
+        }
+      ]
+    },
+    "dialogue_act_classification/icsi": {
+      "rows": {
+        "dev": 29318,
+        "train": 61350
+      },
+      "sources": [
+        {
+          "source": "icsi",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 90668
+        }
+      ]
+    },
+    "dialogue_act_classification/icsi_speaker_disjoint": {
+      "rows": {
+        "dev": 13076
+      },
+      "sources": [
+        {
+          "source": "icsi",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 13076
+        }
+      ]
+    },
+    "negotiation_action_prediction/breakdown_v1_1": {
+      "rows": {
+        "dev": 198,
+        "train": 1695
+      },
+      "sources": [
+        {
+          "source": "jobinterview",
+          "licence": "MIT",
+          "tier": "approved",
+          "rows": 1028
+        },
+        {
+          "source": "casino",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 865
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0,
+      "dev_rows_with_a_train_person": 114
+    },
+    "negotiation_action_prediction/observed_next_act": {
+      "rows": {
+        "dev": 2740,
+        "train": 24962
+      },
+      "sources": [
+        {
+          "source": "jobinterview",
+          "licence": "MIT",
+          "tier": "approved",
+          "rows": 16546
+        },
+        {
+          "source": "casino",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 11156
+        }
+      ],
+      "dev_inputs_also_in_train": 22,
+      "shared_records": 0,
+      "note": "V1 file, kept unchanged. Use observed_next_act_v1_1."
+    },
+    "negotiation_action_prediction/observed_next_act_v1_1": {
+      "rows": {
+        "dev": 2718,
+        "train": 24962
+      },
+      "sources": [
+        {
+          "source": "jobinterview",
+          "licence": "MIT",
+          "tier": "approved",
+          "rows": 16546
+        },
+        {
+          "source": "casino",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 11134
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0,
+      "dev_rows_with_a_train_person": 1537
+    },
+    "negotiation_action_prediction/offer_response_v1_1": {
+      "rows": {
+        "dev": 331,
+        "train": 3140
+      },
+      "sources": [
+        {
+          "source": "jobinterview",
+          "licence": "MIT",
+          "tier": "approved",
+          "rows": 2473
+        },
+        {
+          "source": "casino",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 998
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0,
+      "dev_rows_with_a_train_person": 144
+    },
+    "opportunity_extraction/custom_structured": {
+      "rows": {
+        "dev": 22,
+        "train": 64
+      },
+      "sources": [
+        {
+          "source": "pmad_custom",
+          "licence": "CC-BY-4.0 proposed (team decision pending); ESCO labels under ESCO terms",
+          "tier": "pilot",
+          "rows": 86
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    },
+    "opportunity_extraction/skillspan_posting_skills": {
+      "rows": {
+        "dev": 28,
+        "train": 97
+      },
+      "sources": [
+        {
+          "source": "skillspan",
+          "licence": "MIT",
+          "tier": "approved",
+          "rows": 125
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    },
+    "recruitment_ranking/esco_occupation_skill": {
+      "rows": {
+        "dev": 388,
+        "train": 2326
+      },
+      "sources": [
+        {
+          "source": "esco_tabiya",
+          "licence": "ESCO reuse terms (Commission Decision 2011/833/EU)",
+          "tier": "approved",
+          "rows": 2714
+        }
+      ]
+    },
+    "recruitment_ranking/talentclef2025_job_titles": {
+      "rows": {
+        "dev": 105,
+        "train": 27439
+      },
+      "sources": [
+        {
+          "source": "talentclef2025",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 27544
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    },
+    "recruitment_ranking/talentclef2026_taskB": {
+      "rows": {
+        "dev": 304
+      },
+      "sources": [
+        {
+          "source": "talentclef2026",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 304
+        }
+      ]
+    },
+    "skill_extraction/custom_cv_offsets": {
+      "rows": {
+        "dev": 54,
+        "train": 142
+      },
+      "sources": [
+        {
+          "source": "pmad_custom",
+          "licence": "CC-BY-4.0 proposed (team decision pending); ESCO labels under ESCO terms",
+          "tier": "pilot",
+          "rows": 196
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    },
+    "skill_extraction/esco_normalization": {
+      "rows": {
+        "dev": 8476,
+        "train": 66973
+      },
+      "sources": [
+        {
+          "source": "esco_tabiya",
+          "licence": "ESCO reuse terms (Commission Decision 2011/833/EU)",
+          "tier": "approved",
+          "rows": 75449
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    },
+    "skill_extraction/esco_normalization_arabic": {
+      "rows": {
+        "dev": 1368,
+        "train": 10948
+      },
+      "sources": [
+        {
+          "source": "esco_arabic_api",
+          "licence": "ESCO reuse terms (Commission Decision 2011/833/EU)",
+          "tier": "approved",
+          "rows": 12316
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    },
+    "skill_extraction/esco_skill_linking": {
+      "rows": {
+        "dev": 471
+      },
+      "sources": [
+        {
+          "source": "esco_linking_house",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 231
+        },
+        {
+          "source": "esco_linking_tech",
+          "licence": "CC-BY-4.0",
+          "tier": "approved",
+          "rows": 240
+        }
+      ]
+    },
+    "skill_extraction/skillspan_bio": {
+      "rows": {
+        "dev": 2389,
+        "train": 3617
+      },
+      "sources": [
+        {
+          "source": "skillspan",
+          "licence": "MIT",
+          "tier": "approved",
+          "rows": 6006
+        }
+      ],
+      "dev_inputs_also_in_train": 0,
+      "shared_records": 0
+    }
+  }
+}
