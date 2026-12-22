@@ -6,6 +6,8 @@ Start with [`datasets/DATASET_READINESS_REPORT.md`](datasets/DATASET_READINESS_R
 
 | Need | File |
 |---|---|
+| How it works, real model results and failures | [`docs/handover/README.md`](docs/handover/README.md) |
+| Annotation packages for each member | [`datasets/review_queue/packages_v1_1/README.md`](datasets/review_queue/packages_v1_1/README.md) |
 | What the data is | [`datasets/DATASET_CARD.md`](datasets/DATASET_CARD.md) |
 | Your next task | [`datasets/TEAM_TASK_ALLOCATION.md`](datasets/TEAM_TASK_ALLOCATION.md) |
 | The earlier inspection work | [`datasets/previous_work/README.md`](datasets/previous_work/README.md) |

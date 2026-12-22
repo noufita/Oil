@@ -25,6 +25,19 @@ The loader refuses test data, restricted data and benchmarks. Synthetic rows sta
 | Central LLM fine-tuning | `chat` | chat messages with tool calls | per-task metrics |
 | Multi-agent evaluation | `multi_agent_evaluation/` | scenarios, separate answer key | not for training |
 
+## Revision 1.1: use these files
+
+The V1 files are unchanged. The loader warns when a corrected version exists. Counts: `exports/export_statistics_v1_1.json`. Check: `reports/export_audit_v1_1.json`.
+
+| File | Why it exists |
+|---|---|
+| `observed_next_act_v1_1` | Acceptance comes after all messages. 338 of 907 JobInterview training deals had it too early. The real moment is not recorded, so this is an assumption. Dev inputs also seen in training are gone. |
+| `offer_response_v1_1`, `breakdown_v1_1` | Smaller tasks where rejection and failed negotiations are visible. Weights: `exports/class_weights_v1_1.json` |
+| `icsi_speaker_disjoint` (dev) | No speaker from training |
+| `mandate_and_scenarios_v1_1` | The field `instructs_agent` gave the answer away and is removed |
+
+CaSiNo cannot be repaired this way: 114 of 128 dev dialogues include a person from training. Those rows have `person_overlap: true`. Report scores with and without them.
+
 ## Things that will bite you
 
 - **Negotiation labels are observed, not optimal.** 80% of training labels are `message`, and `walk_away` has 16 examples. Use macro F1 and class weights. The JobInterview `accept` act is derived from the accepted flag on the offer.

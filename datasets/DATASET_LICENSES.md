@@ -95,7 +95,7 @@ not obtained; decision deferred until licence is read at source.
 ## Open licence decisions
 
 1. **PMAD custom data:** CC-BY-4.0 is only a proposal. The team must choose.
-2. **ESCO:** confirm the acknowledgement wording on the official ESCO legal page. The Tabiya repository has no licence file of its own.
+2. **ESCO:** resolved on 2026-12-22 from the FAQ on esco.ec.europa.eu. Documents use "This publication uses the ESCO classification of the European Commission." Services and tools use "This service uses the ESCO classification of the European Commission." Modified versions must be marked as modified. The Tabiya repository still has no licence file of its own.
 3. **Saudilang:** the card metadata says CC-BY-SA-4.0, the card text says CC-BY-NC-SA-4.0, and the text comes from a commercial podcast. Written confirmation from SDAIA is needed before any training use. Until then the stricter reading applies.
 4. **SOTOPIA:** CC-BY-SA-4.0, but the episodes were written by commercial and open LLMs whose terms on output use were not checked.
 5. **ToolBench:** Apache-2.0, but the README limits use to research and education, and the text was produced by ChatGPT. The team must decide.
