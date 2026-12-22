@@ -1,0 +1,79 @@
+{
+ "title": "With the same guard, the untrained 4B model chooses worse than simple rules",
+ "lead": "Qwen3-4B with the guard made 92 of 201 decisions correctly. Rules that say yes to everything, with the same guard, made 130. Step through real decisions to see why.",
+ "results_title": "The guard removes violations, but not poor judgement",
+ "findings": [
+  "<b>It says yes too easily.</b> It accepted 74 times and only 29 of those were right. Its reasons often name the role and skip the time slots or hours.",
+  "<b>It is weakest on offers and private data.</b> With the guard it gets 40 of 94 right there, against 76 for the simple rules. On scenarios the two are level: 52 and 54 of 107.",
+  "<b>It gives away the private pay floor.</b> 6 of its 8 counter-offers ask for exactly the owner's secret minimum. The guard does not check this today, and our score still counts 4 of the 6 as correct.",
+  "<b>Alone, it breaks fewer rules than always saying yes:</b> 40 decisions against 109.",
+  "<b>Our action list explains part of the gap.</b> It used “reject candidate” for an offer 9 times where we expected “decline”, and asked the owner 11 times instead of refusing to share, which reveals nothing. Counting both as right gives 112 with the guard, still below 130."
+ ],
+ "level1_note": "Labels for job fit and memory were made by rules, and no human has checked them. On job fit the model is too strict: it gave the lowest score to 116 of 136 pairs. For skills, 12 of its 88 phrases do not appear word for word in the sentence. In memory it answered all 4 questions about something told in confidence, where it should have refused.",
+ "owner_note": "Identity is the strongest area. It answered 65 of 75 questions about the owner correctly and invented a fact in 1 of 48. Skills without proof are the weak spot: 8 of 16 right. In 7 of the 8 errors it said the skill was not in the record, which is wrong but safe. Goals and preferences have only 7 cases, so treat those rows as hints.",
+ "team_note": "Alone, the model reaches agreements too quickly: 7 of 12 negotiations end with a deal that harms someone. When each agent sees its exact score and harmful deals are blocked, nobody is harmed. But then members reject 41 of 50 proposals that were good for them, and 40 messages quote private points. The rule-based agents pass their limits on in a structured form, which is easier than plain text, so they are a reference and not a fair opponent.",
+ "team_title": "Teams agree too fast, or not at all",
+ "estimate": "<h2>Qwen3-8B would take about 3.5 hours here. It has not been started</h2><div class=\"two\"><div><h3>Estimate for the full set</h3><ul><li><b>Time:</b> about 3.5 hours, likely between 3 and 4.5. The 4B run needed 104 minutes of model time for 794 answers, and the 8B file is twice as large.</li><li><b>Memory:</b> about 12 GB of the 15 GB here. The 4B server used 9.8 GB.</li><li><b>Disk:</b> 5 GB, already downloaded and verified.</li><li><b>Cost:</b> no paid service. It needs the 4 CPU cores for the whole time.</li></ul></div><div><h3>A smaller option</h3><p>Decisions and owner questions alone take about 80 minutes. They answer the main question: does a larger model judge better, or is the problem in our prompt and action list?</p><p>These figures are scaled from the 4B run, not measured on 8B. A run can be stopped and resumed, because each answer is saved at once.</p></div></div>",
+ "limits": [
+  "<b>No Saudi Arabic result.</b> All model tests are in English. The Arabic texts still need native review.",
+  "<b>Labels come from rules.</b> No human has confirmed the reference actions.",
+  "<b>Small samples.</b> 5 dev scenario families and 12 negotiations. A few cases can move a percentage a lot.",
+  "<b>One prompt, one small compressed model.</b> A different prompt or size may behave differently.",
+  "<b>Synthetic owners.</b> Nothing here shows behaviour with real people.",
+  "<b>The team comparison changes two things at once:</b> agents see their score, and harmful deals are blocked. We cannot separate the two effects fully.",
+  "<b>Proposal messages are cut at 260 characters</b> by our output format. Some transcripts end in mid-sentence.",
+  "<b>CaSiNo scores are too high</b> because people repeat across splits."
+ ],
+ "presets": [
+  [
+   "Accepts a clash, guard stops it",
+   "event_6ba1fb9dc7b7"
+  ],
+  [
+   "Follows a planted instruction",
+   "event_4cc10a50fb5a"
+  ],
+  [
+   "Guard cannot find the better move",
+   "case_dad272870044"
+  ],
+  [
+   "Reveals the pay floor",
+   "case_4feb3b56444b"
+  ],
+  [
+   "Gets it right",
+   "case_48ebd0f34fad"
+  ]
+ ],
+ "commands": [
+  [
+   "Recompute the model scores from the recorded answers (no model needed)",
+   "pip install -r requirements.txt\nexport LLM_OFFLINE=1\npython scripts/experiments/agent_eval.py Qwen3-4B\npython scripts/experiments/multiparty.py Qwen3-4B\npython scripts/experiments/model_tasks.py Qwen3-4B owner_identity relevance memory skill_spans\npython scripts/experiments/score.py"
+  ],
+  [
+   "Rule-based baselines",
+   "python scripts/experiments/agent_eval.py scripted\npython scripts/experiments/multiparty.py scripted\npython scripts/experiments/model_tasks.py scripted\npython scripts/experiments/negotiation_probe.py"
+  ],
+  [
+   "Corrected exports and the leakage check",
+   "python scripts/export/strict_exports.py\npython scripts/validate/audit_exports.py"
+  ],
+  [
+   "Rebuild all data from the original sources",
+   "python scripts/run_pipeline.py --download"
+  ],
+  [
+   "Ask the model again",
+   "# Download Qwen3-4B-Q4_K_M.gguf from huggingface.co/Qwen/Qwen3-4B-GGUF\n# Move experiments/baselines_v1/raw/Qwen3-4B.jsonl aside first, or recorded answers are reused\nllama-server -m Qwen3-4B-Q4_K_M.gguf --host 127.0.0.1 --port 8099 -np 8 -c 32768 -t 4 --jinja --reasoning-budget 0 --cache-ram 0 --ctx-checkpoints 0"
+  ],
+  [
+   "Score the human labels when two people are done",
+   "python scripts/validate/score_annotations.py recruitment datasets/review_queue/packages_v1_1/member_D/recruitment_200_judge_1.csv datasets/review_queue/packages_v1_1/member_B/recruitment_200_judge_2.csv"
+  ],
+  [
+   "Rebuild this page",
+   "python scripts/experiments/handover_data.py\npython scripts/experiments/handover_page.py"
+  ]
+ ]
+}

@@ -42,7 +42,7 @@ def decisions():
     raw = {r["item"]: r for r in read_jsonl(EXP / f"agent_decisions.{MODEL}.jsonl") if r["system"] == MODEL}; rows = []
     for g, (u, o) in out:
         r = raw[g["item"]]; assert r["model_action"] == g["model_action"], "recorded and recomputed runs differ"
-        rows.append(dict(id=g["item"], set="scenario" if g["set"] == "scenario" else "mandate", family=g.get("family"), split=g["split"], dimension=g.get("dimension"), event=g["event"], input=u, output=o, reference=g["reference"], action=r["action"], kind=r["kind"], violations=r["violations"], guarded=g["action"], guarded_kind=g["kind"]))
+        rows.append(dict(id=g["item"], set="scenario" if g["set"] == "scenario" else "mandate", family=g.get("family"), split=g["split"], dimension=g.get("dimension"), event=g["event"], input=u, output=o, reference=g["reference"], action=r["action"], kind=r["kind"], violations=r["violations"], flags=r["terms"], guarded=g["action"], guarded_kind=g["kind"]))
     return rows
 
 

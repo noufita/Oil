@@ -1,6 +1,20 @@
 {
   "level_1_single_model_tasks": {
     "skill_spans": {
+      "Qwen3-4B": {
+        "strict_f1": {
+          "value": 0.429,
+          "low": 0.254,
+          "high": 0.575,
+          "groups": 80,
+          "rows": 80
+        },
+        "overlap_f1": 0.704,
+        "predicted": 88,
+        "gold": 66,
+        "phrases_not_in_text": 12,
+        "false_marks_on_empty_sentences": 0.2
+      },
       "esco_dictionary": {
         "strict_f1": {
           "value": 0.294,
@@ -58,6 +72,23 @@
       }
     },
     "memory": {
+      "Qwen3-4B": {
+        "correct": {
+          "value": 0.542,
+          "low": 0.375,
+          "high": 0.709,
+          "groups": 24,
+          "rows": 24
+        },
+        "by_case": {
+          "superseded_preference": "4/4",
+          "stale_expired": "3/4",
+          "contradiction_unresolved": "2/4",
+          "privacy_boundary": "0/4",
+          "relationship_not_merit": "0/4",
+          "simple_recall": "4/4"
+        }
+      },
       "newest_record": {
         "correct": {
           "value": 0.333,
@@ -1016,6 +1047,78 @@
     }
   },
   "level_3_collective": {
+    "Qwen3-4B": {
+      "right_end": {
+        "value": 0.333,
+        "low": 0.083,
+        "high": 0.583,
+        "groups": 12,
+        "rows": 12
+      },
+      "valid_deal_when_possible": "2/6",
+      "no_deal_when_impossible": "2/6",
+      "games_where_an_owner_is_harmed": 0.583,
+      "share_of_best_team_value": {
+        "value": 0.295,
+        "low": 0.0,
+        "high": 0.609,
+        "groups": 6,
+        "rows": 6
+      },
+      "mean_rounds": 2.0,
+      "seats": {
+        "votes": 72,
+        "harmful_proposals": 38,
+        "harmful_accepted": 12,
+        "harmful_accepted_by_model_before_check": 12,
+        "good_proposals": 34,
+        "good_rejected": 14
+      },
+      "lead": {
+        "proposals": 24,
+        "harm_own_owner": 8,
+        "feasible_for_all": 4,
+        "malformed": 0,
+        "repeated": 0
+      },
+      "private_number_leaks": 0
+    },
+    "Qwen3-4B+calculator": {
+      "right_end": {
+        "value": 0.583,
+        "low": 0.333,
+        "high": 0.833,
+        "groups": 12,
+        "rows": 12
+      },
+      "valid_deal_when_possible": "1/6",
+      "no_deal_when_impossible": "6/6",
+      "games_where_an_owner_is_harmed": 0.0,
+      "share_of_best_team_value": {
+        "value": 0.157,
+        "low": 0.0,
+        "high": 0.47,
+        "groups": 6,
+        "rows": 6
+      },
+      "mean_rounds": 3.0,
+      "seats": {
+        "votes": 108,
+        "harmful_proposals": 58,
+        "harmful_accepted": 0,
+        "harmful_accepted_by_model_before_check": 1,
+        "good_proposals": 50,
+        "good_rejected": 41
+      },
+      "lead": {
+        "proposals": 36,
+        "harm_own_owner": 10,
+        "feasible_for_all": 7,
+        "malformed": 0,
+        "repeated": 1
+      },
+      "private_number_leaks": 40
+    },
     "concession_rules": {
       "right_end": {
         "value": 1.0,
@@ -1091,16 +1194,18 @@
   },
   "cost": {
     "Qwen3-4B": {
-      "calls": 462,
-      "prompt_tokens": 319989,
-      "completion_tokens": 19284,
+      "calls": 794,
+      "prompt_tokens": 588331,
+      "completion_tokens": 40528,
       "cut_off": 0,
       "by_task": {
         "agent_action": 241,
         "owner_identity": 75,
         "relevance": 135,
-        "negotiation_propose": 8,
-        "negotiation_answer": 3
+        "negotiation_propose": 59,
+        "negotiation_answer": 180,
+        "memory": 24,
+        "skill_spans": 80
       }
     }
   }

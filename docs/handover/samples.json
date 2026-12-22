@@ -13,7 +13,7 @@
       "Best possible joint deal found by checking every combination",
       "Split taken from the team's worker-disjoint manifest"
     ],
-    "note": "The accepted flag sits on event 7 of 8. V1 exports put the acceptance right there, although people kept talking. Version 1.1 moves it to the end."
+    "note": "The accepted flag sits on event 7 of 8. V1 exports put the acceptance right there, although people kept talking. Version 1.1 moves it to the end. That is an assumption: the source does not record when acceptance happened."
   },
   {
     "id": "casino",
@@ -28,7 +28,7 @@
       "Points recomputed and compared with the reported points: 0 mismatches",
       "Split taken from the team's priority-pair manifest"
     ],
-    "note": "This is one of only 114 training dialogues' rejections. All explicit rejections in our data come from CaSiNo."
+    "note": "One of 114 explicit rejections in the training split. This dialogue belongs to the official CaSiNo test set but to our train split, so our scores cannot be compared with published CaSiNo results. All explicit rejections in our data come from CaSiNo."
   },
   {
     "id": "skillspan",
